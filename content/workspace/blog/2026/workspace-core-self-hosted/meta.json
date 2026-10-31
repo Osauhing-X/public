@@ -1,0 +1,31 @@
+{
+  "sitemap": {
+    "published": "2026-10-29",
+    "lastmod": "2026-10-29",
+    "priority": 0.7,
+    "changefreq": "monthly"
+  },
+  "tags": [
+    "Workspace Core",
+    "Self-hosted",
+    "Docker",
+    "Business Software",
+    "Package Platform"
+  ],
+  "seo": {
+    "type": "article",
+    "author": "Extaas",
+    "image": "https://raw.githubusercontent.com/Osauhing-X/public/www/content/workspace/blog/2026/workspace-core-self-hosted/cover.png",
+    "et": {
+      "title": "Workspace Core: isemajutatud tööplatvorm Dockerile",
+      "description": "Workspace Core ühendab ettevõtte enda serveris rakendused, moodulid, integratsioonid, automatsioonid ja kontrollitud paketiuuendused.",
+      "keywords": "Workspace Core, isemajutatud tööplatvorm, Docker, NAS, ettevõtte tarkvara, moodulid, integratsioonid, automatsioonid"
+    },
+    "en": {
+      "title": "Workspace Core: a self-hosted work platform for Docker",
+      "description": "Workspace Core connects applications, modules, integrations, automations and controlled package updates on an organisation’s own server.",
+      "keywords": "Workspace Core, self-hosted work platform, Docker, NAS, business software, modules, integrations, automations"
+    },
+    "name": "Extaas"
+  }
+}
