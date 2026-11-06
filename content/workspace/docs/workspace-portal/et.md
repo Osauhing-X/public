@@ -2,21 +2,22 @@
 
 Workspace v2 on ise majutatav paketiplatvorm. Käivita Core Dockerit toetaval arvutil, NAS-il või serveril. Core haldab paigaldusi, seadistusi, rakenduste protsesse ja taustatööd; ärifunktsioonid tulevad paigaldatud pakettidest.
 
-## Kolm ehitusplokki
+## Paketitüübid
 
 | Osa | Otstarve | Näide |
 | --- | --- | --- |
 | Rakendus | Iseseisev hallatav Node-rakendus või staatiline HTML-veebileht | Website, kohandatud HTML-veeb |
-| Moodul | Kindla töö jaoks mõeldud töövahend, vajadusel seotud rakendusega | Routes, Calendar, Customers CRM |
+| Moodul | Kindla töö jaoks mõeldud töövahend, mis paigaldatakse ja avatakse eraldi | Routes, Calendar, Customers CRM |
 | Integratsioon | Serveripoolne ühendus deklareeritud toimingute ja võtmetega | GitHub, Resend, Stripe, Cloudflare |
+| Teenus | Hallatav taustaprotsess ilma eraldi veebiliideseta | Ajastatud taustatöö |
 
-Website-rakenduse Routes-moodul haldab avalikke teekondi. Ülejäänud sobivad moodulid annavad sisu deklareeritud importide kaudu. Moodul ei muutu automaatselt eraldi veebileheks.
+Paigalda moodul Discovery kaudu ja ava see **Library → Modules** alt. Rakendus saab kuvada seotud moodulite loendi koos linkidega nende lehtedele.
 
 ## Millest alustada?
 
 1. [Paigalda Core](/et/docs/getting-started).
-2. Lisa pakettide allikas **Storage** vaates.
-3. Seadista nõutud integratsioonid ja paigalda rakendus või moodul.
+2. Lisa pakettide allikas vaates **Library → Packages → Source**.
+3. Leia pakett **Discovery** vaates ja vaata enne paigaldamist üle selle nõuded.
 4. Kontrolli valmisolekut, tegelikku sisu ja vigade käsitlemist.
 5. Avalda alles pärast autentimise, HTTPS-i ja varukoopiate kontrollimist.
 
@@ -24,7 +25,7 @@ Core’i haldus on privaatne. Avalik rakendus vastutab oma autentimise eest; dom
 
 ## Paigaldus ja kliendikonto
 
-**Integrations → Extaas Connect** sisaldab Workspace tokenit, litsentsi ja ametliku kataloogi haldust. Core’i Settings sisaldab kohaliku halduse ja paigalduse identiteeti. Extaasi kliendikonto ja arved asuvad [OUX Iseteeninduses](https://iseteenindus.oux.ee/et/account), mitte vana Workspace’i domeeni ühises tenant-portaalis.
+Kui konto sidumine on paigalduses aktiveeritud, ava **Integrations → Extaas Connect → Configuration** ja vali **Connect account**. Võrdle enne kinnitamist koodi [OUX Iseteeninduses](https://iseteenindus.oux.ee/et/account) kuvatava koodiga. Arved leiad samuti Iseteenindusest.
 
 Paigaldatud koopia säilib allika eemaldamisel. Uuendamiseks ühenda allikas uuesti. Paigalduse või püsivate andmete eemaldamine on eraldi toiming.
 
@@ -35,7 +36,7 @@ Node-rakendused töötavad Core’i konteineris hallatavate protsessidena. Staat
 Navigeerimine on jaotatud eesmärgi järgi:
 
 - **Portal** (`/portal`): paigalduse ülevaade.
-- **Library** (`/library/storage`, `/library/integrations`, `/library/modules`, `/library/applications`): allikad ja paketid.
+- **Library** (`/library/package`, `/library/applications`, `/library/modules`, `/library/integrations`, `/library/services`): allikad ja paketid.
 - **Work** (`/work/cron`, `/work/automations`, `/work/jobs`): ajastused, töövoogude koostamine ning aktiivsed ja ebaõnnestunud tööd.
 - **System** (`/system/settings`, `/system/environments`, `/system/logs`): haldus, keskkonnagrupid ja käivitussündmused.
 

@@ -2,21 +2,22 @@
 
 Workspace v2 is a self-hosted package platform. Run Core on a Docker-capable computer, NAS or server. Core manages installations, settings, application processes and background work; business features belong to installed packages.
 
-## The three building blocks
+## Package types
 
 | Component | Purpose | Example |
 | --- | --- | --- |
 | Application | An independent managed Node application or static HTML website | Website, a custom HTML site |
-| Module | A focused business tool, optionally attached to a compatible application | Routes, Calendar, Customers CRM |
+| Module | A focused business tool installed and opened independently | Routes, Calendar, Customers CRM |
 | Integration | A server-side connection with declared actions and credentials | GitHub, Resend, Stripe, Cloudflare |
+| Service | A managed background process without a standalone web interface | A scheduled worker |
 
-The Website application's Routes module manages public routes. Other compatible modules supply content using declared imports. A module is not automatically a separate website.
+Install modules in Discovery and open them from Library → Modules. An application can list connected modules and open their own pages.
 
 ## Where to start
 
 1. [Install Core](/en/docs/getting-started).
-2. Add your package source in **Storage**.
-3. Configure required integrations, then install the application or module.
+2. Add your package source under **Library → Packages → Source**.
+3. Find a package under **Discovery** and review its requirements before installing.
 4. Verify its readiness, actual content and error handling.
 5. Publish only after checking authentication, HTTPS and backups.
 
@@ -24,7 +25,7 @@ Core administration is private. A public application has its own authentication 
 
 ## Your installation and account
 
-**Integrations → Extaas Connect** contains the Workspace token, licence and official catalogue controls. Core Settings contains local administration and installation identity. Your Extaas customer account and invoices live in [OUX Self-service](https://iseteenindus.oux.ee/en/account), not in a shared tenant portal at the old Workspace domain.
+In an account-linking deployment, open **Integrations → Extaas Connect → Configuration** and choose **Connect account**. Compare the confirmation code in [OUX Self-service](https://iseteenindus.oux.ee/en/account) before approving. Your invoices are also available in Self-service.
 
 An installed copy survives source removal. Reconnect its source before requesting updates. Removing the installation or its persistent data is a separate action.
 
@@ -35,7 +36,7 @@ Node applications run as managed processes in the Core container; static applica
 The navigation is grouped by purpose:
 
 - **Portal** (`/portal`): installation overview.
-- **Library** (`/library/storage`, `/library/integrations`, `/library/modules`, `/library/applications`): sources and packages.
+- **Library** (`/library/package`, `/library/applications`, `/library/modules`, `/library/integrations`, `/library/services`): sources and packages.
 - **Work** (`/work/cron`, `/work/automations`, `/work/jobs`): schedules, workflow editing and active or failed work.
 - **System** (`/system/settings`, `/system/environments`, `/system/logs`): administration, environment groups and runtime events.
 
