@@ -5,7 +5,11 @@
     "settings"
   ],
   "sitemap": {
+<<<<<<< HEAD
     "lastmod": "2026-10-22",
+=======
+    "lastmod": "2026-10-23",
+>>>>>>> eb468bb28b8c8228c95ffbe665daed2eed3fc80e
     "priority": 0.5,
     "changefreq": "monthly"
   },

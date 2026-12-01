@@ -4,7 +4,17 @@
 
 ## Environment
 
-Declared keys are assigned to package consumers. Secret values are not returned to the browser. Groups without installed consumers are marked unused; removal is explicit. Never replace an encryption key casually: existing encrypted data may become unreadable.
+Declared keys are assigned to package consumers. Saved secrets are masked by default. On **System → Environments**, a key’s **Reveal** control shows only that key after local-owner password confirmation. It does not unlock other keys or groups. Delegated application users cannot use this feature.
+
+Individual values hide after 60 seconds or when the window loses focus; responses are not cached. To open a group's **Developer view**, hover over its `<summary>` header for five seconds or press and hold it with a finger for five seconds. With keyboard focus on the header, hold Shift+Enter for five seconds. This opens the password prompt; there is no separate unlock button in the header. Leaving early, releasing the finger, or moving to scroll cancels the timer. Holding alone never reveals values.
+
+After password confirmation, only that group’s table is replaced inline by a `.env` text editor for copying or pasting multiple settings. The server grant is restricted to that exact group, authenticated session and opening. It cannot replace password confirmation for another group or an individual key. **Table view · lock**, collapsing the group, navigating away, or losing window focus ends permission. Browser persistent storage is not used; the protective server-side maximum is 30 minutes.
+
+Use `KEY=value`; double-quoted values support JSON escapes such as `\n`. Variables and shell commands are never evaluated. Invalid or duplicate keys reject the entire bulk save. Omitted keys remain unchanged; an empty value explicitly clears that setting. Application-specific overrides are not included in a group export. Saving does not automatically restart running Applications. The Environment view only reads and changes values saved inside Core; it does not read from or write to GitHub.
+
+Group text and unsaved edits are hidden and cleared when the window loses focus. Reveal values only on a trusted device and hide them before screen sharing. Copied `.env` text contains secrets: transfer it securely, never commit it to Git or paste it into conversations. Groups without installed consumers are marked unused; removal is explicit. Never replace an encryption key casually: existing encrypted data may become unreadable.
+
+The official catalogue and its verified public GitHub delivery source may appear as one inventory row. This does not merge their credential groups or grant packages access to another source's secrets. Reusing a connection requires an explicit provider assignment; unrelated Supabase projects must remain separate.
 
 Application-specific configuration is in its **Configuration** and **Environment** sections. Domain settings and runtime logs belong to the application.
 

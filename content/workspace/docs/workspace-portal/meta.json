@@ -5,7 +5,11 @@
     "workspace-portal"
   ],
   "sitemap": {
+<<<<<<< HEAD
     "lastmod": "2026-10-22",
+=======
+    "lastmod": "2026-10-27",
+>>>>>>> eb468bb28b8c8228c95ffbe665daed2eed3fc80e
     "priority": 0.6,
     "changefreq": "monthly"
   },
