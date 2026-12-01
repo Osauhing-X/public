@@ -7,20 +7,12 @@
   },
   "seo": {
     "en": {
-<<<<<<< HEAD
       "title": "Information",
-=======
-      "title": "OUX company information and contact | Osaühing X",
->>>>>>> eb468bb28b8c8228c95ffbe665daed2eed3fc80e
       "description": "Find OUX company and contact details and discuss web development, custom software, IT support or device installation with Osaühing X.",
       "keywords": "OUX, Osaühing X, company information, OUX contact, web development, custom software, IT support, device installation, Estonia"
     },
     "et": {
-<<<<<<< HEAD
       "title": "Infoleht",
-=======
-      "title": "OUX ettevõtteinfo ja kontakt | Osaühing X",
->>>>>>> eb468bb28b8c8228c95ffbe665daed2eed3fc80e
       "description": "Leia OUX-i ettevõtte- ja kontaktandmed ning aruta Osaühing X-iga veebiarenduse, eritarkvara, IT-toe või seadmete paigalduse projekti.",
       "keywords": "OUX, Osaühing X, ettevõtteinfo, OUX kontakt, veebiarendus, eritarkvara, IT tugi, seadmete paigaldus, Eesti"
     },

@@ -2,18 +2,6 @@
 
 Workspace v2 on ise majutatav paketiplatvorm. Käivita Core Dockerit toetaval arvutil, NAS-il või serveril. Core haldab paigaldusi, seadistusi, rakenduste protsesse ja taustatööd; ärifunktsioonid tulevad paigaldatud pakettidest.
 
-<<<<<<< HEAD
-## Paketitüübid
-
-| Osa | Otstarve | Näide |
-| --- | --- | --- |
-| Rakendus | Iseseisev hallatav Node-rakendus või staatiline HTML-veebileht | Website, kohandatud HTML-veeb |
-| Moodul | Kindla töö jaoks mõeldud töövahend, mis paigaldatakse ja avatakse eraldi | Routes, Calendar, Customers CRM |
-| Integratsioon | Serveripoolne ühendus deklareeritud toimingute ja võtmetega | GitHub, Resend, Stripe, Cloudflare |
-| Teenus | Hallatav taustaprotsess ilma eraldi veebiliideseta | Ajastatud taustatöö |
-
-Paigalda moodul Discovery kaudu ja ava see **Library → Modules** alt. Rakendus saab kuvada seotud moodulite loendi koos linkidega nende lehtedele.
-=======
 ## Ehitusplokid
 
 | Osa | Otstarve | Näide |
@@ -32,18 +20,12 @@ Paigalda moodul vaates **Packages → Discovery** ja ava see **Library → Modul
 Lehe kerimisel jääb ülariba all olev navigatsioon ekraani ülaserva. Kuni 1000 px laiuses vaates asuvad **Preferences**, **Notifications**, **Account** ja **Menu** alumisel ribal. Preferencesi ligipääsetavuse valikud salvestatakse ainult samas brauseris; need ei muuda serveri õigusi ega teise seadme eelistusi. Popover’i saab sulgeda ristist või klahviga Escape.
 
 Website Application, Contact Form, Forms Surveys ja Routes eemaldati infrastruktuuripaki kataloogist 09.11.2026. Need ei ole enam selle paki paigaldatavad näited. Core toetab endiselt kohandatud rakendusi; sobiva veebilahenduse kood tuleb eraldi lisada.
->>>>>>> eb468bb28b8c8228c95ffbe665daed2eed3fc80e
 
 ## Millest alustada?
 
 1. [Paigalda Core](/et/docs/getting-started).
-<<<<<<< HEAD
-2. Lisa pakettide allikas vaates **Library → Packages → Source**.
-3. Leia pakett **Discovery** vaates ja vaata enne paigaldamist üle selle nõuded.
-=======
 2. Lisa pakettide allikas **Packages → Source** vaates.
 3. Seadista nõutud integratsioonid ja paigalda rakendus või moodul.
->>>>>>> eb468bb28b8c8228c95ffbe665daed2eed3fc80e
 4. Kontrolli valmisolekut, tegelikku sisu ja vigade käsitlemist.
 5. Avalda alles pärast autentimise, HTTPS-i ja varukoopiate kontrollimist.
 
@@ -52,11 +34,8 @@ Core’i haldus on privaatne. Avalik rakendus vastutab oma autentimise eest; dom
 ## Paigaldus ja kliendikonto
 
 Kui konto sidumine on paigalduses aktiveeritud, ava **Integrations → Extaas Connect → Configuration** ja vali **Connect account**. Võrdle enne kinnitamist koodi [OUX Iseteeninduses](https://iseteenindus.oux.ee/et/account) kuvatava koodiga. Arved leiad samuti Iseteenindusest.
-<<<<<<< HEAD
-=======
 
 Kontoga sidumine ja tasuline kasutusõigus on eraldi kontrollid. Kontoga ühendamine üksi ei anna tasulist ligipääsu. Uut maksearvestust on 27.10.2026 kontrollitud Stripe’i testrežiimis: brauseris tasutud ökosüsteemi tellimus, osaline ja täielik tagastus, järgmise kuu arve ning lõpetamine. Kontrollitud on ka sama tellimuse taasaktiveerimine enne perioodi lõppu ilma uue liitumistasuta. Tootmise ostuvoog, tootmise kasutusõiguste väljastamine ja RTSP to ONVIF-i uus klient ei ole veel valmis. Ära käsitle testitud komponente juba kasutatava müügiteenusena; senised tasutud perioodid peavad üleminekul säilima.
->>>>>>> eb468bb28b8c8228c95ffbe665daed2eed3fc80e
 
 Paigaldatud koopia säilib allika eemaldamisel. Uuendamiseks ühenda allikas uuesti. Paigalduse või püsivate andmete eemaldamine on eraldi toiming.
 
@@ -72,13 +51,10 @@ Navigeerimine on jaotatud eesmärgi järgi:
 - **System** (`/system/settings`, `/system/environments`, `/system/logs`): haldus, keskkonnagrupid ja käivitussündmused.
 
 Jobs näitab aktiivseid ja ootel töid ning säilitab vead; edukas töö kaob pärast lõpetamist. Automations käivitab praegu salvestatud töövooge kasutaja algatusel. Paketi päästikukirjeldus ei ühenda veel teenuse sündmusi automaatselt. Järelevalveta sündmuspõhisele töövoole ei tohi toetuda enne, kui sündmuse allikas ja edastustee on teostatud ning kontrollitud.
-<<<<<<< HEAD
-=======
 
 Sündmuste mustandeid toetavas Core’i versioonis ava töövoo algussamm ja vali **Start this workflow** alt käsitsi käivitus või paigaldatud paketi sündmus. Sündmuse valikud ja seadistusväljad tulevad paketist, mitte vabalt sisestatud koodist. Algussammu vahetamine säilitab selle külge ühendatud harud. Näiteks Resend 1.1.9 kirjeldab kirja avamise, ebaõnnestumise ja kontaktide muutumise sündmusi.
 
 **Event draft · inactive** tähendab mitteaktiivset mustandit. Salvestamine ei loo webhook’i, ei anna ligipääsu võtmetele ega aktiveeri automaatkäivitust. Mustand säilitab valitud paketi versiooni; paketi keelamise või versioonimuutuse korral tuleb valik uuesti kontrollida. Käsitsi testimiseks vali **Manually — press Run**. Päris automaatkäivituseks on endiselt vaja eraldi kontrollitud sündmuse vastuvõttu ja kinnitatud seost töövooga.
->>>>>>> eb468bb28b8c8228c95ffbe665daed2eed3fc80e
 
 Workspace on aktiivses arenduses. Kontrolli oma töövoog enne päris kasutust; paigaldamine üksi ei tõenda iga funktsiooni toimimist.
 

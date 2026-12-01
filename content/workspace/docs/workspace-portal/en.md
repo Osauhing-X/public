@@ -2,18 +2,6 @@
 
 Workspace v2 is a self-hosted package platform. Run Core on a Docker-capable computer, NAS or server. Core manages installations, settings, application processes and background work; business features belong to installed packages.
 
-<<<<<<< HEAD
-## Package types
-
-| Component | Purpose | Example |
-| --- | --- | --- |
-| Application | An independent managed Node application or static HTML website | Website, a custom HTML site |
-| Module | A focused business tool installed and opened independently | Routes, Calendar, Customers CRM |
-| Integration | A server-side connection with declared actions and credentials | GitHub, Resend, Stripe, Cloudflare |
-| Service | A managed background process without a standalone web interface | A scheduled worker |
-
-Install modules in Discovery and open them from Library → Modules. An application can list connected modules and open their own pages.
-=======
 ## The building blocks
 
 | Component | Purpose | Example |
@@ -32,18 +20,12 @@ The grid button at the top left opens **Collection**, with the Workspace, Librar
 The navigation beneath the top bar stays at the top when scrolling. At widths up to 1000 px, **Preferences**, **Notifications**, **Account** and **Menu** move to the bottom bar. Accessibility preferences are saved only in the current browser; they do not change server permissions or preferences on another device. Close a popover with its close button or Escape.
 
 Website Application, Contact Form, Forms Surveys and Routes were removed from the infrastructure bundle catalogue on 9 November 2026. They are no longer installable examples from that bundle. Core still supports custom applications; a suitable website implementation must be supplied separately.
->>>>>>> eb468bb28b8c8228c95ffbe665daed2eed3fc80e
 
 ## Where to start
 
 1. [Install Core](/en/docs/getting-started).
-<<<<<<< HEAD
-2. Add your package source under **Library → Packages → Source**.
-3. Find a package under **Discovery** and review its requirements before installing.
-=======
 2. Add your package source in **Packages → Source**.
 3. Configure required integrations, then install the application or module.
->>>>>>> eb468bb28b8c8228c95ffbe665daed2eed3fc80e
 4. Verify its readiness, actual content and error handling.
 5. Publish only after checking authentication, HTTPS and backups.
 
@@ -51,13 +33,9 @@ Core administration is private. A public application has its own authentication 
 
 ## Your installation and account
 
-<<<<<<< HEAD
-In an account-linking deployment, open **Integrations → Extaas Connect → Configuration** and choose **Connect account**. Compare the confirmation code in [OUX Self-service](https://iseteenindus.oux.ee/en/account) before approving. Your invoices are also available in Self-service.
-=======
 When account linking is enabled on your installation, open **Integrations → Extaas Connect → Configuration** and choose **Connect account**. Compare the confirmation code in [OUX Self-service](https://iseteenindus.oux.ee/en/account) before approving. Your invoices are available in Self-service.
 
 Account linking and paid access are separate checks. Linking alone does not grant paid access. New billing was verified in Stripe test mode on 27 October 2026: a paid ecosystem subscription through the browser, partial/full refunds, renewal and cancellation. Reactivating the same subscription before its period ends was also verified without a new joining fee. The production purchase flow, production access issuance and the new RTSP to ONVIF client are not finished. Tested components are not an available production sales service; existing paid periods must survive the migration.
->>>>>>> eb468bb28b8c8228c95ffbe665daed2eed3fc80e
 
 An installed copy survives source removal. Reconnect its source before requesting updates. Removing the installation or its persistent data is a separate action.
 
@@ -73,13 +51,10 @@ The navigation is grouped by purpose:
 - **System** (`/system/settings`, `/system/environments`, `/system/logs`): administration, environment groups and runtime events.
 
 Jobs shows running and waiting work and retains errors; successful work disappears after completion. Automations currently runs saved workflows explicitly. Installed package trigger definitions do not yet connect provider events automatically. Do not rely on an unattended event workflow until its source and delivery path are implemented and tested.
-<<<<<<< HEAD
-=======
 
 In a Core version with event-draft support, open the workflow start step and use **Start this workflow** to choose a manual start or an installed package event. Event choices and configuration fields come from the package, not arbitrary user-written code. Changing the start preserves its connected branches. For example, Resend 1.1.9 declares email-open, failure and contact-change events.
 
 **Event draft · inactive** means an inactive draft. Saving does not register a webhook, grant credentials or activate automatic execution. The draft pins the selected package version; recheck the selection after disabling or updating that package. Select **Manually — press Run** for explicit testing. Production automatic execution still requires a separately verified event ingress and a confirmed workflow subscription.
->>>>>>> eb468bb28b8c8228c95ffbe665daed2eed3fc80e
 
 Workspace is actively developed. Validate your own workflow before production use; package installation is not evidence that every feature has been tested.
 

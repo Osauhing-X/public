@@ -79,11 +79,7 @@ my-workspace-packages/
     package.json
     server/actions.js
     api/                 # deklareeritud käsitlejad ja API leping
-<<<<<<< HEAD
-    docs/                # seadistus, päringud, näited ja kuupäevaga teenusepiirid
-=======
     docs/                # valikuline: juhendid, näited ja kuupäevaga teenusepiirid
->>>>>>> eb468bb28b8c8228c95ffbe665daed2eed3fc80e
     cron/                # valikuline
     automation/          # valikulised triggers/conditions/actions/options
   applications/example-site/
@@ -94,11 +90,7 @@ my-workspace-packages/
     cron/                # valikuline, vastavalt manifesti lepingule
 ```
 
-<<<<<<< HEAD
-Igal paketil on manifest ja selle juures peaks olema seadistust ning piiranguid selgitav README. Moodul ja rakendus võivad lisada CHANGELOG.md ning DOCS.md või docs/ kausta. Node-näidete package.json sisaldab `{"type":"module","private":true}`; npm-sõltuvuste kasutamisel lisa versioonitud lockfile. Staatiline veeb vajab ainult manifesti ja avalikke faile.
-=======
 Kõigi kolme paketiliigi juures on README kohustuslik. Mooduli ja Applicationi CHANGELOG.md ning DOCS.md on valikulised; integratsiooni CHANGELOG.md ja api/ on kohustuslikud, docs/ valikuline. Node-näidete package.json sisaldab `{"type":"module","private":true}`; npm-sõltuvuste kasutamisel lisa versioonitud lockfile. Staatiline veeb ei vaja Node’i package.json faili, kuid vajab endiselt manifesti, README-d ja enda avalikke faile.
->>>>>>> eb468bb28b8c8228c95ffbe665daed2eed3fc80e
 
 Kaustad on autorlusreegel, mitte ligipääsuõigus. Kutsutavad käsitlejad ja ajastused tuleb manifestis deklareerida; api/, cron/ või automation/ lisamine üksi ei ava endpoint’i, käivita tööd ega anna ligipääsu teise paketi andmetele. Tühja valikulise kausta saab Gitis säilitada .gitkeep failiga. Hoia olemasoleva paketi käsitlejate teekonnad laiendamisel stabiilsena.
 

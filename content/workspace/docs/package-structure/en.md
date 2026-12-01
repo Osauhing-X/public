@@ -79,11 +79,7 @@ my-workspace-packages/
     package.json
     server/actions.js
     api/                 # declared provider handlers and API contract
-<<<<<<< HEAD
-    docs/                # setup, payloads, examples and dated provider limits
-=======
     docs/                # optional guides, examples and dated provider limits
->>>>>>> eb468bb28b8c8228c95ffbe665daed2eed3fc80e
     cron/                # optional
     automation/          # optional triggers/conditions/actions/options
   applications/example-site/
@@ -94,11 +90,7 @@ my-workspace-packages/
     cron/                # optional, subject to the manifest contract
 ```
 
-<<<<<<< HEAD
-Every package needs a manifest and should include a README explaining setup and limitations. Modules and applications may also include CHANGELOG.md and DOCS.md or docs/. Node examples use a package.json containing `{"type":"module","private":true}`; add a committed lockfile when using npm dependencies. A plain static site needs only its manifest and public files.
-=======
 README is required for all three package types. CHANGELOG.md and DOCS.md are optional for modules and Applications; an integration requires CHANGELOG.md and api/, while docs/ is optional. Node examples use a package.json containing `{"type":"module","private":true}`; add a committed lockfile when using npm dependencies. A plain static site needs no Node package.json, but still requires a manifest, README and its own public files.
->>>>>>> eb468bb28b8c8228c95ffbe665daed2eed3fc80e
 
 Folders are an authoring convention, not permission grants. Declare callable handlers and schedules in the manifest; adding api/, cron/ or automation/ alone does not enable endpoints, execution or access to another package. Empty optional folders can be retained with a .gitkeep file. Keep existing handler paths stable when extending an installed package.
 
