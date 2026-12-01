@@ -36,7 +36,7 @@ article > .oux-company :is(h1, h2){--c_override: var(--reverse);}
 .oux-company .arrow-link{display:inline-flex;align-items:center;gap:9px;color:#f5d894;font-size:.88rem;font-weight:750;min-height:44px}
 .oux-company .arrow-link svg{width:1em;height:1em;flex:none}
 .oux-company .card{min-width:0;border:1px solid #443e34;background:var(--panel);border-radius:12px;padding:clamp(14px,2.6vw,23px)}
-.oux-company .profile{display:grid;grid-template-columns:clamp(56px,8vw,86px) minmax(0,1fr);gap:14px;align-items:center;background:linear-gradient(130deg,#2c261b,#1b1a17 85%)}
+.oux-company .profile{display:grid;grid-template-columns:clamp(56px,8vw,86px) minmax(0,1fr);gap:8px 14px;align-items:start;background:linear-gradient(130deg,#2c261b,#1b1a17 85%)}
 .oux-company .profile img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border:1px solid #5b523e;border-radius:8px}
 .oux-company .label{display:block;color:var(--gold);font-size:.68rem;letter-spacing:.09em;font-weight:800;text-transform:uppercase;margin-bottom:6px}
 .oux-company .card p{margin-top:6px}
@@ -45,12 +45,13 @@ article > .oux-company :is(h1, h2){--c_override: var(--reverse);}
 .oux-company .promo{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-size:.78rem;color:#e8dbbd}
 .oux-company .promo code{padding:3px 8px;border:1px solid #745f37;border-radius:5px;background:#332719;color:#ffdd91;font-size:.85rem;font-weight:750;letter-spacing:.1em}
 @container oux-company (max-width:620px){.oux-company .age-card{padding:2.4cqw 2.4cqw 2.9cqw}.oux-company .age-caption{margin-top:2cqw}}
-.oux-company .network > div.masonry{display:block;min-inline-size:0;max-inline-size:100%;columns:3 350px;column-gap:clamp(20px,3vw,32px);margin-top:22px}
-.oux-company .network > div.masonry > section{display:inline-block;vertical-align:top;inline-size:100%;min-inline-size:0;max-inline-size:100%;break-inside:avoid;break-inside:avoid-column;margin:0 0 20px;padding:0}
-.oux-company .network > div.masonry section>h3{margin:0 0 11px}
-.oux-company .network > div.masonry .team-cards{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
-.oux-company .network > div.masonry .card{inline-size:100%;min-inline-size:0;max-inline-size:100%;margin:0;overflow-wrap:anywhere;break-inside:avoid;break-inside:avoid-column}
-.oux-company .network > div.masonry .card > div{min-inline-size:0}
+.oux-company .network > div.masonry{display:block;min-inline-size:0;max-inline-size:100%;columns:3 350px;column-gap:10px;margin-top:22px}
+@container oux-company (max-width:709px){.oux-company .network > div.masonry{column-width:250px}}
+.oux-company .network > div.masonry > .card{inline-size:100%;min-inline-size:0;max-inline-size:100%;margin:0 0 10px;overflow-wrap:anywhere;break-inside:avoid;break-inside:avoid-column}
+.oux-company .network > div.masonry > .card > div{min-inline-size:0}
+.oux-company .network > div.masonry > .connection-body{display:flow-root}
+.oux-company .network > div.masonry .card-category{margin:0 0 6px;color:var(--gold);font-size:.72rem;letter-spacing:.07em;text-transform:uppercase}
+.oux-company .network > div.masonry .profile .card-category{grid-column:1/-1;margin:0}
 .oux-company .connection-body{background:linear-gradient(125deg,#211e18,#1b1a17 85%);overflow-wrap:anywhere}
 .oux-company .brand-guide h2{margin-top:.22em}
 .oux-company .brand-row{margin-top:clamp(17px,2.4vw,27px)}
@@ -65,7 +66,7 @@ article > .oux-company :is(h1, h2){--c_override: var(--reverse);}
 @container oux-company (max-width:480px){.oux-company .brand-guide{--brand-gap:5px}.oux-company .brand-grid figcaption,.oux-company .swatch-caption{padding-inline:6px}.oux-company .palette code{font-size:.67rem}}
 .oux-company .direction-copy>h3{margin:0 0 6px}
 .oux-company .direction-copy>p+h3{margin-top:16px}
-.oux-company .network > div.masonry h4{margin:0;font-size:clamp(1rem,2.4vw,1.34rem);letter-spacing:-.035em;line-height:1.18}
+.oux-company .network > div.masonry :is(h4,.card-title){margin:0;font-size:clamp(1rem,2.4vw,1.34rem);letter-spacing:-.035em;line-height:1.18}
 .oux-company .shell-palette{max-width:min(100%,max(calc(var(--brand-card-min) * 2 + var(--brand-gap)),calc((100% - var(--brand-gap)) * 2 / 3)))}
 .oux-company .brand-intro{margin-top:8px;max-width:67ch;color:var(--muted);font-size:.95rem;text-wrap:pretty}
 @property --oux-company-rainbow-color {
@@ -150,23 +151,19 @@ article:has(> .oux-company) {
 <span class="eyebrow">Network</span>
 <h2 id="network-title">People and organisations</h2>
 <div class="masonry">
-<section class="team" aria-labelledby="team-title">
-<h3 id="team-title">Team</h3>
-<div class="team-cards">
-<div class="card profile">
+<section class="card profile" aria-labelledby="team-title">
+<h3 class="card-category" id="team-title">Team</h3>
 <img src="https://raw.githubusercontent.com/Osauhing-X/public/www/content/oux.ee/pages/company/ceo.jpg" alt="" width="65" height="65">
 <div><span class="label">Founder and developer</span><h4>Taavi Toodu</h4><p>Qualified junior IT systems specialist (Estonian Qualifications Framework level 4) and Svelte developer.</p></div>
-</div>
-<div class="card open"><div class="plus" aria-hidden="true">+</div><div><h4>Room to grow</h4><p>Osaühing X is currently a one-person company. As the business grows, we will look for new people to join us.</p></div></div>
-</div>
 </section>
-<section aria-labelledby="partners-title">
-<h3 id="partners-title">Business partners</h3>
-<div class="card connection-body"><h4>Veebimajutus.ee</h4><p>Web hosting partner.</p><div class="promo">Promo code <code>OUX</code></div></div>
+<section class="card open" aria-labelledby="growth-title"><div class="plus" aria-hidden="true">+</div><div><h3 class="card-title" id="growth-title">Room to grow</h3><p>Osaühing X is currently a one-person company. As the business grows, we will look for new people to join us.</p></div></section>
+<section class="card connection-body" aria-labelledby="partners-title">
+<h3 class="card-category" id="partners-title">Business partners</h3>
+<h4>Veebimajutus.ee</h4><p>Web hosting partner.</p><div class="promo">Promo code <code>OUX</code></div>
 </section>
-<section aria-labelledby="collab-title">
-<h3 id="collab-title">Collaboration</h3>
-<div class="card connection-body"><h4>Pärnu County Development Centre</h4><p>Business incubator: shaping the Osaühing X business model and developing Workspace.</p></div>
+<section class="card connection-body" aria-labelledby="collab-title">
+<h3 class="card-category" id="collab-title">Collaboration</h3>
+<h4>Pärnu County Development Centre</h4><p>Business incubator: shaping the Osaühing X business model and developing Workspace.</p>
 </section>
 </div>
 </section>
