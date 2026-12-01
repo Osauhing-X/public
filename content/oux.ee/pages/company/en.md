@@ -35,7 +35,6 @@ article > .oux-company :is(h1, h2){--c_override: var(--reverse);}
 .oux-company .card p{color:var(--muted);font-size:.92rem;text-wrap:pretty}
 .oux-company .arrow-link{display:inline-flex;align-items:center;gap:9px;color:#f5d894;font-size:.88rem;font-weight:750;min-height:44px}
 .oux-company .arrow-link svg{width:1em;height:1em;flex:none}
-.oux-company .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:17px}
 .oux-company .card{min-width:0;border:1px solid #443e34;background:var(--panel);border-radius:12px;padding:clamp(14px,2.6vw,23px)}
 .oux-company .profile{display:grid;grid-template-columns:clamp(56px,8vw,86px) minmax(0,1fr);gap:14px;align-items:center;background:linear-gradient(130deg,#2c261b,#1b1a17 85%)}
 .oux-company .profile img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border:1px solid #5b523e;border-radius:8px}
@@ -45,11 +44,13 @@ article > .oux-company :is(h1, h2){--c_override: var(--reverse);}
 .oux-company .open .plus{display:grid;place-items:center;width:34px;height:34px;border:1px dashed #7b6850;border-radius:50%;color:#e9cb8b;font-size:1.2rem;line-height:1}
 .oux-company .promo{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-size:.78rem;color:#e8dbbd}
 .oux-company .promo code{padding:3px 8px;border:1px solid #745f37;border-radius:5px;background:#332719;color:#ffdd91;font-size:.85rem;font-weight:750;letter-spacing:.1em}
-@container oux-company (max-width:620px){.oux-company .grid{gap:9px}.oux-company .age-card{padding:2.4cqw 2.4cqw 2.9cqw}.oux-company .age-caption{margin-top:2cqw}}
-.oux-company .network-split{columns:3 350px;column-gap:clamp(20px,3vw,32px);margin-top:22px}
-.oux-company .network-split>section{display:inline-block;vertical-align:top;inline-size:100%;break-inside:avoid;margin:0 0 20px}
-.oux-company .network-split section>h3{margin:0 0 11px}
-.oux-company .network-split .grid{margin-top:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+@container oux-company (max-width:620px){.oux-company .age-card{padding:2.4cqw 2.4cqw 2.9cqw}.oux-company .age-caption{margin-top:2cqw}}
+.oux-company .network > div.masonry{display:block;min-inline-size:0;max-inline-size:100%;columns:3 350px;column-gap:clamp(20px,3vw,32px);margin-top:22px}
+.oux-company .network > div.masonry > section{display:inline-block;vertical-align:top;inline-size:100%;min-inline-size:0;max-inline-size:100%;break-inside:avoid;break-inside:avoid-column;margin:0 0 20px;padding:0}
+.oux-company .network > div.masonry section>h3{margin:0 0 11px}
+.oux-company .network > div.masonry .team-cards{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.oux-company .network > div.masonry .card{inline-size:100%;min-inline-size:0;max-inline-size:100%;margin:0;overflow-wrap:anywhere;break-inside:avoid;break-inside:avoid-column}
+.oux-company .network > div.masonry .card > div{min-inline-size:0}
 .oux-company .connection-body{background:linear-gradient(125deg,#211e18,#1b1a17 85%);overflow-wrap:anywhere}
 .oux-company .brand-guide h2{margin-top:.22em}
 .oux-company .brand-row{margin-top:clamp(17px,2.4vw,27px)}
@@ -64,7 +65,7 @@ article > .oux-company :is(h1, h2){--c_override: var(--reverse);}
 @container oux-company (max-width:480px){.oux-company .brand-guide{--brand-gap:5px}.oux-company .brand-grid figcaption,.oux-company .swatch-caption{padding-inline:6px}.oux-company .palette code{font-size:.67rem}}
 .oux-company .direction-copy>h3{margin:0 0 6px}
 .oux-company .direction-copy>p+h3{margin-top:16px}
-.oux-company .network-split h4{margin:0;font-size:clamp(1rem,2.4vw,1.34rem);letter-spacing:-.035em;line-height:1.18}
+.oux-company .network > div.masonry h4{margin:0;font-size:clamp(1rem,2.4vw,1.34rem);letter-spacing:-.035em;line-height:1.18}
 .oux-company .shell-palette{max-width:min(100%,max(calc(var(--brand-card-min) * 2 + var(--brand-gap)),calc((100% - var(--brand-gap)) * 2 / 3)))}
 .oux-company .brand-intro{margin-top:8px;max-width:67ch;color:var(--muted);font-size:.95rem;text-wrap:pretty}
 @property --oux-company-rainbow-color {
@@ -148,10 +149,10 @@ article:has(> .oux-company) {
 <section class="block network" aria-labelledby="network-title">
 <span class="eyebrow">Network</span>
 <h2 id="network-title">People and organisations</h2>
-<div class="network-split">
+<div class="masonry">
 <section class="team" aria-labelledby="team-title">
 <h3 id="team-title">Team</h3>
-<div class="grid">
+<div class="team-cards">
 <div class="card profile">
 <img src="https://raw.githubusercontent.com/Osauhing-X/public/www/content/oux.ee/pages/company/ceo.jpg" alt="" width="65" height="65">
 <div><span class="label">Founder and developer</span><h4>Taavi Toodu</h4><p>Qualified junior IT systems specialist (Estonian Qualifications Framework level 4) and Svelte developer.</p></div>
