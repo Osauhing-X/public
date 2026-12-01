@@ -6,8 +6,8 @@
 .oux-pricing a { color: inherit; }
 .oux-pricing .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--gold); font-size: 11px; font-weight: 800; letter-spacing: 0.15em; text-transform: uppercase; }
 .oux-pricing .eyebrow::before { content: ""; width: 20px; height: 1px; background: currentcolor; }
-.oux-pricing .hero { position: relative; overflow: hidden; padding: 30px; border: 1px solid rgb(66, 64, 56); border-radius: 14px; background: radial-gradient(at 100% 0%, rgba(242, 200, 90, 0.1), transparent 50%), linear-gradient(135deg, rgb(34, 33, 29), rgb(23, 23, 23) 70%); }
-.oux-pricing .hero::after { content: "X"; position: absolute; right: -12px; top: -66px; font-size: 250px; font-weight: 900; line-height: 1; color: rgba(242, 200, 90, 0.035); pointer-events: none; }
+.oux-pricing .hero { padding-block-start: 24px; }
+article:has(> .oux-pricing)::after { content: "X"; position: absolute; z-index: -1; right: -12px; top: -66px; font-size: 250px; font-weight: 900; line-height: 1; color: rgba(242, 200, 90, 0.035); pointer-events: none; }
 .oux-pricing .hero h1 { position: relative; margin: 18px 0px 10px; font-size: clamp(34px, 7vw, 56px); font-weight: 770; letter-spacing: -0.065em; line-height: 1.05; }
 .oux-pricing .hero h1 span { color: var(--gold); }
 .oux-pricing .hero p { position: relative; max-width: 480px; margin: 0px; color: rgb(209, 206, 197); font-size: 14px; line-height: 1.7; }
@@ -62,7 +62,6 @@
 .oux-pricing .legal a { text-underline-offset: 3px; }
 .oux-pricing .footnote { margin-top: 23px; color: rgb(142, 140, 135); font-size: 11px; font-style: italic; }
 @container oux-pricing (max-width: 540px) {
-.oux-pricing .hero { padding: 23px 19px; }
 .oux-pricing .rates { grid-template-columns: 1fr; }
 .oux-pricing .focus-tab { font-size: 11px; gap: 6px; }
 .oux-pricing .focus-tab svg { width: 18px; height: 18px; }
@@ -148,7 +147,15 @@
 .oux-pricing .focus-tab { gap: 4px; padding: 10px 2px; font-size: 10px; }
 .oux-pricing .focus-tab svg { width: 20px; height: 20px; }
 }
-article:has(> .oux-pricing) { min-width: 0; max-width: 100%; }
+article:has(> .oux-pricing) {
+  isolation: isolate;
+  position: relative;
+  min-width: 0;
+  max-width: 100%;
+  border: 1px solid #424038 !important;
+  overflow: hidden;
+  background: radial-gradient(at 100% 0%, rgba(242, 200, 90, 0.1), transparent 50%), linear-gradient(135deg, rgb(34, 33, 29), rgb(23, 23, 23) 70%) !important;
+}
 .oux-pricing { container: oux-pricing / inline-size; display: block; min-width: 0; width: 100%; max-width: 100%; font: 15px/1.6 Inter, ui-sans-serif, system-ui, sans-serif; color: var(--text); white-space: normal; overflow-wrap: anywhere; }
 .oux-pricing, .oux-pricing *, .oux-pricing *::before, .oux-pricing *::after { box-sizing: border-box; }
 .oux-pricing :is(header,section,div,p,h1,:is(h2, [role="heading"][aria-level="2"]),:is(h3, [role="heading"][aria-level="3"]),ul,li,small,span,a,button,summary) { white-space: normal; }
@@ -164,11 +171,7 @@ article:has(> .oux-pricing) { min-width: 0; max-width: 100%; }
 .oux-pricing .connect-prices dt { font-size: 12px; }
 .oux-pricing .connect-prices dd { margin: 0; font-size: 16px; font-weight: 780; }
 .oux-pricing .connect-prices small { color: var(--muted); font-size: 11px; font-weight: 450; }
-.oux-pricing .connect-saving { color: var(--gold); }
-.oux-pricing .other-services { margin-top: 16px; }
-.oux-pricing .other-services summary { justify-content: space-between; }
-.oux-pricing .other-services .details-body :is(h3, [role="heading"][aria-level="3"]) { font-size: 15px; margin: 0 0 5px; }
-.oux-pricing .other-services .details-body p + :is(h3, [role="heading"][aria-level="3"]) { margin-top: 16px; }
+.oux-pricing .connect-prices .connect-saving { flex-basis: 100%; color: var(--gold); font-size: 12px; font-weight: 650; }
 .oux-pricing .quote .quote-title { margin-top: 15px; }
 @container oux-pricing (max-width: 540px) { .oux-pricing .rates { grid-template-columns: minmax(0, 1fr); } }
 @container oux-pricing (max-width: 385px) { .oux-pricing .focus-tablist { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -204,13 +207,13 @@ article:has(> .oux-pricing) { min-width: 0; max-width: 100%; }
 <div class="journey-item"><div aria-hidden="true" class="journey-marker"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" fill="#1c1c1c" r="3"/><circle cx="15" cy="17" fill="#1c1c1c" r="3"/></svg></div><div class="journey-body"><div class="journey-top"><span class="journey-index">03 / SETUP</span><strong>We can set it up if you like</strong></div><p>If needed, we connect and configure the devices in software. On-site work follows IT support pricing.</p></div></div>
 </div>
 <div class="notice"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 3 2 21h20L12 3Z"/><path d="M12 9v5m0 3v1"/></svg><p><strong>230 V and physical installation.</strong> We can advise on compatible smart devices that run on 230 V. We do not connect mains power, change wiring or carry out other electrical work. Use a qualified electrician for that work. Physical installation is generally handled by you or a specialist.</p></div></div><div aria-labelledby="tab-it" class="focus-panel" hidden="" id="panel-it" role="tabpanel" tabindex="0"><div class="panel-intro"><span class="section-num">03 / IT SUPPORT</span><div role="heading" aria-level="2">IT support</div><p>We help troubleshoot technical issues and set up software and devices. IT support is available by arrangement.</p></div><div class="extra-services"><div class="rate extra-rate"><div class="rate-top"><span class="rate-label">IT support</span></div><p>Troubleshooting minor technical issues and setting up software and devices, by arrangement.</p><div class="price">€18.73 <small>/ hour</small></div></div></div></div><div aria-labelledby="tab-extra" class="focus-panel" hidden="" id="panel-extra" role="tabpanel" tabindex="0"><div class="panel-intro"><span class="section-num">04 / ADDITIONAL SERVICES</span><div role="heading" aria-level="2">Additional services</div><p>Set up Workspace or unlock premium content and features with Connect Premium.</p></div>
-<div class="extra-services"><div class="rate extra-rate"><div class="rate-top"><span class="rate-label">Workspace setup</span></div><p>Get your existing Workspace ready to use: initial setup and user onboarding. New modules and features are covered under development services.</p><div class="extra-rate-footer">IT support hourly rate or an agreed price</div></div><div class="rate featured extra-rate connect-premium"><div class="rate-top"><span class="rate-label">Connect Premium</span></div><p>Access premium content and features in Workspace Core.</p><dl class="connect-prices"><div><dt>Billed monthly</dt><dd>€5 <small>/ day</small></dd></div><div><dt>One-time purchase</dt><dd>€10 <small>/ day</small></dd></div></dl><p class="connect-saving">50% less per day than a one-time purchase.</p></div></div>
+<div class="extra-services"><div class="rate extra-rate"><div class="rate-top"><span class="rate-label">Workspace setup</span></div><p>Get your existing Workspace ready to use: initial setup and user onboarding. New modules and features are covered under development services.</p><div class="extra-rate-footer">IT support hourly rate or an agreed price</div></div><div class="rate featured extra-rate connect-premium"><div class="rate-top"><span class="rate-label">Connect Premium</span></div><p>Access premium content and features in Workspace Core.</p><dl class="connect-prices"><div><dt>Billed monthly</dt><dd>€5 <small>/ day</small></dd><dd class="connect-saving">Save 50% per day</dd></div><div><dt>One-time purchase</dt><dd>€10 <small>/ day</small></dd></div></dl></div></div>
 </div></div></section>
 <section aria-labelledby="quote-title" class="section quote">
 <span class="eyebrow">LET’S TALK ABOUT YOUR PROJECT</span><h2 id="quote-title" class="quote-title">Have an idea?<br/>Let’s find a solution.</h2>
 <p>Tell us what you need, what you’re trying to achieve or what’s getting in the way. We’ll put together a quote based on the scope and complexity of the work.</p>
 <a class="button" href="mailto:mail@oux.ee?subject=Quote%20request">Request a quote <span aria-hidden="true">↗</span></a>
 </section>
-<section aria-labelledby="account-title" class="legal account-section"><div class="account-copy"><h2 id="account-title">Your services in one place</h2><p>View your <strong>invoices, orders and active services</strong> in the customer portal at <a class="account-plain-link" href="https://iseteenindus.oux.ee/" rel="noopener noreferrer" target="_blank">iseteenindus.oux.ee</a>.</p></div></section><section aria-labelledby="terms-title" class="legal"><h2 id="terms-title">Terms and responsibility</h2><p>Before work begins, we agree on the scope, estimated cost and, where needed, the schedule. For larger or ongoing projects, we recommend a fixed-price quote.</p><ul><li>We tell you about any third-party costs, such as licences and subscriptions, before you order.</li><li>We carry out services with professional care and in accordance with Estonian law.</li><li>Deadlines, warranties and liability depend on the work and are set out in the quote or contract.</li><li>Orders are subject to our <a href="https://extaas.com/@/legal-documents/terms-of-sale">terms of sale</a>.</li></ul><details class="other-services"><summary><strong>Device installation and website maintenance</strong><span class="toggle" aria-hidden="true">+</span></summary><div class="details-body"><div role="heading" aria-level="3">General device installation · €24.35/hour</div><p>Agreed physical installation, connection and basic setup. This excludes drilling, structural changes and work on mains electricity. Smart home selection and setup follow the rates in the Smart home tab.</p><div role="heading" aria-level="3">Monthly website maintenance · approximately €100/month</div><p>The final price depends on the platform and agreed workload. CMS maintenance is available by agreement after a technical review. We only maintain custom web apps that we built from start to finish.</p></div></details></section>
+<section aria-labelledby="account-title" class="legal account-section"><div class="account-copy"><h2 id="account-title">Your services in one place</h2><p>View your <strong>invoices, orders and active services</strong> in the customer portal at <a class="account-plain-link" href="https://iseteenindus.oux.ee/" rel="noopener noreferrer" target="_blank">iseteenindus.oux.ee</a>.</p></div></section><section aria-labelledby="terms-title" class="legal"><h2 id="terms-title">Terms and responsibility</h2><p>Before work begins, we agree on the scope, estimated cost and, where needed, the schedule. For larger or ongoing projects, we recommend a fixed-price quote.</p><ul><li>We tell you about any third-party costs, such as licences and subscriptions, before you order.</li><li>We carry out services with professional care and in accordance with Estonian law.</li><li>Deadlines, warranties and liability depend on the work and are set out in the quote or contract.</li><li>Orders are subject to our <a href="https://extaas.com/@/legal-documents/terms-of-sale">terms of sale</a>.</li></ul></section>
 <p class="footnote">This price list applies until it is updated. We’ll let you know about any price change before a new job or quote is confirmed.</p>
 </div>

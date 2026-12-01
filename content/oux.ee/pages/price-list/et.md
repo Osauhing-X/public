@@ -6,8 +6,8 @@
 .oux-pricing a { color: inherit; }
 .oux-pricing .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--gold); font-size: 11px; font-weight: 800; letter-spacing: 0.15em; text-transform: uppercase; }
 .oux-pricing .eyebrow::before { content: ""; width: 20px; height: 1px; background: currentcolor; }
-.oux-pricing .hero { position: relative; overflow: hidden; padding: 30px; border: 1px solid rgb(66, 64, 56); border-radius: 14px; background: radial-gradient(at 100% 0%, rgba(242, 200, 90, 0.1), transparent 50%), linear-gradient(135deg, rgb(34, 33, 29), rgb(23, 23, 23) 70%); }
-.oux-pricing .hero::after { content: "X"; position: absolute; right: -12px; top: -66px; font-size: 250px; font-weight: 900; line-height: 1; color: rgba(242, 200, 90, 0.035); pointer-events: none; }
+.oux-pricing .hero { padding-block-start: 24px; }
+article:has(> .oux-pricing)::after { content: "X"; position: absolute; z-index: -1; right: -12px; top: -66px; font-size: 250px; font-weight: 900; line-height: 1; color: rgba(242, 200, 90, 0.035); pointer-events: none; }
 .oux-pricing .hero h1 { position: relative; margin: 18px 0px 10px; font-size: clamp(34px, 7vw, 56px); font-weight: 770; letter-spacing: -0.065em; line-height: 1.05; }
 .oux-pricing .hero h1 span { color: var(--gold); }
 .oux-pricing .hero p { position: relative; max-width: 480px; margin: 0px; color: rgb(209, 206, 197); font-size: 14px; line-height: 1.7; }
@@ -62,7 +62,6 @@
 .oux-pricing .legal a { text-underline-offset: 3px; }
 .oux-pricing .footnote { margin-top: 23px; color: rgb(142, 140, 135); font-size: 11px; font-style: italic; }
 @container oux-pricing (max-width: 540px) {
-.oux-pricing .hero { padding: 23px 19px; }
 .oux-pricing .rates { grid-template-columns: 1fr; }
 .oux-pricing .focus-tab { font-size: 11px; gap: 6px; }
 .oux-pricing .focus-tab svg { width: 18px; height: 18px; }
@@ -148,7 +147,15 @@
 .oux-pricing .focus-tab { gap: 4px; padding: 10px 2px; font-size: 10px; }
 .oux-pricing .focus-tab svg { width: 20px; height: 20px; }
 }
-article:has(> .oux-pricing) { min-width: 0; max-width: 100%; }
+article:has(> .oux-pricing) {
+  isolation: isolate;
+  position: relative;
+  min-width: 0;
+  max-width: 100%;
+  border: 1px solid #424038 !important;
+  overflow: hidden;
+  background: radial-gradient(at 100% 0%, rgba(242, 200, 90, 0.1), transparent 50%), linear-gradient(135deg, rgb(34, 33, 29), rgb(23, 23, 23) 70%) !important;
+}
 .oux-pricing { container: oux-pricing / inline-size; display: block; min-width: 0; width: 100%; max-width: 100%; font: 15px/1.6 Inter, ui-sans-serif, system-ui, sans-serif; color: var(--text); white-space: normal; overflow-wrap: anywhere; }
 .oux-pricing, .oux-pricing *, .oux-pricing *::before, .oux-pricing *::after { box-sizing: border-box; }
 .oux-pricing :is(header,section,div,p,h1,:is(h2, [role="heading"][aria-level="2"]),:is(h3, [role="heading"][aria-level="3"]),ul,li,small,span,a,button,summary) { white-space: normal; }
@@ -164,11 +171,7 @@ article:has(> .oux-pricing) { min-width: 0; max-width: 100%; }
 .oux-pricing .connect-prices dt { font-size: 12px; }
 .oux-pricing .connect-prices dd { margin: 0; font-size: 16px; font-weight: 780; }
 .oux-pricing .connect-prices small { color: var(--muted); font-size: 11px; font-weight: 450; }
-.oux-pricing .connect-saving { color: var(--gold); }
-.oux-pricing .other-services { margin-top: 16px; }
-.oux-pricing .other-services summary { justify-content: space-between; }
-.oux-pricing .other-services .details-body :is(h3, [role="heading"][aria-level="3"]) { font-size: 15px; margin: 0 0 5px; }
-.oux-pricing .other-services .details-body p + :is(h3, [role="heading"][aria-level="3"]) { margin-top: 16px; }
+.oux-pricing .connect-prices .connect-saving { flex-basis: 100%; color: var(--gold); font-size: 12px; font-weight: 650; }
 .oux-pricing .quote .quote-title { margin-top: 15px; }
 @container oux-pricing (max-width: 540px) { .oux-pricing .rates { grid-template-columns: minmax(0, 1fr); } }
 @container oux-pricing (max-width: 385px) { .oux-pricing .focus-tablist { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -204,13 +207,13 @@ article:has(> .oux-pricing) { min-width: 0; max-width: 100%; }
 <div class="journey-item"><div aria-hidden="true" class="journey-marker"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" fill="#1c1c1c" r="3"/><circle cx="15" cy="17" fill="#1c1c1c" r="3"/></svg></div><div class="journey-body"><div class="journey-top"><span class="journey-index">03 / KASUTUSELEVÕTT</span><strong>Seadistame soovi korral</strong></div><p>Vajaduse korral ühendame ja seadistame seadmed tarkvaraliselt. Kohapealsed tööd IT-toe hinnastuse alusel.</p></div></div>
 </div>
 <div class="notice"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 3 2 21h20L12 3Z"/><path d="M12 9v5m0 3v1"/></svg><p><strong>230 V ja füüsiline paigaldus.</strong> Aitame ka 230 V toitel töötavate nutiseadmete sobivust hinnata, kuid elektriühendusi, juhtmestiku muutmist ega muid elektritöid me ei teosta. Sellised tööd peab tegema vastava pädevusega elektrik. Seadmete füüsiline paigaldus jääb üldjuhul kliendile või spetsialistile.</p></div></div><div aria-labelledby="tab-it" class="focus-panel" hidden="" id="panel-it" role="tabpanel" tabindex="0"><div class="panel-intro"><span class="section-num">03 / IT-TUGI</span><div role="heading" aria-level="2">IT-tugi</div><p>Aitame tehniliste probleemide, tarkvara ja seadmete seadistamisega. IT-tugi on saadaval kokkuleppel.</p></div><div class="extra-services"><div class="rate extra-rate"><div class="rate-top"><span class="rate-label">IT-tugi</span></div><p>Väiksemate tehniliste probleemide diagnoosimine ja lahendamine, tarkvara ning seadmete seadistamine. Teenus kokkuleppel.</p><div class="price">18,73 € <small>/ tund</small></div></div></div></div><div aria-labelledby="tab-extra" class="focus-panel" hidden="" id="panel-extra" role="tabpanel" tabindex="0"><div class="panel-intro"><span class="section-num">04 / LISATEENUSED</span><div role="heading" aria-level="2">Täiendavad teenused</div><p>Seadista Workspace või ava Connect Premiumiga ligipääs tasulisele sisule ja funktsioonidele.</p></div>
-<div class="extra-services"><div class="rate extra-rate"><div class="rate-top"><span class="rate-label">Workspace’i seadistamine</span></div><p>Olemasoleva Workspace’i kasutuselevõtt, algseadistus ja kasutajate tööks ettevalmistamine. Uute moodulite ja funktsioonide arendus kuulub arendusteenuste alla.</p><div class="extra-rate-footer">IT-toe tunnihind või kokkuleppel</div></div><div class="rate featured extra-rate connect-premium"><div class="rate-top"><span class="rate-label">Connect Premium</span></div><p>Ligipääs Workspace Core’i tasulisele sisule ja funktsioonidele.</p><dl class="connect-prices"><div><dt>Kuutellimus</dt><dd>5 € <small>/ päev</small></dd></div><div><dt>Ühekordne ost</dt><dd>10 € <small>/ päev</small></dd></div></dl><p class="connect-saving">50% soodsam päevahind võrreldes ühekordse ostuga.</p></div></div>
+<div class="extra-services"><div class="rate extra-rate"><div class="rate-top"><span class="rate-label">Workspace’i seadistamine</span></div><p>Olemasoleva Workspace’i kasutuselevõtt, algseadistus ja kasutajate tööks ettevalmistamine. Uute moodulite ja funktsioonide arendus kuulub arendusteenuste alla.</p><div class="extra-rate-footer">IT-toe tunnihind või kokkuleppel</div></div><div class="rate featured extra-rate connect-premium"><div class="rate-top"><span class="rate-label">Connect Premium</span></div><p>Ligipääs Workspace Core’i tasulisele sisule ja funktsioonidele.</p><dl class="connect-prices"><div><dt>Kuutellimus</dt><dd>5 € <small>/ päev</small></dd><dd class="connect-saving">50% soodsam päevahind</dd></div><div><dt>Ühekordne ost</dt><dd>10 € <small>/ päev</small></dd></div></dl></div></div>
 </div></div></section>
 <section aria-labelledby="quote-title" class="section quote">
 <span class="eyebrow">Räägime sinu projektist</span><h2 id="quote-title" class="quote-title">Sul on idee?<br/>Leiame sellele lahenduse.</h2>
 <p>Kirjelda oma soovi, eesmärki või olemasolevat probleemi. Koostame personaalse hinnapakkumise, arvestades töö tegelikku mahtu ja keerukust.</p>
 <a class="button" href="mailto:mail@oux.ee?subject=Hinnapakkumise%20p%C3%A4ring">Küsi hinnapakkumist <span aria-hidden="true">↗</span></a>
 </section>
-<section aria-labelledby="account-title" class="legal account-section"><div class="account-copy"><h2 id="account-title">Sinu teenused ühes kohas</h2><p>Oma <strong>arveid, tellimusi ja kasutatavaid teenuseid</strong> saad vaadata <a class="account-plain-link" href="https://iseteenindus.oux.ee/" rel="noopener noreferrer" target="_blank">iseteenindus.oux.ee</a> kliendikeskkonnas, kus on kogu sinu teenustega seotud teave mugavalt ühes kohas.</p></div></section><section aria-labelledby="terms-title" class="legal"><h2 id="terms-title">Tingimused ja vastutus</h2><p>Enne tööde alustamist lepime kokku töö sisu, eeldatava maksumuse ning vajadusel ajakava. Mahukamate või püsivate projektide puhul soovitame fikseeritud pakkumist.</p><ul><li>Võimalikest kolmanda osapoole kuludest (nt litsentsid ja tellimused) teavitame enne tellimist.</li><li>Teenuseid osutatakse professionaalse hoolsusega ja vastavalt Eesti õigusaktidele.</li><li>Võimalikud tähtajad, garantii ja vastutuse ulatus sõltuvad konkreetsest tööst ning lepitakse kokku pakkumises või lepingus.</li><li>Teenuse tellimisel kehtivad meie <a href="https://extaas.com/@/legal-documents/terms-of-sale">müügitingimused</a>.</li></ul><details class="other-services"><summary><strong>Seadmete paigaldus ja veebilehe hooldus</strong><span class="toggle" aria-hidden="true">+</span></summary><div class="details-body"><div role="heading" aria-level="3">Seadmete üldpaigaldus · 24,35 €/tund</div><p>Kokkulepitud füüsiline paigaldus, ühendamine ja põhiseadistus. Hind ei hõlma puurimist, ehitustöid ega elektritöid. Nutikodu seadmete valikule ja seadistamisele kehtib targa kodu vahelehel toodud hind.</p><div role="heading" aria-level="3">Veebilehe kuuhooldus · ligikaudu 100 €/kuus</div><p>Lõplik hind sõltub platvormist ja kokkulepitud töömahust. CMS-lahendusi hooldame kokkuleppel pärast tehnilist ülevaatust. Rätseplahendusi hooldame ainult siis, kui oleme need algusest lõpuni ise loonud.</p></div></details></section>
+<section aria-labelledby="account-title" class="legal account-section"><div class="account-copy"><h2 id="account-title">Sinu teenused ühes kohas</h2><p>Oma <strong>arveid, tellimusi ja kasutatavaid teenuseid</strong> saad vaadata <a class="account-plain-link" href="https://iseteenindus.oux.ee/" rel="noopener noreferrer" target="_blank">iseteenindus.oux.ee</a> kliendikeskkonnas, kus on kogu sinu teenustega seotud teave mugavalt ühes kohas.</p></div></section><section aria-labelledby="terms-title" class="legal"><h2 id="terms-title">Tingimused ja vastutus</h2><p>Enne tööde alustamist lepime kokku töö sisu, eeldatava maksumuse ning vajadusel ajakava. Mahukamate või püsivate projektide puhul soovitame fikseeritud pakkumist.</p><ul><li>Võimalikest kolmanda osapoole kuludest (nt litsentsid ja tellimused) teavitame enne tellimist.</li><li>Teenuseid osutatakse professionaalse hoolsusega ja vastavalt Eesti õigusaktidele.</li><li>Võimalikud tähtajad, garantii ja vastutuse ulatus sõltuvad konkreetsest tööst ning lepitakse kokku pakkumises või lepingus.</li><li>Teenuse tellimisel kehtivad meie <a href="https://extaas.com/@/legal-documents/terms-of-sale">müügitingimused</a>.</li></ul></section>
 <p class="footnote">Hinnakiri kehtib kuni selle uuendamiseni. Jätame endale õiguse hindu muuta, teavitades sellest enne uue töö või pakkumise kinnitamist.</p>
 </div>
