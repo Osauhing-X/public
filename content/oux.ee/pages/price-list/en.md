@@ -6,8 +6,7 @@
 .oux-pricing a { color: inherit; }
 .oux-pricing .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--gold); font-size: 11px; font-weight: 800; letter-spacing: 0.15em; text-transform: uppercase; }
 .oux-pricing .eyebrow::before { content: ""; width: 20px; height: 1px; background: currentcolor; }
-.oux-pricing .hero { padding-block-start: 24px; }
-article:has(> .oux-pricing)::after { content: "X"; position: absolute; z-index: -1; right: -12px; top: -66px; font-size: 250px; font-weight: 900; line-height: 1; color: rgba(242, 200, 90, 0.035); pointer-events: none; }
+article:has(> .oux-pricing)::after { content: "X"; position: absolute; z-index: -1; right: -20px; top: -40px; font-family: 'happy_sans'; font-size: 250px; font-weight: 900; line-height: 1; color: rgba(242, 200, 90, 0.035); pointer-events: none; }
 .oux-pricing .hero h1 { position: relative; margin: 18px 0px 10px; font-size: clamp(34px, 7vw, 56px); font-weight: 770; letter-spacing: -0.065em; line-height: 1.05; }
 .oux-pricing .hero h1 span { color: var(--gold); }
 .oux-pricing .hero p { position: relative; max-width: 480px; margin: 0px; color: rgb(209, 206, 197); font-size: 14px; line-height: 1.7; }
@@ -127,7 +126,6 @@ article:has(> .oux-pricing)::after { content: "X"; position: absolute; z-index: 
 }
 .oux-pricing #panel-extra .extra-services { display: grid; grid-template-columns: repeat(2, minmax(0px, 1fr)); gap: 10px; margin-top: 20px; }
 .oux-pricing #panel-extra .extra-rate { min-height: 185px; }
-.oux-pricing #panel-extra .extra-rate-footer { margin-top: auto; padding-top: 18px; color: var(--gold); font-size: 13px; font-weight: 750; }
 @container oux-pricing (max-width: 540px) {
 .oux-pricing #panel-extra .extra-services { grid-template-columns: 1fr; }
 .oux-pricing #panel-extra .extra-rate { min-height: 0px; }
@@ -171,7 +169,7 @@ article:has(> .oux-pricing) {
 .oux-pricing .connect-prices dt { font-size: 12px; }
 .oux-pricing .connect-prices dd { margin: 0; font-size: 16px; font-weight: 780; }
 .oux-pricing .connect-prices small { color: var(--muted); font-size: 11px; font-weight: 450; }
-.oux-pricing .connect-prices .connect-saving { flex-basis: 100%; color: var(--gold); font-size: 12px; font-weight: 650; }
+.oux-pricing .connect-prices .connect-saving { margin-top: -5px; flex-basis: 100%; color: var(--gold); font-size: 12px; font-weight: 650; }
 .oux-pricing .quote .quote-title { margin-top: 15px; }
 @container oux-pricing (max-width: 540px) { .oux-pricing .rates { grid-template-columns: minmax(0, 1fr); } }
 @container oux-pricing (max-width: 385px) { .oux-pricing .focus-tablist { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -207,7 +205,7 @@ article:has(> .oux-pricing) {
 <div class="journey-item"><div aria-hidden="true" class="journey-marker"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" fill="#1c1c1c" r="3"/><circle cx="15" cy="17" fill="#1c1c1c" r="3"/></svg></div><div class="journey-body"><div class="journey-top"><span class="journey-index">03 / SETUP</span><strong>We can set it up if you like</strong></div><p>If needed, we connect and configure the devices in software. On-site work follows IT support pricing.</p></div></div>
 </div>
 <div class="notice"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 3 2 21h20L12 3Z"/><path d="M12 9v5m0 3v1"/></svg><p><strong>230 V and physical installation.</strong> We can advise on compatible smart devices that run on 230 V. We do not connect mains power, change wiring or carry out other electrical work. Use a qualified electrician for that work. Physical installation is generally handled by you or a specialist.</p></div></div><div aria-labelledby="tab-it" class="focus-panel" hidden="" id="panel-it" role="tabpanel" tabindex="0"><div class="panel-intro"><span class="section-num">03 / IT SUPPORT</span><div role="heading" aria-level="2">IT support</div><p>We help troubleshoot technical issues and set up software and devices. IT support is available by arrangement.</p></div><div class="extra-services"><div class="rate extra-rate"><div class="rate-top"><span class="rate-label">IT support</span></div><p>Troubleshooting minor technical issues and setting up software and devices, by arrangement.</p><div class="price">€18.73 <small>/ hour</small></div></div></div></div><div aria-labelledby="tab-extra" class="focus-panel" hidden="" id="panel-extra" role="tabpanel" tabindex="0"><div class="panel-intro"><span class="section-num">04 / ADDITIONAL SERVICES</span><div role="heading" aria-level="2">Additional services</div><p>Set up Workspace or unlock premium content and features with Connect Premium.</p></div>
-<div class="extra-services"><div class="rate extra-rate"><div class="rate-top"><span class="rate-label">Workspace setup</span></div><p>Get your existing Workspace ready to use: initial setup and user onboarding. New modules and features are covered under development services.</p><div class="extra-rate-footer">IT support hourly rate or an agreed price</div></div><div class="rate featured extra-rate connect-premium"><div class="rate-top"><span class="rate-label">Connect Premium</span></div><p>Access premium content and features in Workspace Core.</p><dl class="connect-prices"><div><dt>Billed monthly</dt><dd>€5 <small>/ day</small></dd><dd class="connect-saving">Save 50% per day</dd></div><div><dt>One-time purchase</dt><dd>€10 <small>/ day</small></dd></div></dl></div></div>
+<div class="extra-services"><div class="rate extra-rate"><div class="rate-top"><span class="rate-label">Workspace setup</span></div><p>Get your existing Workspace ready to use: initial setup and user onboarding. New modules and features are covered under development services.</p><div class="price"><small>IT support hourly rate or an agreed price</small></div></div><div class="rate featured extra-rate connect-premium"><div class="rate-top"><span class="rate-label">Connect Premium</span></div><p>Access premium content and features in Workspace Core.</p><dl class="connect-prices"><div><dt>Billed monthly</dt><dd>€5 <small>/ day</small></dd><dd class="connect-saving">Save 50% per day</dd></div><div><dt>One-time purchase</dt><dd>€10 <small>/ day</small></dd></div></dl></div></div>
 </div></div></section>
 <section aria-labelledby="quote-title" class="section quote">
 <span class="eyebrow">LET’S TALK ABOUT YOUR PROJECT</span><h2 id="quote-title" class="quote-title">Have an idea?<br/>Let’s find a solution.</h2>

@@ -6,8 +6,7 @@
 .oux-info a { color: inherit; }
 .oux-info .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--gold); font-size: 11px; font-weight: 800; letter-spacing: 0.15em; text-transform: uppercase; }
 .oux-info .eyebrow::before { content: ""; width: 20px; height: 1px; background: currentcolor; }
-.oux-info .hero { padding-block-start: 24px; }
-article:has(> .oux-info)::after { content: "X"; position: absolute; z-index: -1; right: -8px; top: -58px; font-size: 235px; font-weight: 900; line-height: 1; color: rgba(242, 200, 90, 0.043); pointer-events: none; }
+article:has(> .oux-info)::after { content: "X"; position: absolute; z-index: -1; right: -20px; top: -40px; font-family: 'happy_sans'; font-size: 235px; font-weight: 900; line-height: 1; color: rgba(242, 200, 90, 0.043); pointer-events: none; }
 .oux-info .hero h1 { margin: 17px 0px 10px; font-size: clamp(34px, 7vw, 54px); font-weight: 780; letter-spacing: -0.065em; line-height: 1.08; }
 .oux-info .hero h1 span { color: var(--gold); }
 .oux-info .hero p { max-width: 475px; margin: 0px; color: rgb(209, 206, 197); font-size: 14px; line-height: 1.7; }
