@@ -110,6 +110,11 @@
     "network": "workspace"
   },
   {
+    "source": "content/workspace/blog/2026/workspace-core-self-hosted",
+    "path": "/blog/2026/workspace-core-self-hosted",
+    "network": "workspace"
+  },
+  {
     "source": "content/workspace/legal-documents/b2b-service-agreement",
     "path": "/legal-documents/b2b-service-agreement",
     "network": "workspace"

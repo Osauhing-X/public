@@ -1,7 +1,10 @@
 # Tutorial: create a web application
 
+<<<<<<< HEAD
+=======
 See the [required and optional Application structure](/en/docs/package-structure). Own code, `manifest.json` and `README.md` are required; `CHANGELOG.md`, `DOCS.md`, `cron/` and `api/` are optional.
 
+>>>>>>> eb468bb28b8c8228c95ffbe665daed2eed3fc80e
 An application can be a managed Node process or a plain HTML website. Choose static serving when no server-side logic is needed; use Node for authentication, integration calls or dynamic endpoints.
 
 ## Plain HTML: no build or custom server

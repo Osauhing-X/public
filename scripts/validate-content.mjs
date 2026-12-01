@@ -4,6 +4,14 @@ import {fileURLToPath} from 'node:url';
 
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 const errors=[];
+<<<<<<< HEAD
+const fail=(file,message)=>errors.push(`${relative(root,file)}: ${message}`);
+const walk=folder=>readdirSync(folder,{withFileTypes:true}).flatMap(entry=>entry.isDirectory()?walk(join(folder,entry.name)):entry.isFile()?[join(folder,entry.name)]:[]);
+const files=walk(join(root,'content'));
+const jsonFiles=[join(root,'routes.json'),...files.filter(file=>file.endsWith('.json'))];
+const parsed=new Map();
+for(const file of jsonFiles){try{parsed.set(file,JSON.parse(readFileSync(file,'utf8')));}catch(error){fail(file,`Invalid JSON: ${error.message}`);}}
+=======
 const retired=/https?:\/\/(?:workspace\.extaas\.com|buymeacoffee\.com\/extaas)(?:[/\s)"?#]|$)|popover=contact_popover\b/;
 const fail=(file,message)=>errors.push(`${relative(root,file)}: ${message}`);
 const walk=folder=>readdirSync(folder,{withFileTypes:true}).flatMap(entry=>entry.isDirectory()?walk(join(folder,entry.name)):entry.isFile()?[join(folder,entry.name)]:[]);
@@ -17,6 +25,7 @@ for(const file of jsonFiles){try{
   parsed.set(file,JSON.parse(text));
   if(retired.test(text))fail(file,'Retired public URL.');
 }catch(error){fail(file,`Invalid JSON: ${error.message}`);}}
+>>>>>>> eb468bb28b8c8228c95ffbe665daed2eed3fc80e
 const routes=parsed.get(join(root,'routes.json'));
 if(!Array.isArray(routes))fail(join(root,'routes.json'),'Expected an array of content routes.');
 const routeKeys=new Set();
@@ -37,7 +46,11 @@ for(const file of files.filter(file=>/[/\\](?:et|en)\.md$/.test(file))){
   const text=readFileSync(file,'utf8');
   if(!text.trim()||text.includes('\uFFFD'))fail(file,'Empty content or replacement character.');
   if((text.match(/^```/gm)??[]).length%2)fail(file,'Unclosed fenced code block.');
+<<<<<<< HEAD
+  if(/https?:\/\/(?:workspace\.extaas\.com|buymeacoffee\.com\/extaas)(?:[/\s)"?#]|$)|popover=contact_popover\b/.test(text))fail(file,'Retired public URL.');
+=======
   if(retired.test(text))fail(file,'Retired public URL.');
+>>>>>>> eb468bb28b8c8228c95ffbe665daed2eed3fc80e
   for(const match of text.matchAll(/!?\[[^\]\n]*\]\(([^\s)]+)(?:\s+"[^"]*")?\)/g)){
     let url=match[1];
     const raw='https://raw.githubusercontent.com/Osauhing-X/public/www/';
