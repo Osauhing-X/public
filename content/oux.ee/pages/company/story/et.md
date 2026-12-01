@@ -17,8 +17,9 @@
 .oux-story .story-domain{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:12px;margin-top:18px}
 .oux-story .story-domain{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:start}
 .oux-story .story-domain p+p{margin-top:12px}
-.oux-story .story-name{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:15px 0}
-.oux-story .story-name span{padding:3px 8px;border:1px solid var(--line);border-radius:6px;color:#ffe4a0}
+.oux-story .story-domain>div{container-type:inline-size}
+.oux-story .story-name{display:flex;flex-wrap:nowrap;white-space:nowrap;gap:clamp(2px,1.4cqi,7px);align-items:center;margin:15px 0;font-size:clamp(.65rem,4.6cqi,1rem)}
+.oux-story .story-name span{padding:3px clamp(2px,1.5cqi,8px);border:1px solid var(--line);border-radius:6px;color:#ffe4a0}
 .oux-story .story-line{margin-top:clamp(28px,5vw,56px)}
 .oux-story .story-line li+li{margin-top:clamp(26px,4vw,48px)}
 .oux-story .story-line h2{font-size:clamp(1.35rem,3.8vw,2rem);margin:.14em 0 .35em}
