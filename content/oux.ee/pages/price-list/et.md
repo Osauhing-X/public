@@ -6,8 +6,7 @@
 .oux-pricing a { color: inherit; }
 .oux-pricing .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--gold); font-size: 11px; font-weight: 800; letter-spacing: 0.15em; text-transform: uppercase; }
 .oux-pricing .eyebrow::before { content: ""; width: 20px; height: 1px; background: currentcolor; }
-.oux-pricing .hero { padding-block-start: 24px; }
-article:has(> .oux-pricing)::after { content: "X"; position: absolute; z-index: -1; right: -12px; top: -66px; font-size: 250px; font-weight: 900; line-height: 1; color: rgba(242, 200, 90, 0.035); pointer-events: none; }
+article:has(> .oux-pricing)::after { content: "X"; position: absolute; z-index: -1; right: -20px; top: -40px; font-family: 'happy_sans'; font-size: 250px; font-weight: 900; line-height: 1; color: rgba(242, 200, 90, 0.035); pointer-events: none; }
 .oux-pricing .hero h1 { position: relative; margin: 18px 0px 10px; font-size: clamp(34px, 7vw, 56px); font-weight: 770; letter-spacing: -0.065em; line-height: 1.05; }
 .oux-pricing .hero h1 span { color: var(--gold); }
 .oux-pricing .hero p { position: relative; max-width: 480px; margin: 0px; color: rgb(209, 206, 197); font-size: 14px; line-height: 1.7; }
@@ -127,7 +126,6 @@ article:has(> .oux-pricing)::after { content: "X"; position: absolute; z-index: 
 }
 .oux-pricing #panel-extra .extra-services { display: grid; grid-template-columns: repeat(2, minmax(0px, 1fr)); gap: 10px; margin-top: 20px; }
 .oux-pricing #panel-extra .extra-rate { min-height: 185px; }
-.oux-pricing #panel-extra .extra-rate-footer { margin-top: auto; padding-top: 18px; color: var(--gold); font-size: 13px; font-weight: 750; }
 @container oux-pricing (max-width: 540px) {
 .oux-pricing #panel-extra .extra-services { grid-template-columns: 1fr; }
 .oux-pricing #panel-extra .extra-rate { min-height: 0px; }
@@ -171,7 +169,7 @@ article:has(> .oux-pricing) {
 .oux-pricing .connect-prices dt { font-size: 12px; }
 .oux-pricing .connect-prices dd { margin: 0; font-size: 16px; font-weight: 780; }
 .oux-pricing .connect-prices small { color: var(--muted); font-size: 11px; font-weight: 450; }
-.oux-pricing .connect-prices .connect-saving { flex-basis: 100%; color: var(--gold); font-size: 12px; font-weight: 650; }
+.oux-pricing .connect-prices .connect-saving { margin-top: -5px; flex-basis: 100%; color: var(--gold); font-size: 12px; font-weight: 650; }
 .oux-pricing .quote .quote-title { margin-top: 15px; }
 @container oux-pricing (max-width: 540px) { .oux-pricing .rates { grid-template-columns: minmax(0, 1fr); } }
 @container oux-pricing (max-width: 385px) { .oux-pricing .focus-tablist { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -207,7 +205,7 @@ article:has(> .oux-pricing) {
 <div class="journey-item"><div aria-hidden="true" class="journey-marker"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" fill="#1c1c1c" r="3"/><circle cx="15" cy="17" fill="#1c1c1c" r="3"/></svg></div><div class="journey-body"><div class="journey-top"><span class="journey-index">03 / KASUTUSELEVÕTT</span><strong>Seadistame soovi korral</strong></div><p>Vajaduse korral ühendame ja seadistame seadmed tarkvaraliselt. Kohapealsed tööd IT-toe hinnastuse alusel.</p></div></div>
 </div>
 <div class="notice"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 3 2 21h20L12 3Z"/><path d="M12 9v5m0 3v1"/></svg><p><strong>230 V ja füüsiline paigaldus.</strong> Aitame ka 230 V toitel töötavate nutiseadmete sobivust hinnata, kuid elektriühendusi, juhtmestiku muutmist ega muid elektritöid me ei teosta. Sellised tööd peab tegema vastava pädevusega elektrik. Seadmete füüsiline paigaldus jääb üldjuhul kliendile või spetsialistile.</p></div></div><div aria-labelledby="tab-it" class="focus-panel" hidden="" id="panel-it" role="tabpanel" tabindex="0"><div class="panel-intro"><span class="section-num">03 / IT-TUGI</span><div role="heading" aria-level="2">IT-tugi</div><p>Aitame tehniliste probleemide, tarkvara ja seadmete seadistamisega. IT-tugi on saadaval kokkuleppel.</p></div><div class="extra-services"><div class="rate extra-rate"><div class="rate-top"><span class="rate-label">IT-tugi</span></div><p>Väiksemate tehniliste probleemide diagnoosimine ja lahendamine, tarkvara ning seadmete seadistamine. Teenus kokkuleppel.</p><div class="price">18,73 € <small>/ tund</small></div></div></div></div><div aria-labelledby="tab-extra" class="focus-panel" hidden="" id="panel-extra" role="tabpanel" tabindex="0"><div class="panel-intro"><span class="section-num">04 / LISATEENUSED</span><div role="heading" aria-level="2">Täiendavad teenused</div><p>Seadista Workspace või ava Connect Premiumiga ligipääs tasulisele sisule ja funktsioonidele.</p></div>
-<div class="extra-services"><div class="rate extra-rate"><div class="rate-top"><span class="rate-label">Workspace’i seadistamine</span></div><p>Olemasoleva Workspace’i kasutuselevõtt, algseadistus ja kasutajate tööks ettevalmistamine. Uute moodulite ja funktsioonide arendus kuulub arendusteenuste alla.</p><div class="extra-rate-footer">IT-toe tunnihind või kokkuleppel</div></div><div class="rate featured extra-rate connect-premium"><div class="rate-top"><span class="rate-label">Connect Premium</span></div><p>Ligipääs Workspace Core’i tasulisele sisule ja funktsioonidele.</p><dl class="connect-prices"><div><dt>Kuutellimus</dt><dd>5 € <small>/ päev</small></dd><dd class="connect-saving">50% soodsam päevahind</dd></div><div><dt>Ühekordne ost</dt><dd>10 € <small>/ päev</small></dd></div></dl></div></div>
+<div class="extra-services"><div class="rate extra-rate"><div class="rate-top"><span class="rate-label">Workspace’i seadistamine</span></div><p>Olemasoleva Workspace’i kasutuselevõtt, algseadistus ja kasutajate tööks ettevalmistamine. Uute moodulite ja funktsioonide arendus kuulub arendusteenuste alla.</p><div class="price"><small>IT-toe tunnihind või kokkuleppehind</small></div></div><div class="rate featured extra-rate connect-premium"><div class="rate-top"><span class="rate-label">Connect Premium</span></div><p>Ligipääs Workspace Core’i tasulisele sisule ja funktsioonidele.</p><dl class="connect-prices"><div><dt>Kuutellimus</dt><dd>5 € <small>/ päev</small></dd><dd class="connect-saving">50% soodsam päevahind</dd></div><div><dt>Ühekordne ost</dt><dd>10 € <small>/ päev</small></dd></div></dl></div></div>
 </div></div></section>
 <section aria-labelledby="quote-title" class="section quote">
 <span class="eyebrow">Räägime sinu projektist</span><h2 id="quote-title" class="quote-title">Sul on idee?<br/>Leiame sellele lahenduse.</h2>
