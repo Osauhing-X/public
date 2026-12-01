@@ -20,7 +20,7 @@ article > .oux-company :is(h1, h2){--c_override: var(--reverse);}
 .oux-company .age-caption{margin-top:1.42cqw;font-size:clamp(.76rem,3.38cqw,2rem);font-weight:760;line-height:1.2;letter-spacing:-.045em;text-wrap:balance}
 .oux-company .age-caption span{color:#e5c181;font-weight:650}
 .oux-company .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
-.oux-company .block{margin-top:clamp(23px,5vw,58px);border-top:1px solid var(--line);padding-top:clamp(21px,3.7vw,41px)}
+.oux-company .block{margin-top:clamp(21px,3.7vw,41px);border-top:1px solid var(--line);padding-top:clamp(21px,3.7vw,41px)}
 .oux-company h2{font-size:clamp(1.7rem,4vw,2.7rem);margin:.25em 0 0}
 .oux-company h3{font-size:clamp(1.125rem,2.35vw,1.4rem);line-height:1.28;letter-spacing:-.03em}
 .oux-company .editorial{display:grid;gap:12px}
