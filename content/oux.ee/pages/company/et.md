@@ -1,56 +1,199 @@
-# Meist 
-Osaühing X on infotehnoloogia ettevõte. Extaas on selle ettevõtte bränd ja veebiplatvorm.
+<style>
+.oux-company{font:16px/1.6 system-ui,sans-serif;color:var(--text);min-width:0;width:100%;overflow-wrap:break-word;container:oux-company / inline-size;color-scheme:dark;--bg:#111110;--text:#f6f3eb;--muted:#c0bbb0;--gold:#eeca7d;--line:#403b31;--panel:#1b1a17}
+.oux-company *,.oux-company *::before,.oux-company *::after{box-sizing:border-box}
+.oux-company a{color:inherit;text-underline-offset:.25em}
+.oux-company a:focus-visible{outline:2px solid var(--gold);outline-offset:5px;border-radius:4px}
+.oux-company h1,.oux-company h2,.oux-company h3,.oux-company p,.oux-company figure{margin:0}
+.oux-company h1,.oux-company h2,.oux-company h3{line-height:1.04;letter-spacing:-.05em;text-wrap:balance}
+.oux-company .hero{text-align:center}
+.oux-company .eyebrow{display:flex;align-items:center;gap:8px;color:var(--gold);font-size:.71rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+.oux-company .eyebrow::before{content:"";width:20px;height:1px;background:currentColor}
+.oux-company .hero .eyebrow{justify-content:center}
+.oux-company h1{font-size:clamp(2.85rem,8vw,5.6rem);margin:.14em 0 .17em}
+.oux-company h1 em{color:var(--gold);font-style:normal}
+.oux-company .intro{color:#d8d1c3;font-size:clamp(.96rem,2vw,1.14rem);max-width:49ch;margin-inline:auto;text-wrap:pretty}
+.oux-company .counter-stage{width:93%;max-width:545px;margin:clamp(19px,3vw,34px) auto 0;container-type:inline-size}
+.oux-company .age-card{background:#292016;border-radius:1.52cqw;padding:1.74cqw 1.74cqw 2.26cqw;color:#ffefc9}
+.oux-company .digits{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1.74cqw}
+.oux-company .digit{display:grid;place-items:center;min-width:0;height:17cqw;border-radius:.9cqw;background:#3e2e1c;font:400 10.55cqw/1 Consolas,"DejaVu Sans Mono",monospace;font-variant-numeric:tabular-nums}
+.oux-company .digit svg{width:7.05cqw;height:10.55cqw;display:block}
+.oux-company .age-caption{margin-top:1.42cqw;font-size:clamp(.76rem,3.38cqw,2rem);font-weight:760;line-height:1.2;letter-spacing:-.045em;text-wrap:balance}
+.oux-company .age-caption span{color:#e5c181;font-weight:650}
+.oux-company .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.oux-company .block{margin-top:clamp(23px,5vw,58px);border-top:1px solid var(--line);padding-top:clamp(21px,3.7vw,41px)}
+.oux-company h2{font-size:clamp(1.7rem,4vw,2.7rem);margin:.25em 0 0}
+.oux-company h3{font-size:clamp(1.125rem,2.35vw,1.4rem);line-height:1.28;letter-spacing:-.03em}
 
-Põhitegevuseks on veebiarendus, kuid pakume ka IT-tuge ja muid IT-alaseid teenuseid. Enamik töid tehakse hinnapakkumise alusel ning vastavalt kliendi konkreetsele vajadusele. Standardpakette ei suruta – lahendused sünnivad kokkuleppel.
+.oux-company .editorial{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);align-items:start;gap:12px clamp(22px,5vw,68px)}
+.oux-company .editorial h2{margin:0}
+.oux-company .editorial .eyebrow+h2{margin-top:.26em}
+.oux-company .editorial-copy{min-width:0}
+.oux-company .editorial-copy>p{color:var(--muted);max-width:64ch;font-size:.95rem;text-wrap:pretty}
+.oux-company .editorial-copy>p+p{margin-top:8px}
+.oux-company .editorial-copy .arrow-link{margin-top:4px}
+.oux-company .profile p{font-size:.85rem}
+.oux-company .connection-body p{margin-top:6px;color:var(--muted);font-size:.92rem;max-width:58ch}
 
-***
+.oux-company .card p{color:var(--muted);font-size:.92rem;text-wrap:pretty}
+.oux-company .arrow-link{display:inline-flex;align-items:center;gap:9px;color:#f5d894;font-size:.88rem;font-weight:750;min-height:44px}
+.oux-company .arrow-link svg{width:1em;height:1em;flex:none}
+.oux-company .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:17px}
+.oux-company .card{min-width:0;border:1px solid #443e34;background:var(--panel);border-radius:12px;padding:clamp(14px,2.6vw,23px)}
+.oux-company .profile{display:grid;grid-template-columns:clamp(56px,8vw,86px) minmax(0,1fr);gap:14px;align-items:center;background:linear-gradient(130deg,#2c261b,#1b1a17 85%)}
+.oux-company .profile img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border:1px solid #5b523e;border-radius:8px}
+.oux-company .label{display:block;color:var(--gold);font-size:.68rem;letter-spacing:.09em;font-weight:800;text-transform:uppercase;margin-bottom:6px}
+.oux-company .card p{margin-top:6px}
+.oux-company .open{display:grid;grid-template-columns:auto minmax(0,1fr);align-content:center;align-items:start;gap:13px;border:1px dashed #7b6850;background:#191815}
+.oux-company .open .plus{display:grid;place-items:center;width:34px;height:34px;border:1px dashed #7b6850;border-radius:50%;color:#e9cb8b;font-size:1.2rem;line-height:1}
+.oux-company .promo{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-size:.78rem;color:#e8dbbd}
+.oux-company .promo code{padding:3px 8px;border:1px solid #745f37;border-radius:5px;background:#332719;color:#ffdd91;font-size:.85rem;font-weight:750;letter-spacing:.1em}
 
-## Liikmed  
-Ettevõte on üheliikmeline.
+@container oux-company (max-width:620px){.oux-company .editorial,.oux-company .grid{grid-template-columns:1fr}.oux-company .grid{gap:9px}.oux-company .age-card{padding:2.4cqw 2.4cqw 2.9cqw}.oux-company .age-caption{margin-top:2cqw}}
 
-### Founder  
-<div class="flex gap _10">
-  <p>
-    <b>Taavi Toodu</b> – Osaühing X ja Extaas asutaja ning arendaja.  
-  <br><br>
-    Vastutan kogu ettevõtte tegevuse eest – alates arendusest ja infrastruktuurist kuni kliendisuhtluse ja projektide elluviimiseni.  
-  <br><br>
-    Olen sertifitseeritud IT-süsteemide nooremspetsialist (tase 4, EKR/EQF tase 4) ning spetsialiseerunud veebiarendusele <b>Svelte</b> raamistikus. Lisaks pakun IT-alast nõustamist ja tehnilist tuge.
-  </p>
-  <img pc src="https://raw.githubusercontent.com/Osauhing-X/public/www/content/oux.ee/pages/company/ceo.jpg" alt="Taavi T" style=" width: 150px; margin-right: 40px;">
+.oux-company .network-split{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(20px,3vw,32px);margin-top:8px}
+.oux-company .network-split .team{grid-column:1/-1}
+.oux-company .network-split section{display:flex;flex-direction:column;min-width:0}
+.oux-company .network-split section>h3{margin:0 0 11px}
+.oux-company .network-split .grid{margin-top:0}
+.oux-company .connection-body{flex:1;background:linear-gradient(125deg,#211e18,#1b1a17 85%)}
+@container oux-company (max-width:620px){.oux-company .network-split{grid-template-columns:1fr}}
+
+.oux-company .connection-body{inline-size:calc((100% - 24px) / 3);overflow-wrap:anywhere;align-self:start}
+@container oux-company (max-width:620px){.oux-company .connection-body{inline-size:fit-content;max-inline-size:100%}}
+
+.oux-company .brand-guide h2{margin-top:.22em}
+.oux-company .brand-row{margin-top:clamp(17px,2.4vw,27px)}
+.oux-company .brand-row h3{margin-bottom:10px}
+.oux-company .brand-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.oux-company .brand-grid figure,.oux-company .palette li{margin:0;min-width:0;border:1px solid var(--line);border-radius:11px;overflow:hidden;background:#1a1917}
+.oux-company .brand-grid figcaption,.oux-company .swatch-caption{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:2px 6px;padding:8px 11px;color:var(--text);font-size:.77rem;line-height:1.4}
+.oux-company .palette{list-style:none;padding:0;margin:0}
+.oux-company .swatch{display:block;min-height:clamp(42px,6vw,75px);background:var(--swatch);border-bottom:1px solid var(--line)}
+.oux-company .palette code{font-size:.73rem;color:var(--muted)}
+@container oux-company (max-width:480px){.oux-company .brand-grid{gap:5px}.oux-company .brand-grid figcaption,.oux-company .swatch-caption{padding-inline:6px}.oux-company .palette code{font-size:.67rem}}
+
+.oux-company .direction-copy>h3{margin:0 0 6px}
+.oux-company .direction-copy>p+h3{margin-top:16px}
+.oux-company .network-split{margin-top:22px}
+.oux-company .network-split h4{margin:0;font-size:clamp(1rem,2.4vw,1.34rem);letter-spacing:-.035em;line-height:1.18}
+.oux-company .shell-palette{grid-template-columns:repeat(2,minmax(0,1fr));max-width:calc((100% - 10px) * 2 / 3)}
+@container oux-company (max-width:480px){.oux-company .shell-palette{max-width:none}}
+.oux-company .brand-intro{margin-top:8px;max-width:67ch;color:var(--muted);font-size:.95rem;text-wrap:pretty}
+
+@property --oux-company-rainbow-color {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #ddaa33;
+}
+.oux-company .body-palette{grid-template-columns:repeat(3,minmax(0,1fr))}
+.oux-company .unicorn-card{width:calc((100% - 20px) / 3);border:1px solid var(--line);border-radius:11px;overflow:hidden}
+.oux-company .unicorn-card{background:#1a1917}
+.oux-company .rainbow-swatch{background-color:var(--oux-company-rainbow-color,#ddaa33);animation:oux-company-rainbow 8s steps(24,end) infinite}
+@keyframes oux-company-rainbow {
+  0%   { --oux-company-rainbow-color: #ddaa33; }
+  20%  { --oux-company-rainbow-color: #45fe57; }
+  40%  { --oux-company-rainbow-color: #00fffb; }
+  60%  { --oux-company-rainbow-color: #6eadff; }
+  80%  { --oux-company-rainbow-color: #ff6ecf; }
+  100% { --oux-company-rainbow-color: #ddaa33; }
+}
+@container oux-company (max-width:480px){.oux-company .unicorn-card{width:calc((100% - 10px) / 3)}}
+@media(prefers-reduced-motion:reduce){.oux-company .rainbow-swatch{animation:none}}
+
+article:has(> .oux-company) {
+ isolation:isolate;position:relative;overflow:hidden;
+ border:1px solid #424038 !important;
+ background:radial-gradient(at 100% 0%,rgba(242,200,90,.1),transparent 50%),linear-gradient(135deg,#22211d,#171717 70%) !important;
+}
+article:has(> .oux-company)::after {
+ content:"X";position:absolute;z-index:-1;right:-20px;top:-40px;
+ font:950 235px/1 happy_sans,system-ui,sans-serif;color:#edc8780c;pointer-events:none;
+}
+.oux-company :is(h1,h2,h3,h4,p,figure,ul){max-width:100%}
+.oux-company .intro{max-width:49ch;margin-inline:auto}
+.oux-company .brand-intro{max-width:67ch}
+.oux-company .arrow-link{color:#f5d894}
+.oux-company .palette li{list-style:none;padding:0}
+.oux-company .unicorn-card{margin:0}
+
+</style>
+
+<div class="oux-company" lang="et">
+<header class="hero">
+<h1 id="company-title">Osaühing <em>X</em></h1>
+<p class="intro">Pärnumaalt pärit IT-ettevõte, mis aitab sul oma töövahendid paremini toimima saada.</p>
+<div class="counter-stage">
+<figure class="age-card" aria-label="Ettevõtte vanus" data-day-one="päev" data-day-many="päeva">
+<span class="sr" data-age-text></span><img aria-hidden="true" alt="" width="1" height="1" style="display:none" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onload="const card=this.closest(&#x27;.age-card&#x27;); if(!card||card.dataset.counterReady)return; card.dataset.counterReady=&#x27;true&#x27;; const started=Date.parse(card.querySelector(&#x27;time&#x27;).dateTime); const fmt=new Intl.DateTimeFormat(&#x27;en-GB&#x27;,{timeZone:&#x27;Europe/Tallinn&#x27;,year:&#x27;numeric&#x27;,month:&#x27;numeric&#x27;,day:&#x27;numeric&#x27;}); const digits=card.querySelector(&#x27;.digits&#x27;); const label=card.querySelector(&#x27;[data-age-text]&#x27;); const zero=&#x27;&lt;svg aria-hidden=&quot;true&quot; viewBox=&quot;0 0 65 96&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;8&quot;&gt;&lt;ellipse cx=&quot;32.5&quot; cy=&quot;48&quot; rx=&quot;22.5&quot; ry=&quot;31.75&quot;/&gt;&lt;path d=&quot;M13 68 52 28&quot;/&gt;&lt;/svg&gt;&#x27;; let previous; const refresh=()=&gt;{ if(!card.isConnected)return; const parts=Object.fromEntries(fmt.formatToParts(new Date()).map(({type,value})=&gt;[type,value])); const today=Date.UTC(Number(parts.year),Number(parts.month)-1,Number(parts.day)); const count=Math.max(0,(today-started)/86400000); if(count!==previous){ previous=count; const chars=String(count).padStart(6,&#x27;0&#x27;); if(chars.length!==6)digits.style.gridTemplateColumns=&#x27;repeat(&#x27;+chars.length+&#x27;,minmax(0,1fr))&#x27;; digits.replaceChildren(...Array.from(chars,char=&gt;{ const tile=document.createElement(&#x27;span&#x27;); tile.className=&#x27;digit&#x27;; if(char===&#x27;0&#x27;){tile.innerHTML=zero;}else{tile.textContent=char;} return tile; })); label.textContent=count+&#x27; &#x27;+(count===1?card.dataset.dayOne:card.dataset.dayMany); } setTimeout(refresh,1015-Date.now()%1000); }; refresh();">
+<div class="digits" aria-hidden="true"><span class="digit">–</span><span class="digit">–</span><span class="digit">–</span><span class="digit">–</span><span class="digit">–</span><span class="digit">–</span></div>
+<figcaption class="age-caption">Päeva tegutsenud <span>alates <time datetime="2025-12-17">17.12.2025</time></span></figcaption>
+<noscript><span class="sr">Päevade loendur vajab JavaScripti.</span></noscript>
+</figure>
 </div>
-
-***
-
-## Firma  
-Meie eesmärk on olla läbipaistev ja aus partner.  
-
-Me ei luba rohkem, kui suudame teha. Kui projekt või tehniline vajadus jääb meie kompetentsist välja, ütleme selle otse välja. Kui saame aidata, siis teeme seda selge plaani, arusaadava hinnastuse ja kokkulepitud tingimustega.
-
-### Üldinfo  
-Extaas keskendub veebilahenduste arendamisele, hooldusele ja edasiarendusele.  
-
-### Domeen / Veeb  
-Platvorm on ehitatud **Svelte** raamistikule ning kasutab kaasaegseid pilveteenuseid, et tagada töökindel ja hallatav süsteem. Lahendused kavandatakse vastavalt vajadusele – olgu selleks ettevõtte veebileht, sisuhaldus, autentimine või muu funktsionaalsus.
-
-Kasutusel on järgmised teenused:  
-
-- **Docker ja Coolify** – ise majutatavate rakenduste juurutamine ja käitamine
-- **Cloudflare** – DNS-haldus ja turvalisus  
-- **Veebimajutus.ee** – domeeni- ja hostingu teenused  
-- **Resend** – e-posti teenus  
-
-Teenuste valik sõltub projekti vajadusest.
-
-### Andmed / Platvorm  
-- **GitHub** – kood ja Markdown-põhised sisulehed  
-- **Supabase** – autentimine, andmebaas ja failisalvestus  
-
-Tehnilised valikud tehakse eesmärgiga hoida süsteem arusaadav, hooldatav ja mõistliku kuluga.
-
-***
-
-## Partnerlus  
-Oleme avatud koostööle nii ettevõtete kui ka eraisikutega.  
-
-Kui sul on konkreetne vajadus, idee või projekt, võta ühendust. Arutame läbi, kuidas saame üksteisele väärtust luua ja kujundada pikaajalise koostöö.
+</header>
+<section class="block editorial" aria-labelledby="direction-title">
+<div><span class="eyebrow">Meie suund</span><h2 id="direction-title">IT, mis toetab otsuseid ja kasvatab väärtust</h2></div>
+<div class="editorial-copy direction-copy">
+<h3>Vähem killustunud töövahendeid</h3>
+<p>Kui üks töö algab e-kirjas, jätkub tabelis ja lõpeb eraldi meeldetuletusega, tekib rohkem käsitööd kui vaja. Osaühing X-i eesmärk on aidata väikeettevõtetel sellised katkestused üles leida ja olemasolevad lahendused paremini kokku sobitada.</p>
+<h3>Alustame sellest, mis tööd segab</h3>
+<p>Enne uue lahenduse pakkumist vaatame, kuidas töö praegu käib ja kus aeg kaob. Mõnikord piisab seadistusest või väikesest täiendusest. Kui sellest ei piisa, on selgem, mida tasub juurde arendada.</p>
+<h3>Arvestame ka sellega, mis tuleb pärast</h3>
+<p>Hea lahendus peab sobima ka siis, kui ettevõtte töökorraldus muutub. Seepärast peame oluliseks, et lahendust oleks lihtne hallata ja täiendada ning et ettevõttel säiliks kontroll oma andmete üle.</p>
+<a class="arrow-link" href="/@/price-list">Vaata hinnakirja <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><path d="M2.5 8h10.75M9 3.75 13.25 8 9 12.25"/></svg></a>
+</div>
+</section>
+<section class="block brand-guide" aria-labelledby="identity-title">
+<span class="eyebrow">Corporate Visual Identity</span>
+<h2 id="identity-title">Bränd</h2>
+<p class="brand-intro">Osaühing X-i visuaalne stiil ühes kohas. Tõsine, aga mitte liiga tõsine.</p>
+<div class="brand-row">
+<h3>Päis ja jalus</h3>
+<ul class="brand-grid palette shell-palette" aria-label="Päise ja jaluse värvid">
+<li><span class="swatch" style="--swatch:#000" aria-hidden="true"></span><span class="swatch-caption"><strong>Taust</strong><code>#000</code></span></li>
+<li><span class="swatch" style="--swatch:#fff" aria-hidden="true"></span><span class="swatch-caption"><strong>Tekst</strong><code>#fff</code></span></li>
+</ul>
+</div>
+<div class="brand-row">
+<h3>Sisu</h3>
+<ul class="brand-grid palette body-palette" aria-label="Sisu värvid">
+<li><span class="swatch" style="--swatch:#da3" aria-hidden="true"></span><span class="swatch-caption"><strong>Kuld</strong><code>#da3</code></span></li>
+<li><span class="swatch" style="--swatch:#171717" aria-hidden="true"></span><span class="swatch-caption"><strong>Tume põhi</strong><code>#171717</code></span></li>
+<li><span class="swatch" style="--swatch:#F6F4EF" aria-hidden="true"></span><span class="swatch-caption"><strong>Hele tekst</strong><code>#F6F4EF</code></span></li>
+</ul>
+</div>
+<div class="brand-row unicorn-row">
+<h3>Eripuhkudeks</h3>
+<figure class="unicorn-card"><span class="swatch rainbow-swatch" aria-hidden="true"></span><figcaption class="swatch-caption"><strong>Vikerkaar</strong></figcaption></figure>
+</div>
+</section>
+<section class="block network" aria-labelledby="network-title">
+<span class="eyebrow">Võrgustik</span>
+<h2 id="network-title">Inimesed ja ettevõtted</h2>
+<div class="network-split">
+<section class="team" aria-labelledby="team-title">
+<h3 id="team-title">Meeskond</h3>
+<div class="grid">
+<div class="card profile">
+<img src="https://raw.githubusercontent.com/Osauhing-X/public/www/content/oux.ee/pages/company/ceo.jpg" alt="" width="65" height="65">
+<div><span class="label">Asutaja ja arendaja</span><h4>Taavi Toodu</h4><p>IT-süsteemide nooremspetsialist (EKR tase 4) ja Svelte’i arendaja.</p></div>
+</div>
+<div class="card open"><div class="plus" aria-hidden="true">+</div><div><h4>Ruumi kasvamiseks</h4><p>Praegu on Osaühing X üheliikmeline. Ettevõtte kasvades otsime uusi tegijaid.</p></div></div>
+</div>
+</section>
+<section aria-labelledby="partners-title">
+<h3 id="partners-title">Äripartnerid</h3>
+<div class="card connection-body"><h4>Veebimajutus.ee</h4><p>Veebimajutuse partner.</p><div class="promo">Promokood <code>OUX</code></div></div>
+</section>
+<section aria-labelledby="collab-title">
+<h3 id="collab-title">Koostöö</h3>
+<div class="card connection-body"><h4>Pärnumaa Arenduskeskus</h4><p>Ettevõtlusinkubaator: Osaühing X-i ärimudeli kujundamine ja Workspace’i arendamine.</p></div>
+</section>
+</div>
+</section>
+<section class="block editorial" aria-labelledby="invite-title">
+<div><span class="eyebrow">Avatud pakkumistele</span><h2 id="invite-title">Ärivõimalused</h2></div>
+<div class="editorial-copy"><p>Oleme avatud nii ettevõtete kui ka eraisikute ideedele. Kui sul on konkreetne vajadus, projekt või partnerlusettepanek, räägi sellest. Vaatame koos, kas saame teineteist aidata ja kas sellest võiks kujuneda pikem koostöö.</p>
+<a class="arrow-link" href="/?popover=contact">Võta ühendust <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><path d="M2.5 8h10.75M9 3.75 13.25 8 9 12.25"/></svg></a></div>
+</section>
+</div>
