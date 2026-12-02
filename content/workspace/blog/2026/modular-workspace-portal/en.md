@@ -93,6 +93,6 @@ When a new need appears, it does not require a new isolated island. A responsibi
 
 ## Continue reading
 
-- [Workspace module guide](/en/docs/modules-overview)
+- [Workspace module guide](/en/docs/modules)
 - [Integration roles](/en/docs/integrations-guide)
 - [Customer workflows and operations](/en/docs/customer-workflows)

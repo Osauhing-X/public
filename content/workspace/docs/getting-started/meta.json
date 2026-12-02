@@ -1,7 +1,6 @@
 {
   "tags": [
     "workspace",
-    "v2",
     "getting-started"
   ],
   "sitemap": {
@@ -11,13 +10,13 @@
   },
   "seo": {
     "en": {
-      "title": "Install Workspace v2",
-      "description": "You need Docker and Docker Compose. Start on a trusted local network; a public domain is not required.",
+      "title": "Install Workspace Core",
+      "description": "Core is the foundation of Workspace: it runs and manages the packages you choose. To install Core, you need Docker and Docker Compose. Start on a trusted local network; a public domain is not required.",
       "keywords": "Extaas Workspace getting started, business workspace, account setup, modules, user guide"
     },
     "et": {
-      "title": "Workspace v2 paigaldamine",
-      "description": "Vaja on Dockerit ja Docker Compose’i. Alusta usaldatud kohalikus võrgus; avalikku domeeni pole vaja.",
+      "title": "Paigalda Workspace Core",
+      "description": "Core on Workspace’i alus: see käivitab ja haldab sinu valitud pakette. Core’i paigaldamiseks vajad Dockerit ja Docker Compose’i. Alusta usaldatud kohtvõrgus; avalikku domeeni pole vaja.",
       "keywords": "Extaas Workspace alustamine, ettevõtte tööruum, konto seadistamine, moodulid, kasutusjuhend"
     },
     "type": "website",

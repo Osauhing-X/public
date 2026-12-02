@@ -1,4 +1,4 @@
-# Workspace v2 pakettide loomine
+# Workspace’i pakettide loomine
 
 Alusta ühest väikesest paketist. Core avastab selle Storage’i allikast ja kopeerib paigaldamisel püsivatesse andmetesse. Oma funktsiooni lisamiseks pole vaja Core’i teekondi muuta.
 

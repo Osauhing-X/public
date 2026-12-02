@@ -118,5 +118,5 @@ Praegune arhitektuur on eelkõige lokaalse võrgu integratsioon. See ei ole isee
 ## Seotud allikad
 
 - [Home Assistanti lähtekood ja add-on repository](https://github.com/Osauhing-X/home-assistant)
-- [Workspace'i moodulid](/et/docs/modules-overview)
+- [Workspace'i moodulid](/et/docs/modules)
 - [Integratsioonide valik](/et/docs/integrations-guide)

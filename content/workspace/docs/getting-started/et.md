@@ -1,6 +1,6 @@
-# Workspace v2 paigaldamine
+# Paigalda Workspace Core
 
-Vaja on Dockerit ja Docker Compose’i. Alusta usaldatud kohalikus võrgus; avalikku domeeni pole vaja.
+Core on Workspace’i alus: see käivitab ja haldab sinu valitud pakette. Core’i paigaldamiseks vajad Dockerit ja Docker Compose’i. Alusta usaldatud kohtvõrgus; avalikku domeeni pole vaja.
 
 ## 1. Valmista ette püsiv salvestus
 
@@ -42,4 +42,4 @@ Plaanilise taaskäivituse ajal ei võta Core uusi järjekorratöid vastu. Aktiiv
 
 **Ära kasuta uuendamiseks `docker compose down -v`: see eemaldab nimetatud volume’id.**
 
-[Järgmine: moodulite valimine](/et/docs/modules-overview)
+[Järgmine: Workspace’i ülevaade](/et/docs/workspace-portal)

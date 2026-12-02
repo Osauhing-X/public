@@ -93,6 +93,6 @@ Kui uus vajadus tekib, ei pea alustama uut eraldiseisvat saart. Lisatakse uus va
 
 ## Loe edasi
 
-- [Workspace'i moodulite juhend](/et/docs/modules-overview)
+- [Workspace'i moodulite juhend](/et/docs/modules)
 - [Integratsioonide rollid](/et/docs/integrations-guide)
 - [Klienditeekonnad ja haldus](/et/docs/customer-workflows)

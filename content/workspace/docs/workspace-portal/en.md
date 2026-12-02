@@ -1,6 +1,6 @@
-# Workspace v2: one Core, your choice of tools
+# Workspace: Core and your tools
 
-Workspace v2 is a self-hosted package platform. Run Core on a Docker-capable computer, NAS or server. Core manages installations, settings, application processes and background work; business features belong to installed packages.
+Workspace is the whole system: Core and the modules, integrations, applications and services you add to it. Core is the foundation. Run it on a Docker-capable computer, NAS or server. Core manages package installation and settings, application runtimes and background work. Add the features you need for everyday work as packages.
 
 ## The building blocks
 

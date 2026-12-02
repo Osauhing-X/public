@@ -1,6 +1,6 @@
 # Kliendi töövoo kontrollimine
 
-V2 ühendab rakendusi, mooduleid ja teenusetoiminguid. Hea liides selgitab tulemust; töötav teostus tõendab sama püsivas seisus või vastutavas teenuses.
+Workspace’is saab töövoos ühendada rakendused, moodulid ja integratsioonide toimingud. Hea liides näitab, mis juhtus. Kontrolli tulemust ka salvestatud andmetest või toimingu teinud teenuses.
 
 ## Läbi üks terviklik teekond
 

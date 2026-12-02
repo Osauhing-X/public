@@ -1,6 +1,6 @@
-# Install Workspace v2
+# Install Workspace Core
 
-You need Docker and Docker Compose. Start on a trusted local network; a public domain is not required.
+Core is the foundation of Workspace: it runs and manages the packages you choose. To install Core, you need Docker and Docker Compose. Start on a trusted local network; a public domain is not required.
 
 ## 1. Prepare persistent storage
 
@@ -42,4 +42,4 @@ Core stops accepting new queued work during a planned restart and waits up to 30
 
 **Do not run `docker compose down -v` to update: it removes named volumes.**
 
-[Next: choose modules](/en/docs/modules-overview)
+[Next: Workspace overview](/en/docs/workspace-portal)

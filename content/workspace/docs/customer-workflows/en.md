@@ -1,6 +1,6 @@
 # Verify a customer workflow
 
-V2 connects applications, modules and service actions. A good interface explains what happened; a working implementation proves the same result in persistent state or the responsible provider.
+A Workspace workflow can connect applications, modules and integration actions. A good interface shows what happened. Verify the result in the saved data or in the service that carried out the action.
 
 ## Trace one complete journey
 

@@ -1,4 +1,4 @@
-# Workspace v2 integratsioonide seadistamine
+# Integratsioonide seadistamine Workspace’is
 
 Integratsioon omab ühendust ja deklareeritud serveritoiminguid. Moodul ja rakendus küsivad lubatud toimingut; nad ei peaks saama teise integratsiooni toorvõtmeid.
 
@@ -23,7 +23,7 @@ Integratsioon omab ühendust ja deklareeritud serveritoiminguid. Moodul ja raken
 | Stripe | Piiratud kataloog, makselingid ja maksete kooskõlastamine |
 | Discord / Trello | Paigaldatud paketi deklareeritud toimingud |
 
-OpenAI ei kuulu praegusesse avalikku integratsioonikomplekti. V1 AI-koostaja juhend pole v2 seadistustee.
+OpenAI ei kuulu praegusesse avalikku integratsioonikomplekti. Varasema AI-koostaja juhend ei kehti praeguse Core’i paigalduse puhul.
 
 ## Keskkonnad ja allikagrupid
 
