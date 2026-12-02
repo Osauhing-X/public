@@ -30,7 +30,7 @@ A missing optional integration should not be confused with a required one. Read 
 
 ## 4. Publish deliberately
 
-Choose a dedicated-port application, assign its exact domain in **Domains**, then configure your reverse proxy or [Cloudflare Tunnel](/en/docs/cloudflare). The connector's internal Core port is normally 3000; it is not necessarily the mapped LAN port.
+Choose a dedicated-port application, assign its exact domain in **Domains**, then configure your reverse proxy or Cloudflare Tunnel. The connector's internal Core port is normally 3000; it is not necessarily the mapped LAN port.
 
 Check logged-out access, account permissions, HTTPS, assets, forms and error states before inviting customers.
 

@@ -16,7 +16,7 @@ Routes koordineerib lehti ja sisu. Booking, Rent, Store ja Forms võivad anda av
 
 Kasuta eraldi pordi režiimi, käivita rakendus ja kontrolli healthy olekut. Määra Domains all täpne hostinimi. Seadista proksi või Cloudflare suunama liiklus Core’i ning säilitama algse Host-päise.
 
-Domeeniside ei loo automaatselt DNS-i, tulemüürireeglit ega rakenduse autentimist. [Cloudflare’i juhend](/et/docs/cloudflare) selgitab connectori paigutust.
+Domeeniside ei loo automaatselt DNS-i, tulemüürireeglit ega rakenduse autentimist.
 
 ## Vastuvõtukontroll
 

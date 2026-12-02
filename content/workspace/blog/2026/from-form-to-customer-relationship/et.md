@@ -99,6 +99,4 @@ Kui vorm, CRM, teavitus ja tööjärjekord on seotud, ei kao hea päring postkas
 
 ## Loe edasi
 
-- [Vormide ja CRM-i praktiline juhend](/et/docs/forms-and-crm)
-- [E-post ja Audience](/et/docs/email-and-audience)
 - [Klienditeekonnad](/et/docs/customer-workflows)

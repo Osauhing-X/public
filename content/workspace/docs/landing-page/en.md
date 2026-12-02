@@ -16,7 +16,7 @@ Routes is the page/content coordinator. Booking, Rent, Store and Forms can contr
 
 Use dedicated-port exposure, start the application and confirm healthy. Set its exact hostname in Domains. Configure a reverse proxy or Cloudflare to send traffic to Core while preserving the original Host header.
 
-A domain binding does not create DNS, map a firewall port or implement application authentication automatically. [Cloudflare setup](/en/docs/cloudflare) explains the connector topology.
+A domain binding does not create DNS, map a firewall port or implement application authentication automatically.
 
 ## Acceptance checks
 
