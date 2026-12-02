@@ -1,4 +1,4 @@
-# Configure integrations in Workspace v2
+# Configure integrations in Workspace
 
 An integration owns the connection and declared server actions. Modules and applications request authorised actions; they should not receive another integration's raw secrets.
 
@@ -23,7 +23,7 @@ An integration owns the connection and declared server actions. Modules and appl
 | Stripe | Scoped catalogue, payment links and payment reconciliation |
 | Discord / Trello | The actions declared by their installed package |
 
-OpenAI is not a shipped integration in the current public package set. Old v1 AI-composer instructions are not a v2 setup path.
+OpenAI is not included in the current public package set. The former AI composer guide does not apply to current Core installations.
 
 ## Environment and source groups
 

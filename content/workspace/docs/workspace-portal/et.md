@@ -1,6 +1,6 @@
-# Workspace v2: üks Core, sinu valitud töövahendid
+# Workspace: Core ja sinu töövahendid
 
-Workspace v2 on ise majutatav paketiplatvorm. Käivita Core Dockerit toetaval arvutil, NAS-il või serveril. Core haldab paigaldusi, seadistusi, rakenduste protsesse ja taustatööd; ärifunktsioonid tulevad paigaldatud pakettidest.
+Workspace on tervik: Core ja sellele lisatud moodulid, integratsioonid, rakendused ning teenused. Core on selle vundament. Käivita see Dockerit toetaval arvutil, NAS-il või serveril. Core haldab pakettide paigaldamist ja seadistamist, rakenduste käitamist ning taustatööd. Igapäevaseks tööks vajalikud funktsioonid lisad pakettidena.
 
 ## Ehitusplokid
 

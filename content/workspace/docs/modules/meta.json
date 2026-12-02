@@ -1,7 +1,6 @@
 {
   "tags": [
     "workspace",
-    "v2",
     "modules"
   ],
   "sitemap": {
@@ -12,12 +11,12 @@
   "seo": {
     "et": {
       "title": "Moodulite viide",
-      "description": "Workspace v2 moodul on paigaldatud töövahend oma koopia seadistuse ja seisuga. See võib anda privaatse vaate, avaliku sisu sobivale rakendusele või mõlemad.",
+      "description": "Workspace’i moodul on Core’i kaudu paigaldatav töövahend. Igal paigaldatud eksemplaril on oma seadistus ja andmed. Moodul võib pakkuda privaatset vaadet, avalikku sisu ühilduvale rakendusele või mõlemat.",
       "keywords": "Extaas Workspace, moodulid, CRM, broneerimine, rent, vormid, ettevõtte portaal"
     },
     "en": {
       "title": "Module reference",
-      "description": "Workspace v2 modules are installed tools with instance-owned configuration and state. They may provide a private interface, public content to a compatible application, or both.",
+      "description": "A Workspace module is a tool you install through Core. Each installed instance has its own settings and data. A module can provide a private interface, public content for a compatible application, or both.",
       "keywords": "Extaas Workspace, modules, CRM, booking, rental, forms, business portal"
     },
     "type": "website",

@@ -118,5 +118,5 @@ The current architecture primarily targets local-network integration. It is not 
 ## Related resources
 
 - [Home Assistant source and add-on repository](https://github.com/Osauhing-X/home-assistant)
-- [Workspace modules](/en/docs/modules-overview)
+- [Workspace modules](/en/docs/modules)
 - [Choosing integrations](/en/docs/integrations-guide)

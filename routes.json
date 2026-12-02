@@ -40,11 +40,6 @@
     "network": "workspace"
   },
   {
-    "source": "content/workspace/docs/modules-overview",
-    "path": "/docs/modules-overview",
-    "network": "workspace"
-  },
-  {
     "source": "content/workspace/docs/integrations-guide",
     "path": "/docs/integrations-guide",
     "network": "workspace"

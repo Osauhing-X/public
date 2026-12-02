@@ -1,4 +1,4 @@
-# Create packages for Workspace v2
+# Create packages for Workspace
 
 Build one small package first. A package is discovered from a configured Storage source and copied into persistent Core data when installed. Do not edit Core's own routes to add your feature.
 

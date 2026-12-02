@@ -1,7 +1,6 @@
 {
   "tags": [
     "workspace",
-    "v2",
     "customer-workflows"
   ],
   "sitemap": {
@@ -12,12 +11,12 @@
   "seo": {
     "et": {
       "title": "Kliendi töövoo kontrollimine",
-      "description": "V2 ühendab rakendusi, mooduleid ja teenusetoiminguid. Hea liides selgitab tulemust; töötav teostus tõendab sama püsivas seisus või vastutavas teenuses.",
+      "description": "Workspace’is saab töövoos ühendada rakendused, moodulid ja integratsioonide toimingud. Hea liides näitab, mis juhtus. Kontrolli tulemust ka salvestatud andmetest või toimingu teinud teenuses.",
       "keywords": "klienditeekonnad, Extaas Workspace, CRM, järeltegevused, kliendihaldus, töövood"
     },
     "en": {
       "title": "Verify a customer workflow",
-      "description": "V2 connects applications, modules and service actions. A good interface explains what happened; a working implementation proves the same result in persistent state or the responsible provider.",
+      "description": "A Workspace workflow can connect applications, modules and integration actions. A good interface shows what happened. Verify the result in the saved data or in the service that carried out the action.",
       "keywords": "customer workflows, Extaas Workspace, CRM, follow-up, customer management, workflows"
     },
     "type": "website",

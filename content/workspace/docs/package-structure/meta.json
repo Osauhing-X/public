@@ -2,7 +2,6 @@
   "docs_order": 101,
   "tags": [
     "workspace",
-    "v2",
     "development",
     "package-structure"
   ],
@@ -13,11 +12,11 @@
   },
   "seo": {
     "en": {
-      "title": "Create packages for Workspace v2",
+      "title": "Create packages for Workspace",
       "description": "Required and optional files and directories for Workspace integrations, modules and Applications: manifests, README, changelogs, api, cron, automation and documentation."
     },
     "et": {
-      "title": "Workspace v2 pakettide loomine",
+      "title": "Workspace’i pakettide loomine",
       "description": "Workspace’i integratsiooni, mooduli ja Applicationi kohustuslikud ning valikulised failid ja kaustad: manifest, README, muudatused, api, cron, automation ja juhendid."
     }
   }
