@@ -30,7 +30,7 @@ Valikuline integratsioon pole sama mis nõutud integratsioon. Loe paketi manifes
 
 ## 4. Avalda teadlikult
 
-Vali eraldi pordil töötav rakendus, määra **Domains** all täpne domeen ning seadista pöördproksi või [Cloudflare Tunnel](/et/docs/cloudflare). Connectori sisemine Core’i port on tavaliselt 3000; see ei pruugi olla LAN-i suunatud port.
+Vali eraldi pordil töötav rakendus, määra **Domains** all täpne domeen ning seadista pöördproksi või Cloudflare Tunnel. Connectori sisemine Core’i port on tavaliselt 3000; see ei pruugi olla LAN-i suunatud port.
 
 Kontrolli enne klientide lisamist väljalogitud vaadet, õigusi, HTTPS-i, faile, vorme ja veateateid.
 

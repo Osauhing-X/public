@@ -60,41 +60,6 @@
     "network": "workspace"
   },
   {
-    "source": "content/workspace/docs/forms-and-crm",
-    "path": "/docs/forms-and-crm",
-    "network": "workspace"
-  },
-  {
-    "source": "content/workspace/docs/booking-and-rent",
-    "path": "/docs/booking-and-rent",
-    "network": "workspace"
-  },
-  {
-    "source": "content/workspace/docs/email-and-audience",
-    "path": "/docs/email-and-audience",
-    "network": "workspace"
-  },
-  {
-    "source": "content/workspace/docs/openai",
-    "path": "/docs/openai",
-    "network": "workspace"
-  },
-  {
-    "source": "content/workspace/docs/resend",
-    "path": "/docs/resend",
-    "network": "workspace"
-  },
-  {
-    "source": "content/workspace/docs/stripe",
-    "path": "/docs/stripe",
-    "network": "workspace"
-  },
-  {
-    "source": "content/workspace/docs/supabase",
-    "path": "/docs/supabase",
-    "network": "workspace"
-  },
-  {
     "source": "content/workspace/docs/workspace-portal",
     "path": "/docs/workspace-portal",
     "network": "workspace"
@@ -202,11 +167,6 @@
   {
     "source": "content/workspace/docs/connect-packages",
     "path": "/docs/connect-packages",
-    "network": "workspace"
-  },
-  {
-    "source": "content/workspace/docs/cloudflare",
-    "path": "/docs/cloudflare",
     "network": "workspace"
   },
   {

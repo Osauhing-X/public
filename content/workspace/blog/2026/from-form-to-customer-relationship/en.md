@@ -99,6 +99,4 @@ When form, CRM, notification and work queue connect, a good enquiry does not dis
 
 ## Continue reading
 
-- [Practical forms and CRM guide](/en/docs/forms-and-crm)
-- [Email and Audience](/en/docs/email-and-audience)
 - [Customer workflows](/en/docs/customer-workflows)
