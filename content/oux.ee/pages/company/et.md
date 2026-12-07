@@ -131,7 +131,7 @@ article:has(> .oux-company) {
 <div class="brand-row">
 <h3>Päis ja jalus</h3>
 <ul class="brand-grid palette shell-palette" aria-label="Päise ja jaluse värvid">
-<li><span class="swatch" style="--swatch:#000" aria-hidden="true"></span><span class="swatch-caption"><strong>Taust</strong><code>#000</code></span></li>
+<li><span class="swatch" style="--swatch:#0b0b0b" aria-hidden="true"></span><span class="swatch-caption"><strong>Taust</strong><code>#0b0b0b</code></span></li>
 <li><span class="swatch" style="--swatch:#fff" aria-hidden="true"></span><span class="swatch-caption"><strong>Tekst</strong><code>#fff</code></span></li>
 </ul>
 </div>
