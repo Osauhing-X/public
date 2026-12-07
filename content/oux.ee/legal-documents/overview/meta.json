@@ -4,20 +4,20 @@
     "oux.ee"
   ],
   "sitemap": {
-    "lastmod": "2026-09-09",
+    "lastmod": "2026-12-07",
     "priority": 0.6,
     "changefreq": "monthly"
   },
   "seo": {
     "et": {
       "title": "Õigusdokumentide ülevaade",
-      "description": "OUX-i ja Extaasi teenuste kasutamist reguleerivate dokumentide lähtekoht.",
-      "keywords": "õigusdokumendid, privaatsuspoliitika, kasutustingimused, müügitingimused, küpsiste poliitika, OUX"
+      "description": "OUX-i ja Extaasi kasutustingimused, müügitingimused, privaatsus ja brauserisalvestus.",
+      "keywords": "OUX, Extaas, õigusdokumendid"
     },
     "en": {
-      "title": "Legal documents overview",
-      "description": "A starting point for documents governing the use of OUX and Extaas services.",
-      "keywords": "legal documents, privacy policy, terms of service, terms of sale, cookie policy, OUX"
+      "title": "Legal Documents Overview",
+      "description": "Find OUX and Extaas terms of use, sale, privacy and browser storage policies.",
+      "keywords": "OUX, Extaas, legal documents"
     },
     "type": "website",
     "name": "OUX"

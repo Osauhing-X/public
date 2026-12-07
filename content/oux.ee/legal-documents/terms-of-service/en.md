@@ -1,97 +1,31 @@
-# Terms of Service
-Last updated: 03.03.2026
+# Terms of Use
 
-***
+Last updated: 7 December 2026
 
-## 1. Company Information
-Service provider: Osaühing X  
-Registration number: 17396663  
-Email: mail@extaas.com  
-Phone: +372 5107862 
+### Provider and scope
 
-Osaühing X operates as a remote-first IT company.  
-The company does not have a public customer service location.  
-Official registry information is available through the Estonian Commercial Register.
+The service provider is **Osaühing X**, Estonian registration number **17396663**, email **mail@oux.ee**, telephone **+372 5107862**. See our [company and contact information](https://oux.ee/@/info). Extaas is an Osaühing X software brand.
 
-## 2. Service Description
-Extaas.com primarily provides **digital services** and *IT project work*.  
-The website does not operate a **retail e-commerce store**.  
+These terms cover our public websites and OUX Self-service. Paid orders are also subject to the [Terms of Sale](/en/legal-documents/terms-of-sale) and the terms presented before ordering. The scope, deliverables and source-code rights for custom work are agreed in the quotation or project agreement. These terms do not limit mandatory consumer rights.
 
-***
+### Accounts and browser data
 
-## 3. Account and User
-Creating an account is **optional**.
+The public websites **oux.ee** and **extaas.com** do not provide accounts or sign-in. Use [OUX Self-service](https://iseteenindus.oux.ee) to edit or delete your account and view your invoices, requests, service work and other account information. Creating an account does not place an order or start a paid service. Keep your sign-in links and credentials private and tell us if you suspect misuse.
 
-### 3.1 Benefits of Creating an Account
-#### Benefits
-- **Saving preferences** across multiple devices  
-- **Easier communication** via contact forms  
-- Access to **restricted or experimental features**  
+Preferences stored by the public websites stay in the browser in which you set them. They are not synchronised across browsers or devices. Clearing browser data does not delete your Self-service account or end a subscription. See the [Privacy Policy](/en/legal-documents/privacy-policy) for account deletion and retention.
 
-### 3.2 Account Deletion
-#### Deletion
-Users may **delete their account at any time**.  
-Upon deletion, **all associated data will be permanently removed**, except for statutory retention obligations.  
+### Permitted use and service restrictions
 
-### 3.3 Account Inactivity
-#### Inactivity
-Accounts that remain unused for extended periods may be considered **inactive**.
+Do not use the service unlawfully, send spam, access another user's data without permission or disrupt the service. In the event of a security risk or material breach, we may restrict access as needed. We will explain why and what happens next where possible and where doing so does not undermine security or compliance with the law.
 
-The user will be notified of the deletion of the account at least 30 days in advance so that they have the opportunity to save their data or make the account active. Upon logging in to the account again, the account will be considered active again and the inactive status calculation will stop.
+Maintenance may temporarily interrupt service. We give notice of planned changes materially affecting a paid service as required by law and the applicable agreement. Updating these terms does not unilaterally change previously agreed prices or other contractual terms beyond what the law or agreement permits.
 
-If the account has not been logged in for 30 days after the notification is sent, the account will be deleted and all data associated with it will be irretrievably removed. 
+### Workspace and third-party services
 
-Extaas.com is not responsible for any **damage resulting from account inactivity or deletion**.  
+Workspace Core is the foundation of Workspace. You can install it on hardware or in a hosting environment of your choice, for example on a Linux server with Docker, a computer running Docker Desktop, or in a Proxmox virtual machine. You can reuse an existing computer if it supports the required software. Hosting from Osaühing X is not required. Extensions, connected services and third-party hosting can have separate terms or licences. For self-hosted installations, administration, backups and access depend on the hosting arrangement and agreed support. Installing Workspace does not automatically give Osaühing X administrator access. If you request support, we agree what access is needed and for how long.
 
-***
+Delivery of source code and permission to use, modify or distribute it are separate matters. Deliverables and economic copyright rights for custom work are agreed for each project. Third-party components remain subject to their own licences. These terms do not exclude statutory remedies or liability that cannot lawfully be excluded.
 
-## 4. Permitted Use
-Users must not use the platform in a way that:  
-- Violates **applicable laws**  
-- Involves **spam, abuse**, or automated misuse  
-- Disrupts the **normal operation of the service**  
-- Attempts to **exploit, analyze, or overload the system**  
+### Governing law
 
-Extaas.com reserves the right to **restrict or terminate access** in case of misuse.  
-
-***
-
-## 5. Service Availability and Changes
-All services are provided on an **“as-is”** basis, without warranty.  
-
-Extaas.com may **modify, suspend, or discontinue services at any time** without notice.  
-
-Temporary interruptions may occur due to **maintenance, updates, or technical limitations**.  
-
-***
-
-## 6. Intellectual Property
-Unless otherwise agreed in writing:  
-- Upon full payment, **ownership of customized source code transfers to the client**  
-- Extaas retains the right to use **general expertise, development methods, and non-client-specific components**  
-- Third-party components are subject to their **license terms**  
-
-***
-
-## 7. Confidentiality
-Both parties must **keep confidential information secret**, except when **disclosure is required by law**.  
-
-***
-
-## 8. Limitation of Liability
-Liability is limited to the **amount paid for the specific service**.  
-
-Extaas is not responsible for:  
-- Indirect damages  
-- Lost revenue  
-- Failures of third-party services  
-
-***
-
-## 9. Force Majeure
-Extaas is not liable for failure to fulfill obligations caused by **force majeure**.  
-
-***
-
-## 10. Governing Law
-These terms are governed by the **laws of the Republic of Estonia**.
+Estonian law applies without depriving consumers of mandatory protections that otherwise apply to them.

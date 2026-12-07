@@ -7,20 +7,20 @@
     "payment"
   ],
   "sitemap": {
-    "lastmod": "2026-09-09",
+    "lastmod": "2026-12-07",
     "priority": 0.5,
     "changefreq": "yearly"
   },
   "seo": {
     "en": {
       "title": "Terms of Sale",
-      "description": "Osaühing X terms of sale cover ordering, payment, delivery of digital content and services, and the parties’ rights and obligations.",
-      "keywords": "Terms of Sale, Extaas, Osaühing X, IT services pricing terms, contract formation, payment methods, digital services agreement, withdrawal rights, refund policy, complaints, dispute resolution, Estonia law"
+      "description": "Ordering IT and development work or Connect Premium, billing, and consumer rights.",
+      "keywords": "OUX, terms of sale, IT services, Connect Premium, withdrawal"
     },
     "et": {
       "title": "Müügitingimused",
-      "description": "Osaühing X-i müügitingimused kirjeldavad tellimist, maksmist, digitaalse sisu ja teenuste osutamist ning poolte õigusi ja kohustusi.",
-      "keywords": "Müügitingimused, Extaas, Osaühing X, IT teenuste tingimused, hinnastamine, makseviisid, digiteenused, taganemisõigus, tagastuspoliitika, pretensioonid, vaidluste lahendamine, Eesti õigus"
+      "description": "IT- ja arendustöö tellimine, Connect Premium, arveldamine ja tarbija õigused.",
+      "keywords": "OUX, müügitingimused, teenustöö, Connect Premium, taganemisõigus"
     },
     "type": "website",
     "name": "OUX"

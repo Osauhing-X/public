@@ -6,20 +6,20 @@
     "service"
   ],
   "sitemap": {
-    "lastmod": "2026-09-09",
+    "lastmod": "2026-12-07",
     "priority": 0.5,
     "changefreq": "yearly"
   },
   "seo": {
     "en": {
-      "title": "Terms of Service",
-      "description": "Osaühing X terms of service explain the rules for using its web services, user obligations, liability and service limitations.",
-      "keywords": "Terms of Service, Extaas, Osaühing X, IT services terms, digital services agreement, acceptable use policy, liability limitation, intellectual property, confidentiality, Estonia law, user account policy"
+      "title": "Terms of Use",
+      "description": "Terms for the public websites, OUX Self-service and Workspace.",
+      "keywords": "OUX, terms of use, self-service, Workspace"
     },
     "et": {
       "title": "Kasutustingimused",
-      "description": "Osaühing X-i kasutustingimused kirjeldavad veebiteenuste kasutamise reegleid, kasutaja kohustusi, vastutust ja teenuse piiranguid.",
-      "keywords": "Kasutustingimused, Extaas, Osaühing X, IT teenuste tingimused, digiteenused, kasutustingimused veebilehel, vastutuse piirang, intellektuaalomand, konfidentsiaalsus, Eesti õigus, kasutajakonto tingimused"
+      "description": "Avalike veebide, OUX Iseteeninduse ja Workspace’i kasutamise tingimused.",
+      "keywords": "OUX, kasutustingimused, iseteenindus, Workspace"
     },
     "type": "website",
     "name": "OUX"

@@ -6,20 +6,20 @@
     "local-storage"
   ],
   "sitemap": {
-    "lastmod": "2026-09-09",
+    "lastmod": "2026-12-07",
     "priority": 0.4,
     "changefreq": "yearly"
   },
   "seo": {
     "et": {
       "title": "Küpsiste ja brauserisalvestuse poliitika",
-      "description": "Selgitus Extaas.com küpsiste, autentimisseansi, seadme tunnuse, localStorage'i ja sessionStorage'i kasutamise, eesmärkide, kestuse ning kasutaja valikute kohta.",
-      "keywords": "Extaas küpsised, cookie policy, localStorage, sessionStorage, autentimine, seadme tunnus, privaatsus"
+      "description": "Avalike veebide brauserieelistused ja OUX Iseteeninduse sisselogimisseanss.",
+      "keywords": "küpsised, kohalik salvestus, OUX, Extaas, iseteenindus"
     },
     "en": {
-      "title": "Cookie and browser storage policy",
-      "description": "How Extaas.com uses cookies, authentication sessions, a device identifier, localStorage and sessionStorage, including purpose, duration and user choices.",
-      "keywords": "Extaas cookies, cookie policy, localStorage, sessionStorage, authentication, device identifier, privacy"
+      "title": "Cookie and Browser Storage Policy",
+      "description": "Browser preferences on the public websites and sign-in sessions in OUX Self-service.",
+      "keywords": "cookies, local storage, OUX, Extaas, self-service"
     },
     "type": "website",
     "name": "OUX"
