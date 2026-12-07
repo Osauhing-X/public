@@ -1,172 +1,44 @@
-# PRIVACY POLICY  
-Last updated: 23.10.2026 (customer accounts, hosting and payment provider information)
+# Privacy Policy
 
-***
+Last updated: 7 December 2026
 
-## 1. Company Information
-Service Provider: Osaühing X  
-Registry Code: 17396663  
-Email: mail@extaas.com  
-Phone: +372 5107862  
+### Who is responsible?
 
-Osaühing X operates as a remote-first IT company.  
-The company does not have a public customer service location.  
-Official registry information is available through the Estonian Commercial Register.
+The controller is **Osaühing X**, Estonian registration number **17396663**. For privacy questions or requests, email **mail@oux.ee**. See our [company and contact information](https://oux.ee/@/info).
 
-***
+The public websites **oux.ee** and **extaas.com** do not manage accounts or offer sign-in. You do not need to submit a name, email or other account information to read their public content. Choices the public website remembers remain in your browser. We manage accounts and customer records such as requests, service work and invoices in [OUX Self-service](https://iseteenindus.oux.ee). This notice also covers information you give us directly, including in requests, surveys or offer forms.
 
-## 2. Nature of the Service and Account Usage
-An OUX Self-service account is available to OUX and Extaas customers. Creating an account does not require ordering a paid development project.
+For a self-hosted Workspace installation, the controller for its user and customer records is generally the party that decides why and how to process them. If Osaühing X handles that data on the customer's behalf in support or hosting, we agree separate processing terms.
 
-The account is used to:
+### What do we use and why?
 
-- manage customer and company details;
-- view invoices and associated payment information;
-- manage the customer's licences and connected services;
-- manage OUX client projects and their related information and files, where applicable;
-- support the technical operation and delivery of the requested services.
+| Activity | Data and purpose | Legal basis |
+| --- | --- | --- |
+| Requests, quotes and projects | Contact details, request content and the technical information and files needed to respond, quote and carry out the work. | Contract or steps taken at your request before contracting. Legitimate interest in corresponding with representatives of a business customer. |
+| Self-service account and connected services | Email, user ID, authentication data and, where relevant, linked licences, installation identifiers and invoices, to open an account and manage the service. | Contract performance; legitimate interest in protecting accounts and systems. |
+| Billing and payments | Invoice and contact details, payment reference, status and amount as needed for billing and reconciliation. | Contract performance and statutory accounting obligations. |
+| Security and troubleshooting | Technical request and sign-in information where needed to diagnose problems and prevent misuse. | Legitimate interest in maintaining a secure, reliable service. |
+| Legal claims | Request, contract or payment information where necessary to bring or defend a claim. | Legitimate interest in protecting our rights or a legal obligation. |
 
-OUX client projects and Extaas products or services are distinct. Creating an account does not itself place an order, activate a paid service or grant access to another customer's information.
+### Surveys, offers and newsletters
 
-User activity logs are not maintained.  
-Click logs, behavioral analytics, or detailed usage histories are not collected.
+The form explains, before submission, how we use the information and how long we keep it or how we decide that period. We use survey answers to analyse and summarise the responses. We use information provided in an offer enquiry to respond and handle the enquiry. Submitting a form does not subscribe you to our newsletter.
 
-The system stores only:
-- basic account information  
-- last activity timestamp  
+- **Updates on a specific topic:** you can separately ask to receive information on a particular survey or offer. For example, we may send its results once or tell you about a solution based on the results if the form expressly says so. A one-time choice is used only for the stated update. If there are multiple updates, the form explains their scope before you choose.
+- **General newsletter:** we send Osaühing X news only if you separately opt in. Choosing a specific update does not subscribe you to the general newsletter or allow messages on unrelated topics. We keep your address on the list until you unsubscribe. We may then keep the minimum data needed to honour your choice or demonstrate consent.
 
-Technical server logs may be generated for security and troubleshooting purposes, but they are not used for behavioral analysis or profiling.
+Both choices are voluntary and based on consent. Withdraw consent by emailing **mail@oux.ee**. You can also unsubscribe free of charge using the link in each newsletter.
 
-***
+### Where we run our services and who receives data
 
-## 3. Personal Data Processed
+Osaühing X runs oux.ee, extaas.com and OUX Self-service in its own managed Workspace environment. Workspace is our own software, not an external hosting provider. Separately, we use Supabase for account authentication and database services, Resend for service-related emails, and Veebimajutus.ee for domain and email hosting services. The payment provider for the selected method, Stripe or Maksekeskus depending on the service, processes the information needed for payment. Email **mail@oux.ee** if you have questions about providers, data transfers or the safeguards that apply.
 
-### 3.1 Authentication
-Authentication is handled by Supabase.
+### How long do we keep it?
 
-Available sign-in methods:
-- Google OAuth  
-- Discord OAuth  
-- Magic Link (one-time login link via email)
+We retain account, project, enquiry and technical information only as long as needed for the relevant purpose, depending on its category. We keep original accounting records for seven years from the end of the financial year in which the transaction was entered. You can update or delete your account in Self-service. Deleting the account does not remove records we are required by law to retain. We retain records needed for a dispute until it is resolved or the relevant claims period ends.
 
-During authentication, the system may process the following data:
-- unique user ID  
-- email address  
-- account name or display name  
-- authentication provider (e.g., Google or Discord)  
-- third-party account identifier  
-- profile image URL (if provided by the authentication provider)  
-- last sign-in timestamp  
+### Your rights
 
-Technical session data (such as access tokens and refresh tokens) are processed solely for authentication purposes and are not used for any other purpose.
+You can ask for access to your personal data and a copy, and ask for correction or erasure. Where the legal conditions are met you can ask for restriction or portability. You can object to processing based on legitimate interests and withdraw consent at any time. Send requests to **mail@oux.ee**. If you believe your rights have been infringed, you can [complain to the Estonian Data Protection Inspectorate](https://www.aki.ee/meist/vota-uhendust/kaebus-isikuandmete-kaitse-asjas).
 
-Extaas does not store passwords.
-
-
-### 3.2 Project-Related Data
-Depending on the service, the following data may be processed:
-- name  
-- email address  
-- billing information  
-- project-related technical data  
-- project-related files and documentation  
-
-Such data is processed exclusively for service delivery and fulfillment of project-related obligations.
-
-
-### 3.3 Payment Processing
-Payments are processed via Stripe or Maksekeskus, depending on the payment method and service.
-
-Extaas:
-- does not collect or store payment card data  
-- does not have access to card details  
-
-After payment initiation, the payment service provider transmits a payment result confirmation to the system.
-
-The following data may be stored:
-- transaction ID  
-- payment status  
-- payer’s full name  
-- payment amount and currency  
-
-This data is used for:
-- payment confirmation  
-- linking the payment to the relevant project  
-- accounting purposes  
-- compliance with statutory accounting obligations  
-
-Payment-related data is retained in accordance with Estonian accounting laws.
-
-***
-
-## 4. Purposes of Data Processing
-Personal data is processed solely for the following purposes:
-
-- creation and management of client projects  
-- delivery of services in accordance with contractual agreements  
-- payment confirmation and accounting  
-- compliance with legal obligations  
-- resolution of potential disputes  
-
-Personal data is not used for marketing purposes.  
-No advertising or tracking cookies are used.
-
-***
-
-## 5. Service Providers and Data Transfers
-The following service providers are used in service delivery:
-
-- Supabase – authentication and database  
-- Resend – transactional emails  
-- veebimajutus.ee – domain registration and email hosting services
-- Stripe and Maksekeskus – payment processing
-- Discord – API integration  
-
-OAuth providers (e.g., Google and Discord) act as independent data controllers under their own privacy policies.
-
-OUX's web applications run on infrastructure managed by Osaühing X, using Docker and Coolify for deployment.
-
-Personal data is not sold to third parties.
-
-***
-
-## 6. Data Retention
-Personal data is retained:
-
-- for as long as the project or service remains active  
-- until account deletion  
-- for the period required under accounting legislation (payment data)  
-- until resolution of potential disputes  
-
-If no legal obligation exists, account-related data will be deleted within a reasonable period after the service ends.
-
-***
-
-## 7. Data Subject Rights
-Users have the right to:
-
-- obtain information about the personal data processed about them  
-- request correction of inaccurate data  
-- request deletion of their account and related data  
-- obtain a copy of their personal data  
-
-Separate restriction of processing is not technically possible, as the data is used solely for service functionality. If a person does not agree with data processing, they should not use paid services that require an account.
-
-Requests: mail@extaas.com
-
-***
-
-## 8. Cookies and LocalStorage
-The following may be used for functionality and user convenience:
-
-- authentication session cookies  
-- maintaining login state  
-- user preferences (e.g., language or theme)
-
-No advertising or tracking cookies are used.
-
-***
-
-## 9. Changes
-Osaühing X reserves the right to update this Privacy Policy.  
-Any changes will be published on the website.
+See the [Cookie and Browser Storage Policy](/en/legal-documents/cookie-policy) for browser data.

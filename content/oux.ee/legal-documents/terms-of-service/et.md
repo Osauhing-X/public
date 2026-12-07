@@ -1,101 +1,31 @@
 # Kasutustingimused
-Viimati uuendatud: 03.03.2026
 
-***
+Viimati uuendatud: 07.12.2026
 
-## 1. Ettevõtte andmed
-Teenusepakkuja: Osaühing X  
-Registrikood: 17396663  
-E-post: mail@extaas.com  
-Telefon: +372 5107862
+### Teenusepakkuja ja tingimuste ulatus
 
-Osaühing X tegutseb kaugtööpõhise IT-ettevõttena.  
-Ettevõttel puudub avalik klienditeeninduse asukoht.  
-Ametlikud registriandmed on kättesaadavad Eesti äriregistrist.
+Teenusepakkuja on **Osaühing X**, registrikood 17396663, e-post **mail@oux.ee**, telefon **+372 5107862**. Vaata [ettevõtte andmeid ja kontakte](https://oux.ee/@/info). OUX on ettevõtte nimi veebis, Extaas on Osaühing X-i tarkvarabränd.
 
-***
+Need tingimused käsitlevad Osaühing X-i avalike veebide ja iseteeninduse kasutamist. Tasulise tellimuse kohta kehtivad ka [müügitingimused](https://oux.ee/et/legal-documents/terms-of-sale) ja enne tellimust esitatud teenuse tingimused. Eritöö maht, üleandmine ja lähtekoodi kasutusõigused lepitakse kokku pakkumises või projektilepingus. Need tingimused ei piira seadusest tulenevaid tarbija õigusi.
 
-## 2. Teenuste iseloom
-Extaas.com pakub peamiselt **digitaalseid teenuseid** ja *IT-projektitöid*.  
-Veebilehel puudub **jaemüügi e-pood**.  
+### Konto ja brauseriandmed
 
-***
+Avalikel veebidel **oux.ee** ja **extaas.com** ei ole kasutajakontot ega sisselogimist. Kontoga seotud toimingud käivad [OUX Iseteeninduses](https://iseteenindus.oux.ee): seal saad muuta oma konto andmeid, konto kustutada ning vaadata oma arveid, päringuid, teenustöid ja muud kontoga seotud sisu. Konto loomine ei esita tellimust ega aktiveeri tasulist teenust. Hoia sisselogimislink või muu ligipääsuvahend enda teada ja teata meile, kui kahtlustad konto väärkasutust.
 
-## 3. Konto ja kasutaja
-Konto loomine on **vabatahtlik**.
+Avalike veebide kasutamisel brauserisse salvestatud eelistusi ei sünkroonita teiste brauserite ega seadmetega. Brauseriandmete kustutamine ei kustuta iseteeninduse kontot ega lõpeta tellimust. Konto andmete kustutamist ja säilitamist selgitab [privaatsuspoliitika](https://oux.ee/et/legal-documents/privacy-policy).
 
-***
+### Lubatud kasutus ja teenuse piiramine
 
-### 3.1 Konto loomise eelised
-#### Eelised
-- **Eelistuste salvestamine** mitme seadme vahel  
-- **Lihtsam suhtlus** kontaktivormide kaudu  
-- Ligipääs **piiratud või eksperimentaalsetele funktsioonidele**  
+Ära kasuta teenust õigusvastaselt, rämpsposti saatmiseks, teiste kasutajate andmetele loata juurdepääsuks ega teenuse töö häirimiseks. Turvaohu või olulise rikkumise korral võime ligipääsu vajalikus ulatuses piirata. Teavitame kasutajat põhjuse ja edasise korra kohta, kui see on võimalik ega kahjusta turvalisust või seaduse täitmist.
 
-### 3.2 Konto kustutamine
-#### Kustutamine
-Kasutaja võib oma konto **igal ajal kustutada**.  
-Konto kustutamisel eemaldatakse **kõik seotud andmed pöördumatult**, v.a seadusest tulenevad säilitamiskohustused.  
+Teenuses võib esineda hoolduskatkestusi. Tasulise teenuse toimimist oluliselt mõjutavatest kavandatud muudatustest teavitame seaduse ja lepingu kohaselt. Tingimuste uuendamine ei muuda ühepoolselt juba kokkulepitud hinda ega muid lepingutingimusi väljaspool seaduses või lepingus lubatut.
 
-### 3.3 Konto passiivsus
-#### Passiivsus
-Pikemat aega kasutamata kontod võidakse lugeda **passiivseks**.
+### Workspace ja kolmandate osapoolte lahendused
 
-Kasutajat teavitatakse konto kustutamisest vähemalt 30 päeva ette, et tal oleks võimalus oma andmed salvestada või konto aktiivseks muuta. Kontole uuesti sisse logimisel loetakse konto taas aktiivseks ning passiivse staatuse arvestus peatub.
+Workspace Core on Workspace’i alus. Paketid, ühendatud teenused ja kolmanda osapoole majutus võivad olla eraldi tingimuste ja litsentsidega. Kliendi enda majutatud paigalduse haldus, varundus ja ligipääs sõltuvad valitud majutusest ja kokkulepitud toest. Osaühing X ei saa isemajutatud keskkonnale ainuüksi tarkvara paigaldamise tõttu administraatori ligipääsu. Kui klient soovib meie abi, lepime kokku, millist ligipääsu ja kui kauaks selleks vaja on.
 
-Kui pärast teavituse saatmist ei ole 30 päeva jooksul kontole sisse logitud, kustutatakse konto ning kõik sellega seotud andmed eemaldatakse pöördumatult.
+Lähtekoodi üleandmine ja õigus seda kasutada, muuta või edasi anda on eri asjad. Kohandatud töö üleantavad materjalid ja autori varalised õigused lepitakse projektipõhiselt kokku; kolmandate osapoolte osadele jäävad nende litsentsitingimused. Seadusest tulenevaid nõudeid mittevastava teenuse korral ega vastutust, mida seadus ei luba piirata, nende tingimustega ei välistata.
 
-Extaas.com ei vastuta **kahju eest**, mis tuleneb konto passiivsusest või selle kustutamisest.  
+### Kohaldatav õigus
 
-***
-
-## 4. Lubatud kasutus
-Kasutaja ei tohi kasutada platvormi viisil, mis:  
-- Rikub **kehtivaid seadusi**  
-- Hõlmab **rämpsposti, kuritarvitamist** või automatiseeritud väärkasutust  
-- Häirib teenuse **tavapärast toimimist**  
-- Püüab süsteeme **ära kasutada, analüüsida või üle koormata**  
-
-Extaas.com jätab endale õiguse **ligipääsu piirata või lõpetada** väärkasutuse korral.  
-
-***
-
-## 5. Teenuse saadavus ja muutmine
-Kõik teenused on pakutud **„nagu on“** põhimõttel, ilma garantiideta.  
-
-Extaas.com võib teenuseid **igal ajal muuta, peatada või lõpetada** ilma ette teatamata.  
-
-Ajutised katkestused võivad esineda **hoolduse, uuenduste või tehniliste piirangute** tõttu.  
-
-***
-
-## 6. Intellektuaalomand
-Kui ei ole kirjalikult teisiti kokku lepitud:  
-- Täieliku tasumise järel läheb **kohandatud lähtekoodi omandiõigus kliendile**  
-- Extaas jätab endale õiguse kasutada **üldist oskusteavet, arendusmetoodikat ja mitte-kliendispetsiifilisi komponente**  
-- Kolmandate osapoolte komponendid alluvad nende **litsentsitingimustele**  
-
-***
-
-## 7. Konfidentsiaalsus
-Pooled kohustuvad **hoidma konfidentsiaalset teavet saladuses**, välja arvatud juhul, kui **avaldamine on seadusega nõutud**.  
-
-***
-
-## 8. Vastutuse piirang
-Vastutus on piiratud **konkreetse teenuse eest tasutud summaga**.  
-
-Extaas ei vastuta:  
-- Kaudse kahju eest  
-- Saamata jäänud tulu eest  
-- Kolmandate osapoolte teenuste tõrgete eest  
-
-***
-
-## 9. Vääramatu jõud
-Extaas ei vastuta kohustuste täitmata jätmise eest, kui see on tingitud **vääramatust jõust**.  
-
-***
-
-## 10. Kohaldatav õigus
-Kohaldatakse **Eesti Vabariigi õigust**.
+Kohaldatakse Eesti õigust. See ei jäta tarbijat ilma tema suhtes kohaldatavast kohustuslikust kaitsest.

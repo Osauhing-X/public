@@ -1,25 +1,24 @@
 {
   "tags": [
     "legal",
-    "cookies",
-    "privacy",
-    "local-storage"
+    "network",
+    "oux.ee"
   ],
   "sitemap": {
-    "lastmod": "2026-09-09",
+    "lastmod": "2026-12-07",
     "priority": 0.4,
     "changefreq": "yearly"
   },
   "seo": {
     "et": {
-      "title": "Küpsiste ja brauserisalvestuse poliitika",
-      "description": "Selgitus Extaas.com küpsiste, autentimisseansi, seadme tunnuse, localStorage'i ja sessionStorage'i kasutamise, eesmärkide, kestuse ning kasutaja valikute kohta.",
-      "keywords": "Extaas küpsised, cookie policy, localStorage, sessionStorage, autentimine, seadme tunnus, privaatsus"
+      "title": "OUX-i õigusdokumendid",
+      "description": "Viide OUX-i kehtivate õigusdokumentide ülevaatele.",
+      "keywords": "OUX, õigusdokumendid"
     },
     "en": {
-      "title": "Cookie and browser storage policy",
-      "description": "How Extaas.com uses cookies, authentication sessions, a device identifier, localStorage and sessionStorage, including purpose, duration and user choices.",
-      "keywords": "Extaas cookies, cookie policy, localStorage, sessionStorage, authentication, device identifier, privacy"
+      "title": "OUX Legal Documents",
+      "description": "Link to the current OUX legal documents overview.",
+      "keywords": "OUX, legal documents"
     },
     "type": "website",
     "name": "OUX"

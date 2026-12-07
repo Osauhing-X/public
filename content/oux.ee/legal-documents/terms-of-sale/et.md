@@ -1,111 +1,60 @@
-# MÜÜGITINGIMUSED  
-Viimati uuendatud: 03.03.2026  
+# Müügitingimused
 
-***
+Viimati uuendatud: 07.12.2026
 
-## 1. Ettevõtte andmed
-Teenusepakkuja: Osaühing X  
-Registrikood: 17396663  
-E-post: mail@extaas.com  
-Telefon: +372 5107862
+### Kellelt ja mida tellid?
 
-Osaühing X tegutseb kaugtööpõhise IT-ettevõttena.  
-Ettevõttel puudub avalik klienditeeninduse asukoht.  
-Ametlikud registriandmed on kättesaadavad Eesti äriregistrist.
+Müüja ja teenusepakkuja on **Osaühing X**, registrikood 17396663, **mail@oux.ee**, **+372 5107862**. Vaata [ettevõtte andmeid ja kontakte](https://oux.ee/@/info). Tingimused kehtivad päringu alusel tellitud IT- ja arendustöödele ning OUX Iseteeninduses tellitavale Connect Premiumile. Tarbija on füüsiline isik, kes ostab väljaspool oma majandus- või kutsetegevust.
 
-***
+### Arendus- ja teenustöö tellimine päringu alusel
 
-## 2. Kohaldamisala
-Käesolevad müügitingimused kehtivad Teenusepakkuja ja kliendi vahel sõlmitud lepingutele, mille esemeks on digiteenused ja projektipõhised IT-teenused.
+Kui soovid tellida [hinnakirjas](https://oux.ee/@/price-list) kirjeldatud arendus- või teenustööd, esita esmalt päring. Kontoga seotud päringud, teenustööd ja arved leiad [OUX Iseteenindusest](https://iseteenindus.oux.ee). Päringu saatmine ei tekita maksekohustust. Telefoni teel saab töösoovi arutada, kuid tellimusi telefoni teel vastu ei võeta. Enne töö alustamist lepime e-posti teel või iseteeninduses kokku töö esialgse ulatuse, hinna arvestamise viisi ja ajakava. Anname ülevaate, milliste [hinnakirja](https://oux.ee/@/price-list) hindadega tööd teeme, ja võimaluse korral ka eeldatavast ajakulust. Kui töö täpne sisu või maht selgub alles töö käigus, kujuneb lõpphind tegelikult tehtud töö ja kokku lepitud hindade järgi. Esialgne ajahinnang ei ole fikseeritud koguhind.
 
-Veebilehel puudub e-pood ning teenuseid ei tellita ostukorvi kaudu.
+### Lisatööd ja lisakulud
 
-***
+Kui sinu lisasoov tähendab teise hinnaga teenust, anname selle teenuse hinna teada enne lisatöö alustamist. Lisatöö teeme pärast sinu kinnitust ja näitame seda arvel eraldi. Kui ilmneb lisakulu, anname sellest kohe teada. Kui teame kulust varem, anname sellest ette teada. Me ei tee sinu eest tellimust ega võta muud lisakulu ilma sinu nõusolekuta. Vajadusel lepime kokku, et tellid vajaliku toote või teenuse ise otse pakkujalt.
 
-## 3. Lepingu sõlmimine ja ostuprotsess
-Teenuse tellimine toimub järgmiselt:
-1. Klient esitab päringu e-posti või muu kokkulepitud kanali kaudu.  
-2. Teenusepakkuja esitab hinnapakkumise või projektikirjelduse.  
-3. Leping loetakse sõlmituks pärast:
-   - hinnapakkumise kirjalikku aktsepteerimist kliendi poolt, või  
-   - ettemaksuarve tasumist, kui see on nõutud.
+Kui töö on valmis, koostame arve. Arvel näitame tehtud töid ja nende hindu ning kokkulepitud lisakulusid, mille kandsime sinu eest. Makseviisi, makseandmed ja tähtaja leiad arvelt.
 
-Teenuse osutamine algab vastavalt poolte kirjalikule kokkuleppele.
+### Teenustöö lõpetamine kliendi soovil
 
-***
+Kui oleme töös kokku leppinud ja töö on alanud, kuid soovid selle omal soovil enne valmimist lõpetada, anna sellest teada e-posti teel või iseteeninduses. Kui lõpetamise põhjus ei ole Osaühing X-i lepingurikkumine, koostame arve lõpetamiseni tegelikult tehtud kokkulepitud töö eest. Tasu arvestame kokkulepitud hinna või hinnastamise alusel ja selgitame, milliste tehtud tööde eest arve esitati. Tegemata töö eest tasu ei küsi.
 
-## 4. Hind ja makseviisid
-Teenuse hind määratakse projektipõhiselt vastavalt hinnapakkumisele või kokkulepitud tunnihinnale.
+Kui kasutad tarbijana seadusest tulenevat taganemisõigust, kohaldub allpool kirjeldatud taganemise kord. See punkt ei piira sinu õigusi juhul, kui töö ei vasta kokkuleppele.
 
-Arved kuuluvad tasumisele 7–14 kalendripäeva jooksul, kui ei ole kokku lepitud teisiti.
+### Connect Premiumi tellimine iseteeninduses
 
-Makseviisid:
-- Pangalingid ja kaardimaksed (Maksekeskus AS kaudu)  
-- Pangaülekanded kliendi pangast Coop Panga arvelduskontole  
+Connect Premiumi saad OUX Iseteeninduses ise tellida ja selle eest tasuda. Teenustööle omast Osaühing X-i eraldi kinnitust ei ole vaja.
 
-Maksekeskus AS vahendab turvaliselt pangalinke.  
+- **Korduv tellimus: 5 € päevas.** Tasumine toimub kord kuus, arvesti registreeritud päevade alusel. Kuus tasutav summa sõltub arvestatud päevade arvust.
+- **Ühekordne ost: 10 € päevas.** Tasud valitud perioodi eest ühe korraga. Ost ei uuene automaatselt.
 
-Teenusepakkujal puudub ligipääs kliendi pangateabele.
+Enne maksekohustusega tellimuse kinnitamist näitame, mida ostad, millal ligipääs avaneb ja mille eest tasud. Korduva tellimuse puhul näitame arvestusperioodi, hinna arvutamise viisi ning lõpetamise korda. Ühekordse ostu puhul näitame valitud perioodi koguhinda. Paigaldusega seotud pakkumise korral näitame, millise paigalduse ja perioodi eest tasutakse. Tellimuse kinnitame e-kirjaga või muul püsival andmekandjal.
 
-Leping jõustub alates tasumisele kuuluva summa laekumisest Teenusepakkuja arvelduskontole, kui ei ole kokku lepitud teisiti.
+### Tarbija taganemisõigus
 
-Tasumata arvete korral on Teenusepakkujal õigus peatada teenuse osutamine.  
-Viivist võidakse arvestada vastavalt Eesti Vabariigi õigusaktidele.
+Kui tarbija sõlmib lepingu sidevahendi abil, on tal üldjuhul õigus 14 päeva jooksul põhjust avaldamata taganeda. Teenuse ning füüsilise andmekandjata digitaalse sisu puhul algab tähtaeg üldjuhul lepingu sõlmimise päeval. Eritellimusel teenus ei kaota ainuüksi kohandamise tõttu taganemisõigust.
 
-***
+- **Töö alustamine enne taganemistähtaja lõppu.** Kui tarbija soovib, et alustaksime tasulise teenuse osutamist enne taganemistähtaja lõppu, küsime selleks eraldi sõnaselget avaldust. Enne lepingu sõlmimist anname seaduses nõutud teabe taganemisõiguse ja tehtud töö eest tasumise kohta. Töö alustamine iseenesest taganemisõigust ei lõpeta.
+- **Tasu taganemiseni tehtud töö eest.** Kui tarbija taganeb pärast seda, kui ta on sõnaselgelt palunud tööga varem alustada, ja oleme talle andnud seaduses nõutud teabe taganemisõiguse ning tehtud töö hüvitamise kohta, tasub ta ainult taganemiseni osutatud teenuse osa eest. Arvestame tasu proportsionaalselt kokkulepitud töö kogumahu ja hinnaga. Kui kokkulepitud koguhind on ülemäära suur, lähtume osutatud osa turuväärtusest. Kui tarbija ei ole varast alustamist sõnaselgelt taotlenud või nõutud teave jäi esitamata, ei küsi me taganemisel selle töö eest tasu.
+- **Täielikult osutatud teenus.** Kui tasuline teenus on tarbija sõnaselgel taotlusel täielikult osutatud ja tarbija kinnitas, et mõistab taganemisõiguse kaotamist pärast lepingu täielikku täitmist, taganemisõigus lõpeb seaduses sätestatud tingimustel.
+- **Füüsilise andmekandjata digitaalne sisu.** Tasulise digitaalse sisu kohe üleandmisel võib tarbija taganemisõiguse kaotada üksnes siis, kui täitmine algab tema eelneval sõnaselgel nõusolekul, ta kinnitab, et mõistab taganemisõiguse kaotamist, ning talle saadetakse seaduses nõutud kinnitus. Üldtingimustega nõustumine ei asenda neid toiminguid.
 
-## 5. Teenuse osutamine ja digitaalse sisu kättesaamine
-Teenuseid osutatakse vastavalt hinnapakkumises või lepingus kirjeldatud mahule ja ajakavale.
+Taganemiseks võib saata ühemõttelise avalduse aadressile **mail@oux.ee**. Märgi nimi, tellimus või lepingu viide ning kontakt, millele saame kinnituse saata. Kui sõlmisid lepingu veebiliidese kaudu ja sul on taganemisõigus, on sul õigus kasutada ka veebipõhist taganemisfunktsiooni. Taganemisõiguse korral tagastame tasutud summa viivitamata, hiljemalt 14 päeva jooksul avalduse kättesaamisest, arvestades seaduses lubatud erandeid ja mahaarvamisi.
 
-Teenuse tulemusena loodud digitaalne sisu edastatakse kliendile elektrooniliselt (nt e-posti, pilveteenuse või muu kokkulepitud kanali kaudu).
+Korduva tellimuse lõpetamine peatab selle pikenemise tellimuse tingimustes kirjeldatud viisil. See ei ole sama toiming mis seadusjärgne taganemine ega asenda taganemisavaldust.
 
-Projekti kestus ja täpne ajakava lepivad pooled kokku hinnapakkumise või lepingu alusel.
+### Puudused, kaebused ja vaidlused
 
-***
+Kui töö, digitaalne sisu või teenus ei vasta kokkuleppele, kirjuta **mail@oux.ee** ja lisa tellimuse viide ning probleemi kirjeldus. Vastame tarbija kaebusele kirjalikult või kirjalikku taasesitamist võimaldavas vormis 15 päeva jooksul. Tarbija seadusest tulenevad õiguskaitsevahendid jäävad kehtima. Kui kokkulepet ei leita, võib tarbija pöörduda [Tarbijavaidluste komisjoni](https://www.ttja.ee/eraklient/tarbijaoiguste-valdkond/tarbijavaidluste-komisjon/avalduse-esitamine) või kohtusse. Kohaldatakse Eesti õigust, ilma et see jätaks tarbija ilma kohustuslikust kaitsest, mis talle muidu kohaldub.
 
-## 6. Taganemisõigus ja tagastuspoliitika
-Kui kliendiks on tarbija, kohaldatakse võlaõigusseaduses sätestatud 14-päevast taganemisõigust.
+### Taganemisavalduse näidis
 
-Taganemisõigus ei kohaldu, kui:
-- teenuse osutamine on alanud tarbija selgesõnalisel nõusolekul enne 14 päeva möödumist ning tarbijat on teavitatud taganemisõiguse lõppemisest;  
-- tegemist on kliendi individuaalsete vajaduste järgi loodud teenusega;  
-- teenus on täielikult osutatud enne taganemistähtaja lõppu.
+Kui soovid lepingust taganeda, võid saata meile järgmise avalduse. Näidise kasutamine ei ole kohustuslik.
 
-Taganemisavaldus tuleb esitada kirjalikku taasesitamist võimaldavas vormis (nt e-posti teel).
-
-Tagastused teostatakse vajadusel 14 päeva jooksul alates põhjendatud taganemisavalduse saamisest.
-
-Taganemisõigus ei kohaldu juriidilistele isikutele.
-
-***
-
-## 7. Pretensioonide esitamise õigus
-Kliendil on õigus esitada pretensioone teenuse mittevastavuse kohta mõistliku aja jooksul pärast puuduse ilmnemist.
-
-Teenusepakkuja vastab tarbija kaebusele kirjalikult või kirjalikku taasesitamist võimaldavas vormis 15 päeva jooksul.
-
-***
-
-## 8. Isikuandmete töötlemine
-Teenusepakkuja töötleb isikuandmeid üksnes teenuse osutamiseks ja maksete töötlemiseks vajalikus ulatuses.
-
-Teenusepakkuja on isikuandmete vastutav töötleja ning edastab maksete teostamiseks vajalikud isikuandmed volitatud töötlejale Maksekeskus AS-le.
-
-***
-
-## 9. Vastutuse piirang
-Teenusepakkuja vastutus on piiratud konkreetse teenuse eest tasutud summaga, välja arvatud juhul, kui seadus sätestab teisiti.
-
-Teenusepakkuja ei vastuta kaudsete kahjude, saamata jäänud tulu ega ärikatkestuste eest.
-
-***
-
-## 10. Vaidluste lahendamine
-Müügitingimustele kohaldatakse Eesti Vabariigi õigust.
-
-Kui kliendil on pretensioone, tuleb need esitada e-posti teel Teenusepakkujale.
-
-Kui vaidlust ei õnnestu lahendada kokkuleppel, on tarbijal õigus pöörduda:
-
-- Tarbijavaidluste komisjoni (Estonia, consumer dispute body) poole, või  
-- Euroopa Liidu veebipõhist vaidluste lahendamise platvormi (EU ODR platform) kaudu.
+- Saaja: Osaühing X, mail@oux.ee; postiaadress on [ettevõtte infolehel](https://oux.ee/@/info).
+- Teatan, et taganen järgmise teenuse või digitaalse sisu lepingust: …
+- Tellimuse number (kui on olemas) ja lepingu sõlmimise kuupäev: …
+- Tarbija nimi ja aadress: …
+- Kuupäev: …
+- Allkiri (ainult paberil avalduse korral): …

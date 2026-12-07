@@ -6,20 +6,20 @@
     "gdpr"
   ],
   "sitemap": {
-    "lastmod": "2026-10-23",
+    "lastmod": "2026-12-07",
     "priority": 0.4,
     "changefreq": "yearly"
   },
   "seo": {
     "en": {
       "title": "Privacy Policy",
-      "description": "This privacy policy explains how Osaühing X processes personal data, your rights, and how to contact us about privacy.",
-      "keywords": "Privacy Policy, Extaas, Osaühing X, GDPR, personal data processing, data protection, OAuth login, Supabase authentication, payment processing, Maksekeskus, data retention, user rights, Estonia data protection, no tracking cookies"
+      "description": "How Osaühing X processes personal data for Self-service, service work, surveys and updates.",
+      "keywords": "OUX, GDPR, self-service, privacy, surveys, newsletter"
     },
     "et": {
       "title": "Privaatsuspoliitika",
-      "description": "Privaatsuspoliitika selgitab, kuidas Osaühing X töötleb isikuandmeid, millised õigused on kasutajal ja kuidas meiega ühendust võtta.",
-      "keywords": "Privaatsuspoliitika, Extaas, Osaühing X, GDPR, isikuandmete töötlemine, andmekaitse, OAuth sisselogimine, Supabase, maksete töötlemine, Maksekeskus, andmete säilitamine, kasutaja õigused, Eesti andmekaitse, küpsised puuduvad"
+      "description": "Kuidas Osaühing X töötleb iseteeninduse, teenustööde, küsitluste ja teavitustega seotud isikuandmeid.",
+      "keywords": "OUX, GDPR, iseteenindus, andmekaitse, küsitlused, uudiskiri"
     },
     "type": "website",
     "name": "OUX"

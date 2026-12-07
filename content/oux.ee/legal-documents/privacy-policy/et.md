@@ -1,168 +1,42 @@
-# PRIVAATSUSPOLIITIKA  
-Viimati uuendatud: 23.10.2026 (kliendikontode, majutuse ja makseteenuste teave)
+# Privaatsuspoliitika
 
-***
+Viimati uuendatud: 07.12.2026
 
-## 1. Ettevõtte andmed
-Teenusepakkuja: Osaühing X  
-Registrikood: 17396663  
-E-post: mail@extaas.com  
-Telefon: +372 5107862
+### Kes vastutab ja mille kohta teade käib?
 
-Osaühing X tegutseb kaugtööpõhise IT-ettevõttena.  
-Ettevõttel puudub avalik klienditeeninduse asukoht.  
-Ametlikud registriandmed on kättesaadavad Eesti äriregistrist.
+Vastutav töötleja on **Osaühing X**, registrikood 17396663. Küsimuste ja õiguste kasutamise korral kirjuta **mail@oux.ee**. Muud [ettevõtte andmed ja kontaktid](https://oux.ee/@/info) leiad infolehelt. Avalikel veebidel **oux.ee** ja **extaas.com** ei ole sisselogimist ning need ei halda kasutajakontosid. Avaliku veebilehe lugemiseks ei pea esitama oma nime, e-posti ega muid kontoandmeid. Tehtud valikud, mida sait meeles peab, jäävad vastavasse brauserisse. Kui annad meile ise teavet, näiteks konto loomisel, päringu saatmisel või mõne küsitluse või pakkumise vormi täitmisel, kasutame seda allpool kirjeldatud eesmärgil. Konto- ja kliendiandmeid, sealhulgas päringuid, teenustöid ja arveid, hallatakse [OUX Iseteeninduses](https://iseteenindus.oux.ee). Teade käsitleb ka Osaühing X-iga peetavat otsest suhtlust ja asjakohast andmetöötlust teenuste osutamisel. Kliendi isemajutatud Workspace’i paigalduse kasutaja- ja kliendiandmete töötlemise eest vastutab üldjuhul see, kes määrab töötlemise eesmärgid ja vahendid. Kui Osaühing X neid andmeid kliendi nimel hoolduse või majutuse käigus töötleb, lepitakse töötlemise tingimused kliendiga eraldi kokku.
 
-***
+### Milliseid andmeid kasutame ja miks?
 
-## 2. Teenuse iseloom ja konto kasutamine
-OUX Iseteenindusse saab konto luua iga OUX-i või Extaasi klient. Konto loomine ei eelda tasulise arendusprojekti tellimist.
+| Tegevus | Andmed ja eesmärk | Õiguslik alus |
+|---|---|---|
+| Päring, hinnapakkumine ja projekt | Kontakt, päringu sisu ning tööks vajalikud tehnilised andmed ja failid. Kasutame neid vastamiseks, pakkumiseks ja töö tegemiseks. | Leping või sinu taotlusel sellele eelnevad toimingud. Kui esindad ettevõtet, on asjakohase töösuhtluse alus meie õigustatud huvi. |
+| Konto ja seotud teenused iseteeninduses | E-post, kasutaja ID, autentimise andmed ning olenevalt funktsioonist seotud litsentsid, paigalduse tunnus ja arved. Kasutame konto avamiseks ja teenuse haldamiseks. | Lepingu täitmine; konto ja süsteemi kaitsel meie õigustatud huvi tagada teenuse turvalisus. |
+| Arveldus ja maksed | Arve- ja kontaktandmed, makse viide, staatus ja summa ulatuses, mida vajame laekumise kinnitamiseks ja arveldamiseks. | Lepingu täitmine ja raamatupidamise seadusest tulenev kohustus. |
+| Turvalisus ja tõrgete lahendamine | Vajaduse korral tehnilised päringute ja sisselogimise andmed, et tõrkeid diagnoosida ning vältida väärkasutust. | Õigustatud huvi hoida teenus töökindel ja turvaline. |
+| Õigusnõuded | Vajaduse korral päringu-, lepingu- ja makseteave, mida on vaja nõude esitamiseks või sellele vastamiseks. | Õigustatud huvi oma õiguste kaitsmiseks või seadusest tulenev kohustus. |
 
-Kontot kasutatakse selleks, et:
+### Küsitlused, pakkumised ja uudiskirjad
 
-- hallata kliendi- ja ettevõtteandmeid;
-- vaadata arveid ning nendega seotud makseinfot;
-- hallata kliendi litsentse ja ühendatud teenuseid;
-- hallata olemasolu korral OUX-i kliendiprojekte ning nendega seotud infot ja faile;
-- toetada soovitud teenuste tehnilist toimimist ja osutamist.
+Vormi juures ütleme enne andmete saatmist, milleks neid kasutame ning kui kaua andmeid hoiame või mille järgi säilitusaega määrame. Küsitluse vastuseid kasutame selleks, et vastuseid analüüsida ja tulemused kokku võtta. Kui esitad pakkumisega seotud päringu, kasutame sinu antud andmeid sellele vastamiseks ja päringu menetlemiseks. Vormi täitmine ei lisa sind uudislisti.
 
-OUX-i kliendiprojektid ning Extaasi tooted ja teenused on eri asjad. Konto loomine ei esita iseenesest tellimust, aktiveeri tasulist teenust ega anna ligipääsu teise kliendi andmetele.
+- **Ühe teema järelteavitus.** Mõne küsitluse või pakkumise juures saad eraldi avaldada soovi saada e-postiga teavet just selle teema kohta. Näiteks võime saata ühekordse kokkuvõtte küsitluse tulemustest või anda teada nende põhjal kavandatud lahendusest, kui vormis oli see sõnaselgelt kirjas. Kui vorm lubab ühekordset teadet, kasutame e-posti ainult selleks teateks. Kui järelteavitusi on rohkem, kirjeldame nende ulatust vormis enne sinu valikut.
+- **Üldine uudislist.** OÜ X-i uudiseid saadame siis, kui oled eraldi nõustunud uudislistiga liituma. Ühe küsitluse või pakkumise järelteavituse valimine ei lisa sind üldisesse uudislisti ega anna luba saata teiste teemade kohta kirju. Uudiskirja aadressi hoiame listis kuni loobumiseni. Pärast loobumist võime alles hoida minimaalse info, mis on vajalik loobumise järgimiseks või nõusoleku tõendamiseks.
 
-Kasutajate tegevuslogisid ei peeta.  
-Ei salvestata klikilogisid, kasutuskäitumist ega detailset tegevusajalugu.
+Järelteavitus ja uudislist on vabatahtlikud ning nende saatmise alus on sinu nõusolek. Saad nõusoleku alati tagasi võtta, kirjutades **mail@oux.ee**. Uudiskirjast saad tasuta loobuda ka igas kirjas oleva loobumislingi kaudu.
 
-Süsteemis salvestatakse üksnes:
-- konto põhiandmed  
-- viimane aktiivsuse aeg  
+### Kus meie veebiteenused töötavad ja kellele andmeid edastame?
 
-Võimalikud tehnilised serverilogid võivad tekkida turvalisuse ja tõrkeotsingu eesmärgil, kuid neid ei kasutata kasutaja käitumise analüüsimiseks ega profileerimiseks.
+Osaühing X käitab oma veebiteenuseid, sealhulgas oux.ee, extaas.com ja OUX Iseteenindust, enda hallatavas Workspace’i keskkonnas. Workspace on Osaühing X-i enda tarkvara, mitte väline majutusteenuse pakkuja.
 
-***
+Veebiteenuste käitamisest eraldi kasutame konto autentimiseks ja andmebaasiteenuseks Supabase’i ning teenusega seotud e-kirjade saatmiseks Resendi. Domeeni- ja e-posti majutusteenuseid osutab Veebimajutus.ee. Kui valid makseviisi, töötleb makseks vajalikku teavet vastav makseteenuse pakkuja, olenevalt teenusest Stripe või Maksekeskus. Küsimustega teenusepakkujate, andmete edastamise või selle kaitsemeetmete kohta saad meie poole pöörduda aadressil **mail@oux.ee**.
 
-## 3. Töödeldavad isikuandmed
-### 3.1 Autentimine
-Autentimine toimub teenusepakkuja Supabase kaudu.
+### Kui kaua andmeid säilitame?
 
-Võimalikud sisselogimisviisid:
-- Google OAuth  
-- Discord OAuth  
-- Magic Link (ühekordne sisselogimislink e-posti teel)
+Hoiame konto-, päringu-, projekti- ja tehnilisi andmeid nii kaua, kui need on vajalikud kirjeldatud eesmärgil, lähtudes andmeliigist. Raamatupidamise algdokumente säilitame seitse aastat selle majandusaasta lõpust, mil tehing kirjendati. Konto andmeid saad muuta ja konto kustutada iseteeninduses. Konto kustutamine ei kustuta andmeid, mida oleme seaduse järgi kohustatud säilitama. Vaidluse korral säilitame nõude jaoks vajalikud andmed kuni selle lahendamiseni või asjakohase nõude tähtaja lõpuni.
 
-Autentimise käigus võib süsteem töödelda järgmisi andmeid:
-- kasutaja unikaalne ID  
-- e-posti aadress  
-- konto nimi või kuvatav nimi  
-- autentimisviis (nt Google või Discord)  
-- kolmanda osapoole konto identifikaator  
-- profiilipildi URL (kui see on teenusepakkuja poolt edastatud)  
-- viimane sisselogimise aeg  
+### Sinu õigused
 
-Autentimissessioonide tehnilised andmed (nt juurdepääsutokenid ja värskendustokenid) töödeldakse ainult sisselogimise toimimiseks ning neid ei kasutata muudel eesmärkidel.
+Sul on õigus saada teavet oma isikuandmete töötlemise kohta ja küsida andmetest koopiat, paluda neid parandada või kustutada ning seaduses sätestatud juhtudel taotleda töötlemise piiramist või andmete ülekandmist. Õigustatud huvil põhinevale töötlemisele saad esitada vastuväite. Kui töötlemise alus on nõusolek, saad selle tagasi võtta. Selleks kirjuta **mail@oux.ee**. Kui leiad, et sinu õigusi on rikutud, võid esitada [kaebuse Andmekaitse Inspektsioonile](https://www.aki.ee/meist/vota-uhendust/kaebus-isikuandmete-kaitse-asjas).
 
-Extaas ei salvesta paroole.
-
-
-### 3.2 Projektiga seotud andmed
-Sõltuvalt teenusest võidakse töödelda:
-- nimi  
-- e-posti aadress  
-- arveldusandmed  
-- projektiga seotud tehnilised andmed  
-- projektiga seotud failid ja dokumentatsioon  
-
-Andmeid kasutatakse ainult teenuse osutamiseks ja projektiga seotud kohustuste täitmiseks.
-
-
-### 3.3 Maksete töötlemine
-Maksete töötlemine toimub Stripe’i või Maksekeskuse kaudu vastavalt makseviisile ja teenusele.
-
-Extaas:
-- ei kogu ega salvesta pangakaardiandmeid  
-- ei oma ligipääsu maksekaardi detailidele  
-
-Pärast makse algatamist edastab makseteenuse pakkuja süsteemile makse tulemuse kinnituse.
-
-Selle käigus salvestatakse:
-- tehingu ID  
-- makse staatus  
-- maksja täisnimi  
-- makse summa ja valuuta  
-
-Neid andmeid kasutatakse:
-- makse kinnitamiseks  
-- projekti sidumiseks konkreetse kliendiga  
-- arvestuse pidamiseks  
-- seadusest tulenevate raamatupidamiskohustuste täitmiseks  
-
-Maksetega seotud andmeid säilitatakse vastavalt Eesti raamatupidamisnõuetele.
-
-***
-
-## 4. Andmete töötlemise eesmärgid
-Isikuandmeid töödeldakse ainult järgmistes eesmärkides:
-
-- kliendiprojekti loomine ja haldamine  
-- teenuse osutamine vastavalt sõlmitud kokkuleppele  
-- maksete kinnitamine ja arvestus  
-- seadusest tulenevate kohustuste täitmine  
-- võimalike vaidluste lahendamine  
-
-Andmeid ei kasutata turunduseks.  
-Reklaami- ega jälgimisküpsiseid ei kasutata.
-
-***
-
-## 5. Teenusepakkujad ja andmete edastamine
-Teenuse osutamisel kasutatakse järgmisi teenusepakkujaid:
-- Supabase – autentimine ja andmebaas  
-- Resend – tehingulised e-kirjad  
-- veebimajutus.ee – domeeni registreerimine ja e-posti majutusteenused
-- Stripe ja Maksekeskus – maksete töötlemine
-- Discord – API kasutus  
-
-OAuth teenusepakkujad (nt Google ja Discord) tegutsevad oma andmekaitsetingimuste alusel iseseisvate vastutavate töötlejatena.
-
-OUX-i veebirakendused töötavad Osaühing X-i hallatavas taristus ning nende juurutamiseks kasutatakse Dockerit ja Coolifyd.
-
-Andmeid ei müüda kolmandatele isikutele.
-
-***
-
-## 6. Andmete säilitamine
-Isikuandmeid säilitatakse:
-- kuni projekt või teenus on aktiivne  
-- kuni konto kustutamiseni  
-- raamatupidamise seadusest tuleneva tähtaja jooksul (makseandmed)  
-- kuni võimalike vaidluste lahendamiseni  
-
-Kui seaduslik kohustus puudub, kustutatakse konto ja sellega seotud andmed mõistliku aja jooksul pärast teenuse lõppemist.
-
-***
-
-## 7. Andmesubjekti õigused
-Kasutajal on õigus:
-- saada teavet tema kohta töödeldavate andmete kohta  
-- taotleda ebatäpsete andmete parandamist  
-- taotleda konto ja sellega seotud andmete kustutamist  
-- saada oma andmete koopia  
-
-Andmete töötlemise piiramine eraldi funktsioonina ei ole võimalik, kuna andmeid kasutatakse üksnes teenuse toimimiseks. Kui isik ei soovi andmete töötlemist, ei tohiks ta kasutada tasulisi teenuseid, mis eeldavad kontot.
-
-Päringud: mail@extaas.com
-
-***
-
-## 8. Küpsised ja LocalStorage
-Kasutatakse teenuste ja kasutaja mugavuste jaoks:
-- autentimissessioon  
-- sisselogimisoleku säilitamine  
-- kasutaja eelistused (nt keel või teema)
-
-Reklaami- ega jälgimisküpsiseid ei kasutata.
-
-***
-
-## 9. Muudatused
-
-Osaühing X jätab endale õiguse privaatsuspoliitikat ajakohastada.  
-Muudatused avaldatakse veebilehel.
+Brauserisse salvestatavatest andmetest loe [küpsiste ja brauserisalvestuse poliitikast](https://oux.ee/et/legal-documents/cookie-policy).
