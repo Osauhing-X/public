@@ -1,5 +1,6 @@
 <div class="oux-home-content" data-follow-section>
 <section id="hero" class="hero full-width oux-home-n0plsq">
+<span class="home-section-spacer" aria-hidden="true"></span>
 <div class="aurora oux-home-n0plsq">
 </div>
 <center class="section-inner hero-inner oux-home-n0plsq">
@@ -15,6 +16,7 @@
 </center>
 </section>
 <section id="ettevottest" class="statement oux-home-7bd9kr">
+<span class="home-section-spacer" aria-hidden="true"></span>
 <center class="section-inner statement-inner oux-home-7bd9kr">
 <div class="statement-aside oux-home-7bd9kr">
 <p class="eyebrow oux-home-7bd9kr">ETTEVÕTTEST</p>
@@ -29,6 +31,7 @@
 </center>
 </section>
 <section id="teenused" class="block oux-home-q0n10e">
+<span class="home-section-spacer" aria-hidden="true"></span>
 <center class="section-inner block-inner oux-home-q0n10e">
 <div class="partner-pitch oux-home-q0n10e">
 <div class="partner-visual oux-home-q0n10e">
@@ -69,6 +72,7 @@
 </center>
 </section>
 <section id="extaas" class="ecosystem full-width oux-home-1mj283u">
+<span class="home-section-spacer" aria-hidden="true"></span>
 <center class="section-inner ecosystem-inner oux-home-1mj283u">
 <div class="ecosystem-intro oux-home-1mj283u">
 <p class="eyebrow oux-home-1mj283u">OUX-I TEHNOLOOGIAÖKOSÜSTEEM</p>
@@ -88,6 +92,7 @@
 </center>
 </section>
 <section id="kontakt" class="cta oux-home-8wbpvi">
+<span class="home-section-spacer" aria-hidden="true"></span>
 <center class="section-inner cta-inner oux-home-8wbpvi">
 <p class="eyebrow oux-home-8wbpvi">KONTAKT</p>
 <h2 class="oux-home-8wbpvi">Kas sul on süsteem, mis vajab tööle saamist?</h2>
@@ -97,6 +102,10 @@
 </div>
 
 <style>
+/* Keep the original one-pixel section marker without hiding the Markdown content. */
+.oux-home-content .home-section-spacer { display:block; width:1px; height:1px; }
+@media (max-width:760px) { .oux-home-content #hero > .home-section-spacer { display:none; } }
+
 section.oux-home-n0plsq {
   position:relative;
   isolation:isolate;
