@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {mkdtempSync,mkdirSync,writeFileSync,copyFileSync,rmSync} from 'node:fs';
@@ -48,4 +49,22 @@ test('prevents reintroducing executable SQL through the retired helper URL',t=>{
   let result=f.run();assert.equal(result.status,1);assert.match(result.stderr,/Retired SQL helper must contain comments only/);
   f.write('content/workspace/docs/supabase/tenant-exec-sql.txt','-- Deprecated: no executable installation step.\n');
   result=f.run();assert.equal(result.status,0);
+});
+
+for (const language of ['et', 'en']) test('OUX home ' + language + ' preserves its section IDs and hero contrast', () => {
+  const source = readFileSync(new URL('../content/oux.ee/pages/home/' + language + '.md', import.meta.url), 'utf8');
+  const css = { code: source.match(/<style>([\s\S]*?)<\/style>/)?.[1] ?? '' };
+  assert.doesNotMatch(source, /<(?:script|header|footer)\b/i);
+  for (const id of ['hero', 'ettevottest', 'teenused', 'extaas', 'kontakt']) assert.match(source, new RegExp('id="' + id + '"'));
+  assert.match(css.code, /h1[^{}]*\{[^}]*color:\s*#fff/);
+  assert.match(css.code, /span[^{}]*\{\s*color:\s*#ddaa33;\s*color:\s*var\(--color_override,\s*#ddaa33\)/);
+  assert.doesNotMatch(css.code.match(/span[^{}]*\{[^}]*\}/)?.[0] ?? '', /light-dark|transparent|text-fill/);
+  // Every animated colour remains readable on the hero's fixed dark backdrop.
+  const luminance = hex => {
+    const rgb = hex.match(/../g).map(x => parseInt(x, 16) / 255).map(x => x <= .04045 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4);
+    return rgb[0] * .2126 + rgb[1] * .7152 + rgb[2] * .0722;
+  };
+  for (const colour of ['ddaa33', '45fe57', '00fffb', '6eadff', 'ff6ecf']) {
+    assert.ok((luminance(colour) + .05) / (luminance('050505') + .05) >= 4.5, colour);
+  }
 });
