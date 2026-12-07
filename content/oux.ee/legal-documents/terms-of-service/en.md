@@ -22,7 +22,7 @@ Maintenance may temporarily interrupt service. We give notice of planned changes
 
 ### Workspace and third-party services
 
-Workspace Core is the foundation of Workspace. Extensions, connected services and third-party hosting can have separate terms or licences. For self-hosted installations, administration, backups and access depend on the hosting arrangement and agreed support. Installing Workspace does not automatically give Osaühing X administrator access. If you request support, we agree what access is needed and for how long.
+Workspace Core is the foundation of Workspace. You can install it on hardware or in a hosting environment of your choice, for example on a Linux server with Docker, a computer running Docker Desktop, or in a Proxmox virtual machine. You can reuse an existing computer if it supports the required software. Hosting from Osaühing X is not required. Extensions, connected services and third-party hosting can have separate terms or licences. For self-hosted installations, administration, backups and access depend on the hosting arrangement and agreed support. Installing Workspace does not automatically give Osaühing X administrator access. If you request support, we agree what access is needed and for how long.
 
 Delivery of source code and permission to use, modify or distribute it are separate matters. Deliverables and economic copyright rights for custom work are agreed for each project. Third-party components remain subject to their own licences. These terms do not exclude statutory remedies or liability that cannot lawfully be excluded.
 

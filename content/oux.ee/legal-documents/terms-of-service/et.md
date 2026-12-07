@@ -22,7 +22,7 @@ Teenuses võib esineda hoolduskatkestusi. Tasulise teenuse toimimist oluliselt m
 
 ### Workspace ja kolmandate osapoolte lahendused
 
-Workspace Core on Workspace’i alus. Paketid, ühendatud teenused ja kolmanda osapoole majutus võivad olla eraldi tingimuste ja litsentsidega. Kliendi enda majutatud paigalduse haldus, varundus ja ligipääs sõltuvad valitud majutusest ja kokkulepitud toest. Osaühing X ei saa isemajutatud keskkonnale ainuüksi tarkvara paigaldamise tõttu administraatori ligipääsu. Kui klient soovib meie abi, lepime kokku, millist ligipääsu ja kui kauaks selleks vaja on.
+Workspace Core on Workspace’i alus ja selle saad paigaldada enda valitud seadmesse või majutuskeskkonda. Näiteks võid kasutada Dockeriga Linuxi serverit, Docker Desktopiga arvutit või Proxmoxi virtuaalmasinat. Sobib ka olemasolev arvuti, kui see toetab paigalduseks vajalikku tarkvara. Osaühing X-i majutust ei ole vaja. Paketid, ühendatud teenused ja kolmanda osapoole majutus võivad olla eraldi tingimuste ja litsentsidega. Kliendi enda majutatud paigalduse haldus, varundus ja ligipääs sõltuvad valitud majutusest ja kokkulepitud toest. Osaühing X ei saa isemajutatud keskkonnale ainuüksi tarkvara paigaldamise tõttu administraatori ligipääsu. Kui klient soovib meie abi, lepime kokku, millist ligipääsu ja kui kauaks selleks vaja on.
 
 Lähtekoodi üleandmine ja õigus seda kasutada, muuta või edasi anda on eri asjad. Kohandatud töö üleantavad materjalid ja autori varalised õigused lepitakse projektipõhiselt kokku; kolmandate osapoolte osadele jäävad nende litsentsitingimused. Seadusest tulenevaid nõudeid mittevastava teenuse korral ega vastutust, mida seadus ei luba piirata, nende tingimustega ei välistata.
 
