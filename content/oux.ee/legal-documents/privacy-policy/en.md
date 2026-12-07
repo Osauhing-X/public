@@ -8,7 +8,7 @@ The controller is **Osaühing X**, Estonian registration number **17396663**. Fo
 
 The public websites **oux.ee** and **extaas.com** do not manage accounts or offer sign-in. You do not need to submit a name, email or other account information to read their public content. Choices the public website remembers remain in your browser. We manage accounts and customer records such as requests, service work and invoices in [OUX Self-service](https://iseteenindus.oux.ee). This notice also covers information you give us directly, including in requests, surveys or offer forms.
 
-For a self-hosted Workspace installation, the controller for its user and customer records is generally the party that decides why and how to process them. If Osaühing X handles that data on the customer's behalf in support or hosting, we agree separate processing terms.
+Work records, files and accounts created in a self-hosted Workspace installation stay in the environment selected by the installer. Osaühing X does not host or receive those records simply because you install or use Workspace Core. If you link the installation to OUX Self-service, we process the information needed for linking and licence management. If you grant us access for support or use third-party integrations, the relevant support agreement or third-party terms apply. If we process personal data on the customer’s behalf in the course of support, we agree separate processing terms.
 
 ### What do we use and why?
 
