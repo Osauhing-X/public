@@ -129,7 +129,7 @@ article:has(> .oux-company) {
 <h3>Hele</h3>
 <ul class="brand-grid palette" aria-label="Heledad värvid">
 <li><span class="swatch" style="--swatch:#FFF" aria-hidden="true"></span><span class="swatch-caption"><strong>Valge</strong><code>#FFF</code></span></li>
-<li><span class="swatch" style="--swatch:#F6F4EF" aria-hidden="true"></span><span class="swatch-caption"><strong>Soe valge</strong><code>#F6F4EF</code></span></li>
+<li><span class="swatch" style="--swatch:#EDE6D8" aria-hidden="true"></span><span class="swatch-caption"><strong>Soe valge</strong><code>#EDE6D8</code></span></li>
 <li><span class="swatch" style="--swatch:#eee" aria-hidden="true"></span><span class="swatch-caption"><strong>Helehall</strong><code>#eee</code></span></li>
 </ul>
 </div>
@@ -138,7 +138,7 @@ article:has(> .oux-company) {
 <ul class="brand-grid palette" aria-label="Tumedad värvid">
 <li><span class="swatch" style="--swatch:#000" aria-hidden="true"></span><span class="swatch-caption"><strong>Must</strong><code>#000</code></span></li>
 <li><span class="swatch" style="--swatch:#0b0b0b" aria-hidden="true"></span><span class="swatch-caption"><strong>Süsimust</strong><code>#0b0b0b</code></span></li>
-<li><span class="swatch" style="--swatch:#171717" aria-hidden="true"></span><span class="swatch-caption"><strong>Tumehall</strong><code>#171717</code></span></li>
+<li><span class="swatch" style="--swatch:#1C1C1C" aria-hidden="true"></span><span class="swatch-caption"><strong>Tumehall</strong><code>#1C1C1C</code></span></li>
 </ul>
 </div>
 <div class="brand-row">
