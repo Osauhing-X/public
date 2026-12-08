@@ -8,11 +8,7 @@
     "b2b",
     "service agreement"
   ],
-  "sitemap": {
-    "lastmod": "2026-10-22",
-    "priority": 0.5,
-    "changefreq": "yearly"
-  },
+  "sitemap": false,
   "seo": {
     "en": {
       "title": "Workspace legal documents",
