@@ -68,15 +68,13 @@ article > .oux-company :is(h1, h2){--c_override: var(--reverse);}
 .oux-company .direction-copy>h3{margin:0 0 6px}
 .oux-company .direction-copy>p+h3{margin-top:16px}
 .oux-company .network-groups > section > div.masonry h4{margin:0;font-size:clamp(1rem,2.4vw,1.34rem);letter-spacing:-.035em;line-height:1.18}
-.oux-company .shell-palette{max-width:min(100%,max(calc(var(--brand-card-min) * 2 + var(--brand-gap)),calc((100% - var(--brand-gap)) * 2 / 3)))}
+.oux-company .special-palette{max-width:min(100%,max(calc(var(--brand-card-min) * 2 + var(--brand-gap)),calc((100% - var(--brand-gap)) * 2 / 3)))}
 .oux-company .brand-intro{margin-top:8px;max-width:67ch;color:var(--muted);font-size:.95rem;text-wrap:pretty}
 @property --oux-company-rainbow-color {
   syntax: "<color>";
   inherits: false;
   initial-value: #ddaa33;
 }
-.oux-company .unicorn-card{width:min(100%,max(var(--brand-card-min),calc((100% - var(--brand-gap) * 2) / 3)));border:1px solid var(--line);border-radius:11px;overflow:hidden}
-.oux-company .unicorn-card{background:#1a1917}
 .oux-company .rainbow-swatch{background-color:var(--oux-company-rainbow-color,#ddaa33);animation:oux-company-rainbow 8s steps(24,end) infinite}
 @keyframes oux-company-rainbow {
   0%   { --oux-company-rainbow-color: #ddaa33; }
@@ -97,7 +95,6 @@ article:has(> .oux-company) {
 .oux-company .brand-intro{max-width:67ch}
 .oux-company .arrow-link{color:#f5d894}
 .oux-company .palette li{list-style:none;padding:0}
-.oux-company .unicorn-card{margin:0}
 </style>
 <div class="oux-company" lang="et">
 <header class="hero">
@@ -129,23 +126,27 @@ article:has(> .oux-company) {
 <h2 id="identity-title">Bränd</h2>
 <p class="brand-intro">Osaühing X-i visuaalne stiil ühes kohas. Tõsine, aga mitte liiga tõsine.</p>
 <div class="brand-row">
-<h3>Päis ja jalus</h3>
-<ul class="brand-grid palette shell-palette" aria-label="Päise ja jaluse värvid">
-<li><span class="swatch" style="--swatch:#0b0b0b" aria-hidden="true"></span><span class="swatch-caption"><strong>Taust</strong><code>#0b0b0b</code></span></li>
-<li><span class="swatch" style="--swatch:#fff" aria-hidden="true"></span><span class="swatch-caption"><strong>Tekst</strong><code>#fff</code></span></li>
+<h3>Hele</h3>
+<ul class="brand-grid palette" aria-label="Heledad värvid">
+<li><span class="swatch" style="--swatch:#FFF" aria-hidden="true"></span><span class="swatch-caption"><strong>Valge</strong><code>#FFF</code></span></li>
+<li><span class="swatch" style="--swatch:#F6F4EF" aria-hidden="true"></span><span class="swatch-caption"><strong>Soe valge</strong><code>#F6F4EF</code></span></li>
+<li><span class="swatch" style="--swatch:#eee" aria-hidden="true"></span><span class="swatch-caption"><strong>Helehall</strong><code>#eee</code></span></li>
 </ul>
 </div>
 <div class="brand-row">
-<h3>Sisu</h3>
-<ul class="brand-grid palette body-palette" aria-label="Sisu värvid">
-<li><span class="swatch" style="--swatch:#da3" aria-hidden="true"></span><span class="swatch-caption"><strong>Kuld</strong><code>#da3</code></span></li>
-<li><span class="swatch" style="--swatch:#171717" aria-hidden="true"></span><span class="swatch-caption"><strong>Tume põhi</strong><code>#171717</code></span></li>
-<li><span class="swatch" style="--swatch:#F6F4EF" aria-hidden="true"></span><span class="swatch-caption"><strong>Hele tekst</strong><code>#F6F4EF</code></span></li>
+<h3>Tume</h3>
+<ul class="brand-grid palette" aria-label="Tumedad värvid">
+<li><span class="swatch" style="--swatch:#000" aria-hidden="true"></span><span class="swatch-caption"><strong>Must</strong><code>#000</code></span></li>
+<li><span class="swatch" style="--swatch:#0b0b0b" aria-hidden="true"></span><span class="swatch-caption"><strong>Süsimust</strong><code>#0b0b0b</code></span></li>
+<li><span class="swatch" style="--swatch:#171717" aria-hidden="true"></span><span class="swatch-caption"><strong>Tumehall</strong><code>#171717</code></span></li>
 </ul>
 </div>
-<div class="brand-row unicorn-row">
+<div class="brand-row">
 <h3>Eripuhkudeks</h3>
-<figure class="unicorn-card"><span class="swatch rainbow-swatch" aria-hidden="true"></span><figcaption class="swatch-caption"><strong>Vikerkaar</strong></figcaption></figure>
+<ul class="brand-grid palette special-palette" aria-label="Eripuhkude värvid">
+<li><span class="swatch" style="--swatch:#da3" aria-hidden="true"></span><span class="swatch-caption"><strong>Kuld</strong><code>#da3</code></span></li>
+<li><span class="swatch rainbow-swatch" aria-hidden="true"></span><span class="swatch-caption"><strong>Vikerkaar</strong></span></li>
+</ul>
 </div>
 </section>
 <section class="block network" aria-labelledby="network-title">
