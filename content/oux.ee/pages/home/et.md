@@ -270,7 +270,7 @@ section.oux-home-7bd9kr {
     width:102%;
     height:var(--transition-height);
     pointer-events:none;
-    background:var(--x_body_background);
+    background:var(--previous);
     transform:translateZ(0);
   }
 }
@@ -292,7 +292,7 @@ section.oux-home-7bd9kr {
 
 .statement.oux-home-7bd9kr {
   --transition-height:clamp(82px,7vw,118px);
-  background:light-dark(var(--oux-white),var(--oux-black));
+  --previous:#050505;
   --home-about-copy:color-mix(in oklab,var(--oux-text) 83%,var(--x_body_background));
   --home-about-muted:color-mix(in oklab,var(--oux-text) 73%,var(--x_body_background));
   --home-about-line:color-mix(in oklab,var(--oux-text) 22%,var(--x_body_background));
@@ -421,7 +421,7 @@ section.oux-home-q0n10e {
 
 .block.oux-home-q0n10e {
   --transition-height:clamp(112px,10vw,168px);
-  --previous:#f6f6f3;
+  --previous:var(--x_body_background);
   background:#070707;
   color:#fff;
 
@@ -606,7 +606,7 @@ section.oux-home-1mj283u {
     width:102%;
     height:var(--transition-height);
     pointer-events:none;
-    background:var(--x_body_background);
+    background:var(--previous);
     transform:translateZ(0);
   }
 }
@@ -628,7 +628,7 @@ section.oux-home-1mj283u {
 
 .ecosystem.oux-home-1mj283u {
   --transition-height:clamp(72px,6vw,102px);
-  background:light-dark(var(--oux-white),var(--oux-black));
+  --previous:#070707;
   --home-extaas-copy:color-mix(in oklab,var(--oux-text) 78%,var(--x_body_background));
   --home-extaas-line:color-mix(in oklab,var(--oux-text) 31%,var(--x_body_background));
   color:var(--oux-text);
@@ -743,7 +743,7 @@ section.oux-home-8wbpvi {
 
 .cta.oux-home-8wbpvi {
   --transition-height:clamp(126px,11vw,184px);
-  --previous:#e9e9e5;
+  --previous:var(--x_body_background);
   background:#050505;
   color:#fff;
 
