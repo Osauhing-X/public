@@ -1,12 +1,12 @@
-# Õpetus: loo integratsioon
+# Loo väike Workspace’i integratsioon
 
-Vaata [integratsiooni kohustuslikku ja valikulist struktuuri](/et/docs/package-structure). Enda kood, `manifest.json`, `CHANGELOG.md`, `README.md` ja `api/` on kohustuslikud; `cron/`, `automation/` ning `docs/` on valikulised. `api/` kirjeldab moodulitele ja Applicationidele pakutavat liidest.
+Anna ühele ühendusele üks selge ülesanne. Näiteks enne lao API kasutamist loo olekukontroll, mis näitab, kas vajalik seade on üldse olemas. Selles näites ei tehta ühtki välispäringut ega tagastata seadistuse väärtust. Päris teenusepäringu saad järgmise sammuna lisada ja eraldi proovida.
 
-Integratsioonil on püsiv namespaced integration_id ja selgelt deklareeritud toimingud. Tarbija saab toimingu tulemuse, mitte integratsiooni salavõtmed.
+## Deklareeri toiming
 
-Loo integrations/example-service ja package.json sisuga `{"type":"module","private":true}`.
+Loo `integrations/example-service/` kausta `manifest.json` ja `server/actions.mjs`. Lisa `README.md`, `CHANGELOG.md` ning kirjelda toimingut failis `api/README.md`: sisendvälju pole, väljundis on üks tõeväärtus, toiming ei muuda andmeid ja vajab teadlikult valitud teenuseühendust. Vaata ka [paketi struktuuri](/et/docs/package-structure).
 
-## manifest.json
+### manifest.json
 
 ```json
 {
@@ -28,7 +28,9 @@ Loo integrations/example-service ja package.json sisuga `{"type":"module","priva
   "actions": [
     {
       "id": "connection-status",
-      "entry": "server/actions.js",
+      "requires_binding": true,
+      "module_read": true,
+      "entry": "server/actions.mjs",
       "export": "connectionStatus"
     }
   ],
@@ -39,7 +41,7 @@ Loo integrations/example-service ja package.json sisuga `{"type":"module","priva
 }
 ```
 
-## server/actions.js
+### server/actions.mjs
 
 ```js
 export function connectionStatus({ environment }) {
@@ -47,22 +49,14 @@ export function connectionStatus({ environment }) {
 }
 ```
 
-See on kohalik õppenäide, mitte päris välisteenuse ühenduse kontroll. See kontrollib ainult valikulise seadistuse olemasolu. Ära tagasta environment’i ega võtmeid.
+`configured: true` tähendab üksnes seda, et Core andis seadistuse kaasa. See ei kinnita, et võti on õige, API vastab või kontol on vajalikud õigused. Mõlema tulemuse proovimiseks saad näites jätta välja tühjaks või kasutada ühekordset testväärtust.
 
-## Päris teenuse toimingud
+## Kontrolli aadressi ja vali paigaldatud ühendus
 
-Valideeri payload, kasuta kindlat HTTPS teenusepäritolu, lisa timeout, kontrolli vastuse olekut ja tagasta vaid vajalikud väljad. Ära võta brauserist suvalist URL-i. Kustutavad või tasulised toimingud vajavad selget kinnitust ja duplikaatide kaitset.
+Ava paigaldatud integratsioonis **API endpoints** ning kasuta seal kuvatud täpset aadressi. GitHubi pakett võib näidata `github:your-org/example-service`; Core tuletab avaldaja paigaldatud allikast, mitte paketi `author` väljast. Süsteemi pakett võib näidata `core:workspace/…`. ZIP- või võrguallika avaldaja aadress `domain:…` eeldab domeeni omandi kontrolli; manifesti `domain` väli üksi ei tõenda omandit. Valikuline `api_id` muudab aadressi lõpuosa, mitte olemasoleva paketi ID-d. Vana lepingu kasutamisel hoia vajalik püsiv nimeruumiga `integration_id` alles.
 
-Võtmed jäävad keskkonnaväljadesse, mitte brauseri bundle’isse. Toimingud töötavad piiratud alamprotsessides; see ei muuda tundmatut koodi usaldusväärseks.
+Tarbija deklareerib aadressi ja toimingu `connection-status` ning administraator valib **Service connections** alt konkreetse paigalduse. Aadress ei vali kontot ega anna päranduseks saladusi. Näite toiming nõuab teadlikku sidumist ning lubab mooduli lugemisviisi. Vaata [pakettide ühendamise juhendit](/et/docs/connect-packages).
 
-## Ühenda tarbija
+## Lisa päris teenusepäring
 
-Deklareeri tarbija integrations massiivis integratsiooni aadress ja loetle actions õigustes `connection-status`. Vana `com.example.service` leping jääb toetatuks. Väljaandjapõhine leping on kontrollitud 25.10.2026: GitHubi paketi aadress on näiteks `github:osauhing-x/supabase`, kus autor tuleb Core'i kontrollitud paigaldusallikast, mitte manifesti `author` tekstist. Official catalogue ja sama GitHubi autori pakett kasutavad sama nimeruumi, kuid iga paigaldatud ühendus jääb eraldi valitavaks.
-
-Uue lepinguga deklaratsioon on näiteks `{"integrations":[{"id":"github:osauhing-x/supabase","required":true,"actions":["public-config"]}]}`. Lisaks deklareerib Application `integration_gateway: 1` või moodul `module_service_gateway: 1`. Kasutaja peab Service connections all valima konkreetse paigalduse; aadress üksi ei anna võtmetele ega teise paketi ühendusele ligipääsu. Uue Core'i paigalduse järel näitab integratsiooni **API endpoints** vaade selle tegelikku aadressi ja toimingute näiteid. Kuni seda aadressi seal ei kuvata, kasuta senist lepingut.
-
-Valikuline integratsiooni `api_id` määrab aadressi viimase osa, näiteks `my_private`, paketi senist `id` või paigalduse URL-i muutmata. ZIP- ja võrguketta paketi manifestis on selle asemel vaja `domain` välja ning domeeni HTTPS-kinnitust. Pelgalt võõra domeeni manifesti kirjutamine ei tõenda selle omamist. API-vaade annab avaliku `/.well-known/workspace-packages.json` kinnituse jaoks paigaldatud lähtekoodi sõrmejälje; võtmeid ega kliendiandmeid sellesse faili ei panda. Paketi uuendamine või kopeerimine nõuab uut kinnitust.
-
-Uue serveriliidese päring läheb `POST /@_integrations/call` aadressile. Päised on `Authorization: Bearer <CORE_APPLICATION_TOKEN>` ja `Content-Type: application/json`; keha on näiteks `{"provider":"github:osauhing-x/supabase","action":"public-config","payload":{}}`. Alternatiiv on päis `X-Workspace-Provider` või keha `github`/`domain` koos `id` väljaga. Vasturääkivad valikud lükatakse tagasi. Kasuta Applicationile antud `CORE_URL` väärtust; token ja päring jäävad serverisse, mitte brauseri JavaScripti.
-
-Paigalda mõlemad, luba need, täida nõutud seadistused ning kontrolli lubatud ja deklareerimata toimingut. Jätka [pakettide ühendamisega](/et/docs/connect-packages).
+Kasuta dokumenteeritud kindlat teenuse aadressi, kontrolli sisendit, sea ajalimiit, kontrolli vastuse olekut ja tagasta ainult vajalikud väljad. Ära tagasta kogu keskkonda ega jaga seda brauseriga. Enne kirjutava, kulu tekitava või sõnumeid saatva toimingu lisamist otsusta, kus kasutaja kinnitab toimingu ja kuidas korduspäringuid käsitletakse. Proovi sidumata teenust, keelatud toimingut, puuduvat seadet ja edukat kõnet testkontoga.

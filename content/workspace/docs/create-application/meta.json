@@ -1,23 +1,25 @@
 {
-  "docs_order": 104,
+  "docs_order": 12,
   "tags": [
     "workspace",
     "development",
     "create-application"
   ],
   "sitemap": {
-    "lastmod": "2026-10-22",
+    "lastmod": "2026-12-09",
     "priority": 0.5,
     "changefreq": "monthly"
   },
   "seo": {
     "en": {
-      "title": "Tutorial: create a web application",
-      "description": "Create a static HTML website without a build step, or a managed Node application for server-side logic and authorised integration calls."
+      "title": "Build a website or web app on Workspace",
+      "description": "Build a static or Node web application and understand how Core runs it."
     },
     "et": {
-      "title": "Õpetus: loo veebirakendus",
-      "description": "Loo staatiline HTML-veeb ilma build-käsuta või hallatav Node-rakendus serveriloogika ja lubatud integratsioonikutsete jaoks."
-    }
-  }
+      "title": "Loo Workspace’i peale veebileht või -rakendus",
+      "description": "Loo staatiline või Node’i veebirakendus ning mõista, kuidas Core seda käitab."
+    },
+    "name": "Osaühing X"
+  },
+  "docs_section": "developer"
 }

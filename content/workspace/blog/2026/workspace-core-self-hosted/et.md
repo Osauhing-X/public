@@ -68,6 +68,6 @@ Core ei asenda head juurutuspraktikat. Avaliku rakenduse autentimine, domeen, TL
 Paigalda Core ametliku Docker Compose’i failiga, loo esimesel avamisel kohalik administraatori parool ning lisa seejärel ainult vajalik paketiallikas. Enne pärisandmete kasutamist kontrolli taastamist, ligipääse, logisid ja kogu klienditeekonda algusest lõpuni.
 
 - [Workspace Core’i paigaldusjuhend](/et/docs/getting-started)
-- [Workspace v2 ülevaade](/et/docs/workspace-portal)
+- [Workspace Core’i ülevaade](/et/docs/workspace-core)
 - [Pakettide ühendamine](/et/docs/connect-packages)
 - [Vaata Workspace Core’i pakkumist](https://extaas.com/et/store)

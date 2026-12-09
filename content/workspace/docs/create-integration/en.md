@@ -1,12 +1,12 @@
-# Tutorial: create an integration
+# Build a small Workspace integration
 
-See the [required and optional integration structure](/en/docs/package-structure). Own code, `manifest.json`, `CHANGELOG.md`, `README.md` and `api/` are required; `cron/`, `automation/` and `docs/` are optional. `api/` describes the interface offered to modules and Applications.
+Give one service connection a clear purpose. For example, before using an inventory API, make a status action that returns whether a setting exists. This lesson makes no external request and never returns the setting itself. The first real provider call can then be added and tested independently.
 
-An integration owns a permanent namespaced integration_id and explicit actions. Consumers receive an action result, not the integration's secret keys.
+## Declare the contract
 
-Create integrations/example-service with package.json `{"type":"module","private":true}`.
+Create `integrations/example-service/` with `manifest.json` and `server/actions.mjs`. Add `README.md`, `CHANGELOG.md`, and describe this call in `api/README.md`: no input fields, one boolean result, no side effects, and an explicitly selected service connection. See [the package structure](/en/docs/package-structure).
 
-## manifest.json
+### manifest.json
 
 ```json
 {
@@ -28,7 +28,9 @@ Create integrations/example-service with package.json `{"type":"module","private
   "actions": [
     {
       "id": "connection-status",
-      "entry": "server/actions.js",
+      "requires_binding": true,
+      "module_read": true,
+      "entry": "server/actions.mjs",
       "export": "connectionStatus"
     }
   ],
@@ -39,7 +41,7 @@ Create integrations/example-service with package.json `{"type":"module","private
 }
 ```
 
-## server/actions.js
+### server/actions.mjs
 
 ```js
 export function connectionStatus({ environment }) {
@@ -47,22 +49,14 @@ export function connectionStatus({ environment }) {
 }
 ```
 
-This is a local teaching example, not a real external-provider connection test. It checks only whether its optional setting exists. Never return environment or credentials.
+`configured: true` only means Core supplied a setting. It does not mean a key is valid, an external API is reachable, or an account is authorised. For this example you can leave the field blank or use a disposable placeholder to test the two results.
 
-## Real provider actions
+## Verify the address and select the installation
 
-Validate payload, enforce a fixed HTTPS provider origin, add a timeout, check response status and return only necessary fields. Avoid accepting an arbitrary URL from the browser. Destructive or billable operations need explicit confirmation and duplicate-event protection.
+In the installed integration, open **API endpoints** and use the exact address shown there. For GitHub it may be `github:your-org/example-service`; Core derives the publisher from the installed source, not a package’s `author` claim. System integrations may show `core:workspace/…`. A ZIP or network delivery requires verified domain ownership for a publisher-qualified `domain:…` address; a manifest `domain` field by itself does not prove that. Optional `api_id` changes the address segment without renaming the installed package ID. Retain the namespaced `integration_id` for the legacy contract when needed.
 
-Keep integration credentials in environment fields, never client bundles. Actions run in bounded child processes and are not a licence to execute untrusted code.
+Have the consumer declare the address and `connection-status`, then select the intended instance under **Service connections**. An address connects identities, not credentials: it does not select an account or inherit a key. This action explicitly requires a binding and opts into the module read contract. See [how to wire consumers](/en/docs/connect-packages).
 
-## Connect a consumer
+## Turn the check into a provider call
 
-Declare the integration address in the consumer's integrations array and explicitly list `connection-status` in its actions scope. The legacy `com.example.service` contract remains supported. Publisher-qualified routing was checked on 2026-10-25: a GitHub integration uses an address such as `github:osauhing-x/supabase`, derived from Core's installed source rather than the manifest's `author` text. The Official catalogue and the same GitHub publisher share a namespace, while installed connections remain individually selectable.
-
-For example: `{"integrations":[{"id":"github:osauhing-x/supabase","required":true,"actions":["public-config"]}]}`. Applications also declare `integration_gateway: 1`; modules declare `module_service_gateway: 1`. The owner must select the specific installation under Service connections. An address never grants access to credentials or another package's connection. After the Core update, the integration's **API endpoints** view displays its actual address and examples. Until that address appears there, use the existing contract.
-
-An optional integration `api_id`, such as `my_private`, changes the final address segment without renaming the existing package `id` or installation URL. ZIP/network packages instead require a manifest `domain` and HTTPS domain proof. Claiming somebody else's domain in a manifest is not ownership verification. The API view supplies the installed-source fingerprint for the public `/.well-known/workspace-packages.json` document. Never publish credentials or customer data there. Updating or copying the package requires verification again.
-
-The new server interface uses `POST /@_integrations/call`, headers `Authorization: Bearer <CORE_APPLICATION_TOKEN>` and `Content-Type: application/json`, and a body such as `{"provider":"github:osauhing-x/supabase","action":"public-config","payload":{}}`. Alternatively use `X-Workspace-Provider` or body `github`/`domain` plus `id`. Conflicting selectors are rejected. Use the injected Application `CORE_URL`; the token and request belong in server code, never browser JavaScript.
-
-Install both, enable them, configure required settings, then verify a permitted action and a refused undeclared action. See [connecting packages](/en/docs/connect-packages).
+Use a documented, fixed provider origin; validate input, set a timeout, check the response status and return only the fields needed by the caller. Never return the whole environment or send it to the browser. Before adding write, billing or messaging actions, define confirmation and duplicate handling. Test an unselected provider, the wrong action, a missing setting and a successful call with a non-production account.

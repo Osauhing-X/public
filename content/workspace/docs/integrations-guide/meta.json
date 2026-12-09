@@ -4,23 +4,24 @@
     "integrations-guide"
   ],
   "sitemap": {
-    "lastmod": "2026-10-26",
+    "lastmod": "2026-12-09",
     "priority": 0.5,
     "changefreq": "monthly"
   },
   "seo": {
     "et": {
       "title": "Integratsioonide seadistamine Workspace’is",
-      "description": "Integratsioon omab ühendust ja deklareeritud serveritoiminguid. Moodul ja rakendus küsivad lubatud toimingut; nad ei peaks saama teise integratsiooni toorvõtmeid.",
+      "description": "Vali teenuse jaoks sobiv pakett, seadista ühendus ja tõenda katses ainult neid toiminguid, mida töövoog päriselt vajab.",
       "keywords": "Extaas Workspace integratsioonide juhend, Discord bot, Stripe, Supabase, Resend, OpenAI, töövood"
     },
     "en": {
-      "title": "Configure integrations in Workspace",
-      "description": "An integration owns the connection and declared server actions. Modules and applications request authorised actions; they should not receive another integration's raw secrets.",
+      "title": "Setting up integrations in Workspace",
+      "description": "Select a compatible package, configure its connection and test only the actions your workflow actually needs.",
       "keywords": "Extaas Workspace integrations guide, Discord bot, Stripe, Supabase, Resend, OpenAI, workflows"
     },
     "type": "website",
-    "name": "Extaas"
+    "name": "Osaühing X"
   },
-  "docs_order": 4
+  "docs_order": 8,
+  "docs_section": "connections"
 }

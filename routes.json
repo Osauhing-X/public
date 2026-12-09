@@ -55,8 +55,8 @@
     "network": "workspace"
   },
   {
-    "source": "content/workspace/docs/workspace-portal",
-    "path": "/docs/workspace-portal",
+    "source": "content/workspace/docs/workspace-core",
+    "path": "/docs/workspace-core",
     "network": "workspace"
   },
   {

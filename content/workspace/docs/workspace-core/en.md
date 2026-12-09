@@ -1,0 +1,34 @@
+# Workspace Core: the foundation for your workflows
+
+The online shop has the order, the warehouse packs it and the customer needs to know when it is ready. That does not have to mean copying the same record three times. Workspace connects the tools you already use where manual handoffs are getting in the way.
+
+**Core is the foundation. Workspace is the whole setup:** Core plus the packages and workflows you add. Core runs on a machine you choose; Osaühing X does not host your Core installation for you. You do not need to buy a licence or subscription to run Core. A paid catalogue, external services and custom development have their own terms.
+
+## What can each type of package do?
+
+| Type | What it does | In the order example |
+| --- | --- | --- |
+| Integration | Connects an external service and makes declared actions available to other packages. | Reads order numbers and lines from the online shop. |
+| Module | Provides a view for a particular job within Workspace. | The warehouse packs an order while the office sees its confirmed status. |
+| Application | Runs with its own interface; it can be a static website or a managed application process. | Shows the customer their confirmed order status on a separate website. |
+| Service | Runs a background process without a separate web interface. Its manifest declares it as a Node integration with background execution. | Processes a supplier file and records the result of the import. |
+| Addon | Extends Core itself. | The GitHub addon helps Core find repositories with a connected GitHub account. |
+
+These are possible setups, not a list of features installed in Core out of the box. Choose, configure or build a package for the job. For example, start with a shared warehouse and office view, then add a separate customer view once the internal process works.
+
+## Where to find things
+
+- **Portal:** installation status and items that need attention.
+- **Library → Packages:** sources, discovery and installation. Find installed packages under **Applications, Modules, Integrations, Services** or **Addons**.
+- **Work → Cron** and **Work → Jobs:** schedules and job status. **Automations** appears when its addon is enabled.
+- **System → Settings**, **Environments** and **Processes:** Core settings, environment values and runtime information.
+
+Available views depend on permissions and installed addons. Removing a source is not the same as uninstalling a package or deleting its data. A suitable source must be reachable for updates.
+
+## Local Core, public applications and external services are separate
+
+You do not need to publish Core administration to test it locally. If you publish a customer order view, publish only that application. A domain does not implement authentication or decide which data an application can show.
+
+Self-hosting does not turn external services into local ones. For example, an email integration sends the information it needs to the email provider. Install only package code you trust: runtime controls do not make unknown code safe automatically.
+
+**Next step:** [install Core and try one example](/en/docs/getting-started). If Core is already running, [choose a module](/en/docs/modules), [connect a service](/en/docs/integrations-guide) or [see how packages interact](/en/docs/connect-packages).

@@ -4,23 +4,24 @@
     "getting-started"
   ],
   "sitemap": {
-    "lastmod": "2026-10-22",
+    "lastmod": "2026-12-09",
     "priority": 0.5,
     "changefreq": "monthly"
   },
   "seo": {
     "en": {
-      "title": "Install Workspace Core",
-      "description": "Core is the foundation of Workspace: it runs and manages the packages you choose. To install Core, you need Docker and Docker Compose. Start on a trusted local network; a public domain is not required.",
+      "title": "Install Workspace Core and try one workflow",
+      "description": "Install Core with Docker or a container manager, create a local owner account and try your first workflow with sample data.",
       "keywords": "Extaas Workspace getting started, business workspace, account setup, modules, user guide"
     },
     "et": {
-      "title": "Paigalda Workspace Core",
-      "description": "Core on Workspace’i alus: see käivitab ja haldab sinu valitud pakette. Core’i paigaldamiseks vajad Dockerit ja Docker Compose’i. Alusta usaldatud kohtvõrgus; avalikku domeeni pole vaja.",
+      "title": "Paigalda Workspace Core ja proovi üht töövoogu",
+      "description": "Paigalda Core Dockeriga või konteinerihalduris, loo kohalik omanikukonto ja kontrolli esimest töövoogu näidisandmetega.",
       "keywords": "Extaas Workspace alustamine, ettevõtte tööruum, konto seadistamine, moodulid, kasutusjuhend"
     },
     "type": "website",
-    "name": "Extaas"
+    "name": "Osaühing X"
   },
-  "docs_order": 2
+  "docs_order": 2,
+  "docs_section": "start"
 }

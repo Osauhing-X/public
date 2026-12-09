@@ -1,23 +1,25 @@
 {
-  "docs_order": 103,
+  "docs_order": 11,
   "tags": [
     "workspace",
     "development",
     "create-integration"
   ],
   "sitemap": {
-    "lastmod": "2026-10-25",
+    "lastmod": "2026-12-09",
     "priority": 0.5,
     "changefreq": "monthly"
   },
   "seo": {
     "en": {
-      "title": "Tutorial: create an integration",
-      "description": "Integration addresses, explicit service connections and server-side API calls. Consumers receive action results, not the integration's secret keys."
+      "title": "Build a small Workspace integration",
+      "description": "Create a small integration with a declared action, narrow permissions and a verifiable result."
     },
     "et": {
-      "title": "Õpetus: loo integratsioon",
-      "description": "Integratsiooni aadress, kasutaja valitud teenuseühendus ja serveripoolsed API päringud. Tarbija saab toimingu tulemuse, mitte integratsiooni salavõtmed."
-    }
-  }
+      "title": "Loo väike Workspace’i integratsioon",
+      "description": "Loo väike integratsioon selgelt deklareeritud toimingu, piiratud õiguste ja kontrollitava väljundiga."
+    },
+    "name": "Osaühing X"
+  },
+  "docs_section": "developer"
 }

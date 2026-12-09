@@ -1,26 +1,22 @@
-# Õpetus: loo veebirakendus
+# Loo Workspace’i peale veebileht või -rakendus
 
-Vaata [Applicationi kohustuslikku ja valikulist struktuuri](/et/docs/package-structure). Enda kood, `manifest.json` ja `README.md` on kohustuslikud; `CHANGELOG.md`, `DOCS.md`, `cron/` ja `api/` on valikulised.
+Vali lihtsaim käitusviis. Hinnakiri, tooteleht või abileht võib olla tavaline HTML. Kui klient peab sisse logima, vormiandmeid salvestama või integratsioonist andmeid küsima, vajad serveripoolset lahendust. Mõlemad töötavad sinu Core’i paigalduses.
 
-Rakendus võib olla hallatav Node-protsess või tavaline HTML-veebileht. Vali staatiline teenindamine, kui serveriloogikat pole vaja; autentimise, integratsioonikutsete ja dünaamiliste endpoint’ide jaoks kasuta Node’i.
+## Variant A: staatiline HTML
 
-## Tavaline HTML: ilma build’i ja oma serverita
-
-Loo HTML-fail `applications/example-static/public/index.html`. Lisa `public/` alla ainult teadlikult avalikud CSS-i, brauseri JavaScripti ja pildifailid. Selle kõrvale lisa manifest:
+Loo `applications/example-static/` kausta `README.md`, `manifest.json` ja `public/index.html`. HTML võib alguses olla nii väike: `<!doctype html><meta charset="utf-8"><title>Minu leht</title><h1>Minu leht</h1>`. Kohaliku katse manifest:
 
 ```json
 {"schema_version":2,"id":"example-static","kind":"application","version":"1.0.0","name":"Example Static","environment":[],"exposure":{"mode":"port"},"runtime":{"type":"static","port":4180,"document_root":"public","healthcheck":{"path":"/"}},"cron":[]}
 ```
 
-package.json faili, npm install’i, build-käsku ega oma Node-serverit pole vaja. Avalikus kaustas peab olema index.html. Core ei kuva kaustaloendit, punktiga algavaid faile, väljapoole viivaid sümbollinke ega toetamata failivorminguid ning tõkestab teekonnaga kaustast väljumise. Staatiline rakendus ei saa keskkonnasaladusi ega Core’i Application-tokenit ja ei saa teha serveripoolseid integratsioonikutseid. Core’i teekonna kaudu avamisel kasuta suhtelisi failiviiteid; juurest algavad failiaadressid vajavad eraldi porti või domeeni. Staatiline teenindamine ei loo kasutajakontosid ega avalda saiti automaatselt.
+Node’i käivitusfaili, npm-i paigaldust ega ehituskäsku pole vaja. Core serveerib `runtime.document_root` kaustast toetatud avalikke faile. Kaustas peab olema `index.html`. Pane sinna ainult külastajatele mõeldud failid. Kaustasisu loendit ja tundmatuid failivorminguid ei serveerita, kuid see pole põhjus hoida privaatseid faile avalikus kaustas. Core’i aadressi alamteel toimimiseks kasuta näiteks `./assets/site.css`, mitte `/assets/site.css`. Staatiline rakendus ei saa keskkonnasaladusi ega serveripoolse integratsioonivõtme õigust.
 
-## Node: serveripoolsed võimalused
+## Variant B: hallatud Node’i protsess
 
-Järgnev minimaalne Node-veeb kuvab avalehe ja tervisekontrolli ilma npm-sõltuvusteta.
+Loo `applications/example-site/` kausta `README.md` ja allolevad failid. Näitel pole npm-sõltuvusi ning see ei loo sisselogimist ega andmehoidlat.
 
-Loo applications/example-site ja package.json sisuga `{"type":"module","private":true}`.
-
-## manifest.json
+### manifest.json
 
 ```json
 {
@@ -38,7 +34,7 @@ Loo applications/example-site ja package.json sisuga `{"type":"module","private"
     "type": "node",
     "command": [
       "node",
-      "server/index.js"
+      "server/index.mjs"
     ],
     "port": 4180,
     "restart": "on-failure",
@@ -50,7 +46,7 @@ Loo applications/example-site ja package.json sisuga `{"type":"module","private"
 }
 ```
 
-## server/index.js
+### server/index.mjs
 
 ```js
 import { createServer } from 'node:http';
@@ -68,20 +64,12 @@ createServer((request, response) => {
 }).listen(port, process.env.HOST || '127.0.0.1');
 ```
 
-## Käivituse leping
+Kasuta rakendusele antud `HOST`-i ja `PORT`-i. Manifesti port on esialgne soov: teine paigaldus võib saada teise vaba pordi. Node’i rakendusele antakse ka paigalduse andmete jaoks `APPLICATION_DATA_PATH` ning deklareeritud seadete jaoks `APPLICATION_SETTINGS`. Piiratud integratsioonikõne puhul jäta saadud `CORE_URL` ja `CORE_APPLICATION_TOKEN` serverikoodi; vaata [pakettide ühendamist](/et/docs/connect-packages). Raamistikku kasutades hoia ehitatud sisu paketi sees, Node’i käivitusfail paketi suhtelisel teel ning vajadusel lisa lukufail ja manifesti npm-i või Node’i argumentidega käskude loendid.
 
-Core määrab HOST ja PORT. Samuti annab APPLICATION_DATA_PATH püsivatele andmetele, APPLICATION_SETTINGS deklareeritud seadistustele ning Core’i gateway võtme serveripoolsetele integratsioonikutsetele. CORE_APPLICATION_TOKEN ei tohi jõuda brauserisse.
+## Katseta kohalikult enne avaldamist
 
-Kasuta määratud PORT väärtust, mitte koodis fikseeritud porti. Manifesti port on algne soov; duplikaat võib saada teise vaba pordi.
+1. Paigalda **Library → Applications** kaudu. Käivita rakendus, kontrolli Open linki ja tervisekontrolli, lae pilt või CSS ja proovi ka taaskäivitust.
+2. `internal` režiim kasutab autentimisega Core’i aadressi, mitte eraldi avalikku majutust; katseta rakendust sellel teel. `port` režiim lubab otseühenduse, kui host seda lubab. Manifest ei loo DNS-kirjet, pordikaardistust ega tulemüürireeglit.
+3. Kui vajad avalikku lehte, jätka [veebilehe avaldamise juhendiga](/et/docs/landing-page) ja testi täpsel domeenil väljalogitud kasutajana. Töötav tervisekontroll ei tõenda veel õiguste korrektsust. Rakendust käitab Core; ära eelda igale rakendusele eraldi Dockeri konteinerit.
 
-Kompileeritava raamistiku jaoks lisa turvalised käsuargumentide massiivid runtime.preparation.install ja runtime.preparation.build alla. Kasuta lockfile’i. Runtime.command fail peab pärast build’i olemas olema.
-
-## Ligipääs
-
-`port` režiim lubab eraldi pordilt avamist ja avaldamist. Suuna pordid teadlikult; manifest ei muuda tulemüüri. `internal` kuulab loopback’il ja kasutab Core’i autentitud proksit; avaldamine on keelatud.
-
-Praegu jagavad rakendused Core’i konteinerit. Ära luba rakendusepõhist Docker-isolatsiooni või jäiku mälukvoote.
-
-## Kontrollimine
-
-Paigalda, oota healthy olekut, ava määratud aadress, kontrolli avalehte ja /health teekonda, taaskäivita ning kontrolli uuesti. Avaldamiseks määra täpne domeen ja proksi. Näites pole kontosüsteemi: privaatseid kliendiandmeid ei tohi lisada enne autentimise loomist ja kontrollimist.
+Vaata ka [pakettide struktuuri](/et/docs/package-structure).

@@ -4,23 +4,24 @@
     "integrations"
   ],
   "sitemap": {
-    "lastmod": "2026-10-22",
+    "lastmod": "2026-12-09",
     "priority": 0.5,
     "changefreq": "monthly"
   },
   "seo": {
     "et": {
-      "title": "Integratsioonide viide",
-      "description": "Integratsioon ühendab teenuse deklareeritud serveritoimingute ja selgelt määratud keskkonnaväärtuste kaudu. See pole ainult võtme sisestamise vorm.",
+      "title": "Integratsioonid: turvaline ühendus töövahendite vahel",
+      "description": "Vaata, mida integratsioon tegelikult teha tohib ja kuidas teenuseühendused, profiilid ning õigused eristuvad.",
       "keywords": "Extaas Workspace, integratsioonid, Discord bot, Stripe, Supabase, Resend, OpenAI, ettevõtte portaal"
     },
     "en": {
-      "title": "Integration reference",
-      "description": "An integration connects a service through declared server-side actions and explicitly assigned environment values. It is not just a key-entry form.",
+      "title": "Integrations: controlled connections between tools",
+      "description": "Understand what an integration can do and how connection profiles and permissions differ.",
       "keywords": "Extaas Workspace, integrations, Discord bot, Stripe, Supabase, Resend, OpenAI, business portal"
     },
     "type": "website",
-    "name": "Extaas"
+    "name": "Osaühing X"
   },
-  "docs_order": 17
+  "docs_order": 5,
+  "docs_section": "fundamentals"
 }

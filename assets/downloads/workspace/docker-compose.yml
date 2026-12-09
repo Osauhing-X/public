@@ -1,0 +1,36 @@
+name: workspace-core
+
+services:
+  core:
+    image: ghcr.io/osauhing-x/workspace-core:latest
+    environment:
+      CORE_EXECUTION_MODE: ${CORE_EXECUTION_MODE:-full}
+      CORE_JOB_HISTORY_LIMIT: ${CORE_JOB_HISTORY_LIMIT:-100}
+    ports:
+      - "3000:3000"
+      # Applications are reachable only through Core's controlled proxy.
+    volumes:
+      - core-data:/data
+    read_only: true
+    tmpfs:
+      - /tmp:mode=1777
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    # The entrypoint uses these only to repair an older volume and then
+    # permanently drops to the unprivileged node user with su-exec.
+    cap_add:
+      - CHOWN
+      - SETUID
+      - SETGID
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/health').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    restart: unless-stopped
+
+volumes:
+  core-data:
