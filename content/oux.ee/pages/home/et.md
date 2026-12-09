@@ -412,6 +412,7 @@ section.oux-home-q0n10e {
 }
 
 .eyebrow.oux-home-q0n10e {
+  color:var(--oux-light-gray,#eee);
   font:700 12px/1.2 system-ui;
   letter-spacing:.2em;
 }
