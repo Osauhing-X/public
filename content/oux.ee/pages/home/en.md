@@ -102,6 +102,8 @@
 </div>
 
 <style>
+.oux-home-content .oux-button { zoom: 1.3; }
+
 /* Keep the original one-pixel section marker without hiding the Markdown content. */
 .oux-home-content .home-section-spacer { display:block; width:1px; height:1px; }
 @media (max-width:760px) { .oux-home-content #hero > .home-section-spacer { display:none; } }
@@ -208,7 +210,6 @@ section.oux-home-n0plsq {
   flex-wrap:wrap;
   margin-top:34px;
 
-  > .oux-button { zoom: 1.2; }
 
   button:where(.oux-home-n0plsq) {
     --oux-color: transparent;
