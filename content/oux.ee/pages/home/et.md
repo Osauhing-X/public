@@ -208,6 +208,8 @@ section.oux-home-n0plsq {
   flex-wrap:wrap;
   margin-top:34px;
 
+  > .oux-button { zoom: 1.2; }
+
   button:where(.oux-home-n0plsq) {
     --oux-color: transparent;
     --oux-color-ink: var(--oux-white);
