@@ -292,6 +292,7 @@ section.oux-home-7bd9kr {
 
 .statement.oux-home-7bd9kr {
   --transition-height:clamp(82px,7vw,118px);
+  background:light-dark(var(--oux-white),var(--oux-black));
   --home-about-copy:color-mix(in oklab,var(--oux-text) 83%,var(--x_body_background));
   --home-about-muted:color-mix(in oklab,var(--oux-text) 73%,var(--x_body_background));
   --home-about-line:color-mix(in oklab,var(--oux-text) 22%,var(--x_body_background));
@@ -627,6 +628,7 @@ section.oux-home-1mj283u {
 
 .ecosystem.oux-home-1mj283u {
   --transition-height:clamp(72px,6vw,102px);
+  background:light-dark(var(--oux-white),var(--oux-black));
   --home-extaas-copy:color-mix(in oklab,var(--oux-text) 78%,var(--x_body_background));
   --home-extaas-line:color-mix(in oklab,var(--oux-text) 31%,var(--x_body_background));
   color:var(--oux-text);
