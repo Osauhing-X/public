@@ -9,7 +9,7 @@
 <h1 class="oux-home-n0plsq">Tehnoloogia,<br/><span class="oux-home-n0plsq">mis teeb päriselt tööd.</span>
 </h1>
 <p class="lead oux-home-n0plsq">OUX on ettevõte ja alus. Loome digilahendusi, viime süsteemid tööle ning ehitame enda tehnoloogiaökosüsteemi Extaas.</p>
-<div class="actions oux-home-n0plsq"><a class="primary oux-home-n0plsq" href="#teenused">Vaata teenuseid</a><button popovertarget="contact" class="oux-home-n0plsq">Räägime ideest</button>
+<div class="actions oux-home-n0plsq"><a class="oux-button primary oux-home-n0plsq" href="#teenused">Vaata teenuseid</a><button popovertarget="contact" class="oux-button oux-home-n0plsq">Räägime ideest</button>
 </div>
 </div>
 <div class="monogram oux-home-n0plsq" aria-hidden="true">OUX</div>
@@ -43,7 +43,7 @@
 <h3 class="oux-home-q0n10e">Sinu partner tehnoloogias</h3>
 <p class="oux-home-q0n10e">Toetame teid pisiprobleemide, projektide ja tehniliste väljakutsete lahendamisel, mis vastavad täpselt teie vajadustele. Olgu tegemist uute lahenduste loomise või olemasolevate täiustamisega.</p>
 <p class="oux-home-q0n10e">Kirjuta ja joonista meile – leiame koos lahenduse, mis sinu vajadustega täpselt sobib. Iga väljakutse on ainulaadne, seega ei ole olemas üht universaalset lahendust – anname sellele just sinu konteksti ja eesmärkidega sobiva lahenduse.</p>
-<div class="partner-actions oux-home-q0n10e"><a class="primary-action oux-home-q0n10e" href="/et/info?popover=contact">Küsi hinda</a><a class="secondary-action oux-home-q0n10e" href="/et/price-list">Hinnakiri</a>
+<div class="partner-actions oux-home-q0n10e"><a class="oux-button primary-action oux-home-q0n10e" href="/et/info?popover=contact">Küsi hinda</a><a class="oux-button secondary-action oux-home-q0n10e" href="/et/price-list">Hinnakiri</a>
 </div>
 </div>
 </div>
@@ -77,7 +77,7 @@
 <div class="ecosystem-intro oux-home-1mj283u">
 <p class="eyebrow oux-home-1mj283u">OUX-I TEHNOLOOGIAÖKOSÜSTEEM</p>
 <h2 class="oux-home-1mj283u">Extaas</h2>
-<p class="oux-home-1mj283u">Extaas on OUX-i aktiivne ja tehniline toodete platvorm — koht, kus tööriistad, kasutajakogemus ja uued leiutised saavad tervikuks.</p><a class="ecosystem-button oux-home-1mj283u" href="https://extaas.com">Avasta Extaasi →</a>
+<p class="oux-home-1mj283u">Extaas on OUX-i aktiivne ja tehniline toodete platvorm — koht, kus tööriistad, kasutajakogemus ja uued leiutised saavad tervikuks.</p><a class="oux-button ecosystem-button oux-home-1mj283u" href="https://extaas.com">Avasta Extaasi →</a>
 </div>
 <div class="product-list oux-home-1mj283u"><a href="https://extaas.com/@/workspace" class="oux-home-1mj283u">
 <div>
@@ -96,7 +96,7 @@
 <center class="section-inner cta-inner oux-home-8wbpvi">
 <p class="eyebrow oux-home-8wbpvi">KONTAKT</p>
 <h2 class="oux-home-8wbpvi">Kas sul on süsteem, mis vajab tööle saamist?</h2>
-<p class="oux-home-8wbpvi">Kirjelda olukorda. Leiame mõistliku järgmise sammu.</p><a class="contact-link oux-home-8wbpvi" href="/et/info?popover=contact">Võta ühendust</a>
+<p class="oux-home-8wbpvi">Kirjelda olukorda. Leiame mõistliku järgmise sammu.</p><a class="oux-button contact-link oux-home-8wbpvi" href="/et/info?popover=contact">Võta ühendust</a>
 </center>
 </section>
 </div>
@@ -208,26 +208,19 @@ section.oux-home-n0plsq {
   flex-wrap:wrap;
   margin-top:34px;
 
-  a:where(.oux-home-n0plsq),
   button:where(.oux-home-n0plsq) {
-    padding:14px 22px;
-    border-radius:999px;
-    font-weight:750;
-    text-decoration:none;
-    cursor:pointer;
-  }
-
-  button:where(.oux-home-n0plsq) {
-    background:transparent;
-    color:#fff;
-    border:1px solid #777;
+    --oux-color: transparent;
+    --oux-color-ink: var(--oux-white);
+    --oux-button-border: color-mix(in srgb, var(--oux-white) 47%, var(--oux-black));
   }
 }
 
-.primary.oux-home-n0plsq {
-  background:#fff;
-  color:#000;
-  border:1px solid #fff;
+.primary.oux-home-n0plsq,
+.primary-action.oux-home-q0n10e,
+.contact-link.oux-home-8wbpvi {
+  --oux-color: var(--oux-white);
+  --oux-color-ink: var(--oux-black);
+  --c_override: var(--oux-color-ink);
 }
 
 .monogram.oux-home-n0plsq {
@@ -514,22 +507,13 @@ section.oux-home-q0n10e {
   gap:10px;
   margin-top:16px;
 
-  a:where(.oux-home-q0n10e) {
-    padding:13px 21px;
-    border-radius:999px;
-    text-decoration:none;
-    font-weight:800;
-  }
-}
-
-.primary-action.oux-home-q0n10e {
-  background:#fff;
-  color:#080808;
 }
 
 .secondary-action.oux-home-q0n10e {
-  border:1px solid #666;
-  color:#fff;
+  --oux-color: transparent;
+  --oux-color-ink: var(--oux-white);
+  --oux-button-border: color-mix(in srgb, var(--oux-white) 40%, var(--oux-black));
+  --c_override: var(--oux-color-ink);
 }
 
 .section-head.oux-home-q0n10e {
@@ -677,14 +661,10 @@ section.oux-home-1mj283u {
   }
 
   >.ecosystem-button:where(.oux-home-1mj283u) {
-    display:inline-block;
     margin-top:24px;
-    padding:14px 22px;
-    border-radius:999px;
-    background:#080808;
-    color:#fff;
-    text-decoration:none;
-    font-weight:800;
+    --oux-color: var(--oux-black);
+    --oux-color-ink: var(--oux-white);
+    --c_override: var(--oux-color-ink);
   }
 }
 
@@ -798,16 +778,7 @@ section.oux-home-8wbpvi {
   }
 }
 
-.contact-link.oux-home-8wbpvi {
-  display:inline-block;
-  margin-top:20px;
-  padding:16px 28px;
-  border-radius:999px;
-  background:#fff;
-  color:#050505;
-  text-decoration:none;
-  font-weight:800;
-}
+.contact-link.oux-home-8wbpvi { margin-top:20px; }
 
 @media(max-width:760px) {
   .cta.oux-home-8wbpvi { --transition-height:96px }
