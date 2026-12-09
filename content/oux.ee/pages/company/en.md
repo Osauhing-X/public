@@ -78,9 +78,10 @@ article > .oux-company :is(h1, h2){--c_override: var(--reverse);}
 .oux-company .special-palette{max-width:min(100%,max(calc(var(--brand-card-min) * 2 + var(--brand-gap)),calc((100% - var(--brand-gap)) * 2 / 3)))}
 .oux-company .brand-intro{margin-top:8px;max-width:67ch;color:var(--oux-company-muted);font-size:.95rem;text-wrap:pretty}
 article:has(> .oux-company) {
+ color-scheme:dark;
  isolation:isolate;position:relative;overflow:hidden;
- border:1px solid light-dark(color-mix(in srgb, var(--oux-white), var(--oux-ink) 28%), color-mix(in srgb, var(--oux-dark-gray), var(--oux-warm-white) 17%)) !important;
- background:radial-gradient(at 100% 0%,color-mix(in srgb, var(--oux-gold) 10%, transparent),transparent 50%),linear-gradient(135deg,light-dark(var(--oux-white), color-mix(in srgb, var(--oux-dark-gray), var(--oux-warm-white) 3%)),var(--oux-page) 70%) !important;
+ border:1px solid color-mix(in srgb, var(--oux-dark-gray), var(--oux-warm-white) 17%) !important;
+ background:radial-gradient(at 100% 0%,color-mix(in srgb, var(--oux-gold) 10%, transparent),transparent 50%),linear-gradient(135deg,color-mix(in srgb, var(--oux-dark-gray), var(--oux-warm-white) 3%),var(--oux-ink) 70%) !important;
 }
 .oux-company :is(h1,h2,h3,h4,p,figure,ul){max-width:100%}
 .oux-company .intro{max-width:49ch;margin-inline:auto}
