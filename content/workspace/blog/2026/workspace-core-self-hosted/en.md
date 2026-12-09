@@ -68,6 +68,6 @@ Core does not replace sound deployment practice. Authentication for a public app
 Install Core with the official Docker Compose file, create the local administrator password on first launch and connect only the package source you need. Before using real data, test recovery, access control, logs and the complete customer journey end to end.
 
 - [Workspace Core installation guide](/en/docs/getting-started)
-- [Workspace v2 overview](/en/docs/workspace-portal)
+- [Workspace Core overview](/en/docs/workspace-core)
 - [Connect package sources](/en/docs/connect-packages)
 - [View the Workspace Core offer](https://extaas.com/en/store)
