@@ -1,26 +1,22 @@
-# Tutorial: create a web application
+# Build a website or web app on Workspace
 
-See the [required and optional Application structure](/en/docs/package-structure). Own code, `manifest.json` and `README.md` are required; `CHANGELOG.md`, `DOCS.md`, `cron/` and `api/` are optional.
+Start with the least complicated runtime. A price list, project brochure or help page can be plain HTML. A portal that signs users in, stores submissions or asks an integration for data needs server-side code. Both run on your own Core installation.
 
-An application can be a managed Node process or a plain HTML website. Choose static serving when no server-side logic is needed; use Node for authentication, integration calls or dynamic endpoints.
+## Option A: static HTML
 
-## Plain HTML: no build or custom server
-
-Create `applications/example-static/public/index.html` with your HTML and place only intentionally public CSS, browser JavaScript and images in `public/`. Add this manifest alongside `public/`:
+Create `applications/example-static/` with `README.md`, `manifest.json` and `public/index.html`. The HTML can be as small as `<!doctype html><meta charset="utf-8"><title>My site</title><h1>My site</h1>`. Use this manifest for the local test:
 
 ```json
 {"schema_version":2,"id":"example-static","kind":"application","version":"1.0.0","name":"Example Static","environment":[],"exposure":{"mode":"port"},"runtime":{"type":"static","port":4180,"document_root":"public","healthcheck":{"path":"/"}},"cron":[]}
 ```
 
-No package.json, npm install, build command or custom Node server is required. The public directory must contain index.html. Core rejects directory listings, dot files, traversal, external symlinks and unsupported file formats. Static applications receive no environment secrets or Core Application token and cannot perform server-side integration calls. Use relative asset URLs for Core's path-prefixed view; root-absolute assets need a dedicated port or domain. Static serving does not implement user accounts or publish the site automatically.
+No Node entry, npm install or build step is required. Core serves supported public files from `runtime.document_root`, which must contain `index.html`. Put only files intended for visitors there. Directory listings and unsupported file types are not served; that is not a substitute for keeping private files out of the public directory. Use paths such as `./assets/site.css`, not `/assets/site.css`, if the app must also work below Core’s path prefix. A static app does not receive environment secrets or a server-side integration token.
 
-## Node: server-side capabilities
+## Option B: managed Node process
 
-The following minimal Node website serves a homepage and health endpoint without npm dependencies.
+Use `applications/example-site/` with `README.md` and the files below. This example has no npm dependencies and does not implement a sign-in or storage system.
 
-Create applications/example-site with package.json `{"type":"module","private":true}`.
-
-## manifest.json
+### manifest.json
 
 ```json
 {
@@ -38,7 +34,7 @@ Create applications/example-site with package.json `{"type":"module","private":t
     "type": "node",
     "command": [
       "node",
-      "server/index.js"
+      "server/index.mjs"
     ],
     "port": 4180,
     "restart": "on-failure",
@@ -50,7 +46,7 @@ Create applications/example-site with package.json `{"type":"module","private":t
 }
 ```
 
-## server/index.js
+### server/index.mjs
 
 ```js
 import { createServer } from 'node:http';
@@ -68,20 +64,12 @@ createServer((request, response) => {
 }).listen(port, process.env.HOST || '127.0.0.1');
 ```
 
-## Runtime contract
+Use the assigned `HOST` and `PORT`. The manifest port is an initial request; another installed copy may receive a different port. Node applications also receive `APPLICATION_DATA_PATH` for instance data and `APPLICATION_SETTINGS` for declared settings. For scoped integration calls, keep the injected `CORE_URL` and `CORE_APPLICATION_TOKEN` in server code; see [connecting packages](/en/docs/connect-packages). Put compiled output behind a package-relative Node entry and use a lockfile plus declared npm/Node argument arrays if a framework needs preparation.
 
-Core supplies HOST and PORT. It also supplies APPLICATION_DATA_PATH for persistent instance data, APPLICATION_SETTINGS for declared settings, and Core gateway credentials for server-side integration calls. Never send CORE_APPLICATION_TOKEN to the browser.
+## Test locally before publishing
 
-Use the assigned PORT, not a hard-coded port. The manifest's port is the initial request; duplicates can receive another available port.
+1. Install through **Library → Applications**, start the app and check its Open link and health endpoint. Check CSS or images and restart once.
+2. `internal` mode uses Core’s authenticated path, not separate public hosting; choose it where suitable and test the app through that path. `port` mode allows direct access where the host permits it. The manifest does not create a DNS record, port mapping or firewall rule.
+3. If you need a public website, follow [publishing a website](/en/docs/landing-page) and verify access on the exact hostname while signed out. A live health endpoint is not proof of correct account permissions or isolation. Applications use Core-managed runtimes; do not assume each gets its own Docker container.
 
-For a compiled framework add safe argument arrays under runtime.preparation.install and runtime.preparation.build. Use a lockfile. The entry in runtime.command must exist after build.
-
-## Exposure
-
-`port` mode permits dedicated-port access and public publishing. Map/allow ports deliberately; the manifest does not change a firewall. `internal` binds to loopback and uses Core's authenticated proxy; public publishing is disabled.
-
-Applications share the Core container today. Do not claim per-application Docker isolation or hard memory quotas.
-
-## Verify
-
-Install, wait for healthy, open the assigned URL, check the homepage and /health, restart, and verify again. To publish, assign the exact domain and configure the reverse proxy. The example contains no account system: do not add private customer data until you implement and test one.
+See [package structure](/en/docs/package-structure) for where each file belongs.

@@ -1,36 +1,21 @@
-# Integratsioonide viide
+# Integratsioonid: turvaline ühendus töövahendite vahel
 
-Integratsioon ühendab teenuse deklareeritud serveritoimingute ja selgelt määratud keskkonnaväärtuste kaudu. See pole ainult võtme sisestamise vorm.
+Integratsioon ei ole ainult võtme sisestamise vorm. See määrab, millist teenust võib kasutada ja milliseid serveritoiminguid tarbiv pakett tohib kutsuda. Näiteks tellimuste moodul võib vajada õigust lugeda tellimuse seisu, ilma et ta saaks saata kirju, muuta tooteid või lugeda ühenduse toorvõtit.
 
-Loe [seadistusjuhendit](/et/docs/integrations-guide), [integratsiooni loomise õpetust](/et/docs/create-integration) ja [pakettide ühendamist](/et/docs/connect-packages).
+## Kolm asja, mida mitte segi ajada
 
-Tarbija kasutab püsivat integration_id-d ja deklareeritud toiminguõigusi. Allikagrupi piir ei lase kõrvalisel paketil ühendust pärida. Võtmed jäävad serverisse; tagasta ainult vajalikud tulemused.
+| Mõiste | Mida see tähendab? |
+| --- | --- |
+| **Integratsiooni ID** | Manifestis olev püsitunnus, mille järgi tarbiv pakett deklareerib vajaliku ühenduse ja toimingud. |
+| **Paigaldatud ühendus** | Konkreetne Core’i paigaldatud koopia. Sama integratsiooni kaks koopiat võivad kasutada eri kontosid või eri eesmärki. |
+| **Ühendusprofiil** | Toetatud paketi puhul valik juba määratud ühendusseadete taaskasutamiseks. See ei loo teenusekontot ega kopeeri võtmeid tarbijale. |
 
-## Paketi juhend ja ühenduse seadistused
+Kui tarbija vajab kindlat ühendust või profiili, vali ja kinnita see tema seadetes. Sama nimi või ID teises allikas ei anna automaatselt ligipääsu. Kui valitud profiil eemaldatakse või asendatakse, võib tarbija vajada uuesti kinnitamist; ta ei tohiks märkamatult teise konto peale minna.
 
-Paigaldatud integratsiooni README ja docs/ kirjeldavad tegelikke toimingunimesid, päringuid, vastuseid, õigusi ja piiranguid. Välisteenuse võimalus ei tähenda automaatselt teostatud Workspace’i toimingut. Paketilimiidil peab olema kontrollimise kuupäev ja ametlik allikas; kasutus vajab tegelikku mõõtmist.
+## Milliseid toiminguid pakett päriselt teeb?
 
-Environment-tabelis saab omanik võtmeid filtreerida, rea avada ja väärtust muuta. Värskelt sisestatud mustandit saab muutmise ajal vaadata; salvestatud saladust brauserisse tagasi ei anta. Säilitamiseks jäta see muutmata või sisesta asendus. Maskeeritud salvestatud väärtus ei tähenda tühja võtit.
+Vaata paigaldatud integratsiooni **Information** vaate dokumente või paketi enda juhendit. Manifest ja juhend ütlevad, millised toimingud vahelülis teostati, milliseid õigusi ja võtmeid need vajavad ning milliseid andmeid tagastatakse. Välisteenuse pikk API-loend ei tähenda, et Workspace’i pakett kõiki neid toiminguid toetab.
 
-Olemasolev ühendusprofiil on täpsem valik juba salvestatud seadistuste taaskasutamiseks ilma võtmeid kopeerimata. See ei ole teine andmebaas, tellimus ega uus teenusekonto. Teise allika profiil vajab endiselt selgesõnaliselt lubatud teenuseühendusi; sarnane nimi ei anna ligipääsu.
+Keskkonnatabelis on salvestatud saladus varjatud. Väärtuse muutmise väljal saab sisestada uue väärtuse; juba salvestatud saladuse vaatamine on eraldi kohaliku administraatori toiming. Kui pakett näitab valikulist aruandevaadet, uuenda seda eraldi **Load** või **Refresh** nupuga. Tavalisel lehe avamisel teenuse käitlejat ei käivitata. Aruanne kuvab piiratud andmeid, mitte suvalist HTML-i; teadmata mahtu ei tohiks kuvada nullina. Aruande värskendamine ei ole luba välisteenuses muutusi teha.
 
-## Valikulised kohandatud aruanded
-
-Integratsioon võib pakkuda andmepõhist dashboard-vaadet. Kohalik administraator laadib või värskendab seda eraldi; integratsioonilehe avamine ei käivita teenusekoodi. Core kuvab piiratud tekstiga kaarte, mahuribasid, märkusi ja tabelit, mitte suvalist HTML-i või skripte. Tulemust hoitakse 60 sekundit vahemälus ning tõrge ei tohi avaldada teenuse toorvastust ega saladusi.
-
-Arendaja lisab manifesti viite olemasolevale käsitlejale:
-
-```json
-{"dashboard":{"entry":"server/dashboard.js","export":"dashboard","title":"Service capacity","description":"Measured usage for this connection."}}
-```
-
-```js
-export function dashboard() {
-  return {
-    metrics: [{label: 'Capacity', value: 'Unavailable', detail: 'No measurement connected'}],
-    notes: ['Unavailable is not a zero measurement.']
-  };
-}
-```
-
-Näide ei tee teenusepäringut. Päris käsitleja saab ainult talle määratud deklareeritud keskkonnaseadistused ning peab kasutama kindlat dokumenteeritud lugemis-API-t, piiratud vastusemahtu ja ajapiiri. Paigaldatud serverikood on endiselt usaldatud kood, mitte võrgu-liivakast. Aruande värskendamine ei luba kirjade saatmist, makseid, andmete puhastamist ega muid muutvaid toiminguid.
+Jätka [integratsiooni seadistamisega](/et/docs/integrations-guide) või, kui kirjutad ühenduse ise, vaata [integratsiooni loomise õpetust](/et/docs/create-integration) ja [pakettide ühendamist](/et/docs/connect-packages).

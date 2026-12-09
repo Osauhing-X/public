@@ -1,36 +1,29 @@
-# Configure integrations in Workspace
+# Setting up integrations in Workspace
 
-An integration owns the connection and declared server actions. Modules and applications request authorised actions; they should not receive another integration's raw secrets.
+Start with one operation you can verify. If the office needs an online shop’s order status, the first test is reading one sample order. Sending emails, changing orders, and opening a public customer view can come later as separate decisions.
 
-## Setup order
+## Set up the connection for one test
 
-1. Read the consuming package's manifest dependencies.
-2. Install the matching integration from a trusted source.
-3. Enter required values in its setup panel or assigned Environment group.
-4. Enable the integration and check its readiness.
-5. Test a safe action and inspect the result and logs.
-6. Only then enable a public workflow.
+1. **Check the consumer’s requirements.** Open the module or application’s **Requirements** or manifest. Note the integration ID, the operations it needs, and whether the connection is required or optional.
+2. **Find the right package.** Choose a trusted source and check the integration’s own documentation. The provider name alone does not mean this copy supports the request you need.
+3. **Assign the required settings.** Use the package’s **Environment** or **Configuration** view. Prefer a separate test account with only the permissions needed for the test. If the package supports an existing connection profile, choose and confirm it without sharing its keys again.
+4. **Enable and bind.** Check the integration’s readiness. If the consumer requires an explicit selection, choose the installed service connection and, if needed, a specific profile in the consumer’s settings.
+5. **Test from the consumer’s own view.** Read a safe sample record and compare the result with the source. Then check that a temporary error or missing record cannot present old data as current. Only after that, test the real workflow.
 
-## Connections
+## What kind of connection do you need?
 
-| Integration | Purpose |
+| Need | What to check |
 | --- | --- |
-| GitHub | Package sources and scoped repository operations |
-| Cloudflare | Tunnel connector attached to Core; public hostnames are configured in Cloudflare |
-| Reverse Proxy | Approved routes through the configured proxy |
-| Supabase | Optional or required external data/auth/storage, depending on the package |
-| Resend | Explicit email delivery and contact operations |
-| Stripe | Scoped catalogue, payment links and payment reconciliation |
-| Discord / Trello | The actions declared by their installed package |
+| Bring Workspace packages in from GitHub | Choose the correct repository and branch. For a private repository, check the necessary read access without granting writes. |
+| Route traffic from your domain to one application | A Cloudflare Tunnel connection or configured reverse proxy is a path for traffic, not permission to expose Core administration. See [publishing a website](/en/docs/landing-page). |
+| Use a database, email provider, or other external API | Read the installed package’s contract. Supabase, Resend, Stripe, or any other provider requires a compatible package and your own service account; it is not a general Core installation requirement. |
 
-OpenAI is not included in the current public package set. The former AI composer guide does not apply to current Core installations.
+## If the connection does not work
 
-## Environment and source groups
+- **Installed but not ready:** check required keys, package state, and the exact connection and profile. A masked saved value is not necessarily empty.
+- **The test works, but the module call fails:** check the consumer’s declared operation, the source boundary, and whether the connection was confirmed for that consumer. A successful integration-page test does not grant another package access.
+- **The request and result do not match:** review the package log and compare the sample with the source. A read test does not prove that an email was sent or a payment processed. Before retrying a change, check whether the first attempt could have already succeeded.
 
-Values are grouped by verified source ownership. A key is supplied only when declared and assigned. Normal package-to-integration calls require the same source group and declared action scopes. A similarly named integration from another source is not automatically interchangeable.
+Keep keys, tokens and webhook secrets out of public pages, URLs, Git, and screenshots. Core runs in your environment; you manage the external accounts, permissions, and usage.
 
-Removing a source preserves installed copies. Environment values with no remaining consumer are marked unused and retained until explicitly removed.
-
-Never put service-role keys, tokens or webhook secrets into a public page, URL or screenshot. Provider connection tests and actual delivery/payment checks are different.
-
-[Next: public applications](/en/docs/landing-page)
+The [integration reference](/en/docs/integrations) explains IDs and profiles. [Connecting packages](/en/docs/connect-packages) is a practical next step.

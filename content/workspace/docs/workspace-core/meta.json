@@ -1,0 +1,27 @@
+{
+  "tags": [
+    "workspace",
+    "workspace-core"
+  ],
+  "sitemap": {
+    "lastmod": "2026-12-09",
+    "priority": 0.6,
+    "changefreq": "monthly"
+  },
+  "seo": {
+    "en": {
+      "title": "Workspace Core: the foundation for your workflows",
+      "description": "What Core does, how the package types fit together and how to start without replacing your existing tools.",
+      "keywords": "Workspace Core, Osaühing X, self-hosted software, Docker, modules, integrations"
+    },
+    "et": {
+      "title": "Workspace Core: alus sinu töövoogudele",
+      "description": "Mis vahe on Core’il ja Workspace’il, mida eri paketid teevad ning kust alustada ilma olemasolevaid töövahendeid välja vahetamata.",
+      "keywords": "Workspace Core, Osaühing X, isemajutatud tarkvara, Docker, moodulid, integratsioonid"
+    },
+    "type": "website",
+    "name": "Osaühing X"
+  },
+  "docs_order": 1,
+  "docs_section": "start"
+}

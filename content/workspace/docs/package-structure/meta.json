@@ -1,23 +1,25 @@
 {
-  "docs_order": 101,
+  "docs_order": 9,
   "tags": [
     "workspace",
     "development",
     "package-structure"
   ],
   "sitemap": {
-    "lastmod": "2026-10-23",
+    "lastmod": "2026-12-09",
     "priority": 0.5,
     "changefreq": "monthly"
   },
   "seo": {
     "en": {
-      "title": "Create packages for Workspace",
-      "description": "Required and optional files and directories for Workspace integrations, modules and Applications: manifests, README, changelogs, api, cron, automation and documentation."
+      "title": "Build on Workspace Core",
+      "description": "Choose a package type, write its manifest and organise source code, UI and documentation."
     },
     "et": {
-      "title": "Workspace’i pakettide loomine",
-      "description": "Workspace’i integratsiooni, mooduli ja Applicationi kohustuslikud ning valikulised failid ja kaustad: manifest, README, muudatused, api, cron, automation ja juhendid."
-    }
-  }
+      "title": "Ehita Workspace Core’i peale",
+      "description": "Vali paketitüüp, koosta manifest ning hoia lähtefailid, kasutajaliides ja dokumentatsioon selge struktuuriga."
+    },
+    "name": "Osaühing X"
+  },
+  "docs_section": "developer"
 }

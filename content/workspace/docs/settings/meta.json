@@ -4,23 +4,24 @@
     "settings"
   ],
   "sitemap": {
-    "lastmod": "2026-10-23",
+    "lastmod": "2026-12-09",
     "priority": 0.5,
     "changefreq": "monthly"
   },
   "seo": {
     "et": {
       "title": "Core’i seadistused, hooldus ja uuendused",
-      "description": "**System → Settings** haldab kohalikku administraatorit, paigalduse identiteeti, Getting Started nähtavust ja Core’i väljalaskeinfot. Ametliku kataloogi haldus asub **Integrations → Extaas Connect** all.",
+      "description": "Leia Core’i seaded, keskkonnaväärtused ja tööde olek ning erista allika, paketi ja Core’i uuendamist.",
       "keywords": "Extaas Workspace, seaded, konto seadistamine, ettevõtte profiil, kasutajad, tööruum"
     },
     "en": {
       "title": "Core settings, maintenance and updates",
-      "description": "**System → Settings** manages the local administrator, installation identity, Getting Started visibility and Core release information. Official catalogue controls belong to **Integrations → Extaas Connect**.",
+      "description": "Find Core settings, environment values and job status, and distinguish source, package and Core updates.",
       "keywords": "Extaas Workspace, settings, account setup, company profile, users, workspace"
     },
     "type": "website",
-    "name": "Extaas"
+    "name": "Osaühing X"
   },
-  "docs_order": 6
+  "docs_order": 3,
+  "docs_section": "fundamentals"
 }

@@ -1,25 +1,32 @@
-# Verify a customer workflow
+# Verify a customer workflow end to end
 
-A Workspace workflow can connect applications, modules and integration actions. A good interface shows what happened. Verify the result in the saved data or in the service that carried out the action.
+A customer clicks “Send enquiry”. The website shows a checkmark, but nothing appears in the office queue. Was the enquiry saved? Did the confirmation email go out? Test these separately. A friendly confirmation screen proves neither.
 
-## Trace one complete journey
+## Example: a maintenance enquiry from website to office
 
-1. Open the public application logged out.
-2. Find the service, page or product.
-3. Submit a disposable request or use a payment sandbox.
-4. Check the correct installed module instance.
-5. Verify any promised message or provider result.
-6. Reload and confirm the result survives.
-7. Check errors and correlation information in logs.
+1. The **application** takes contact details and a description of the job. Show “Enquiry received” only after the record is saved. Give the customer a reference that can be used to find the same enquiry later.
+2. A **module** stores the enquiry and displays it in the staff queue. Use the installed instance that is bound to this application. Customers should not see internal notes or other people’s enquiries.
+3. An **integration** can send a notification when the provider and action are configured. Verify this separately at the provider. A failed email must not make the system forget or recreate an enquiry it has already saved.
+4. A **staff member** picks up the enquiry and contacts the customer. Receipt, approval and payment are separate events.
 
-A form submission, approval and payment are distinct events. Never mark an order paid merely because the browser reached a success URL.
+This is an example to build, not a workflow included in Core out of the box. Choose compatible packages or build what is missing. [Connect the packages](/en/docs/connect-packages) so each instance can perform only the actions it needs. A background **service** or scheduled job might check the queue regularly; it should not be the only evidence that the form saved. An **add-on** extends Core’s platform features and is not where enquiries are stored.
 
-## Error and access tests
+## Run one test you can trace
 
-Try invalid input, missing settings, expired access, a second instance and repeated submission. Do not expose another customer's record by changing an ID. Preserve drafts and explain an uncertain save result rather than encouraging a blind retry.
+Open the application in a private window and submit test data only, labelled `TEST-001` for example. Open the staff module in a separate session. Find the same reference, compare fields and refresh both views. Check email in a test mailbox or the provider’s logs. A provider accepting the send does not necessarily mean it reached the customer’s inbox.
 
-## Responsibilities
+| Try this | Expected result |
+| --- | --- |
+| Leave a required field blank. | The form explains the error, keeps other entries and creates no invalid staff record. |
+| Double-click, or retry the same submission after a connection loss. | One action does not produce two records or confirmations. If the browser cannot determine the outcome, check the original reference or job before trying again. |
+| Disable the notification connection in a test instance. | The saved enquiry remains visible to staff; sending failure is shown separately. |
+| Switch test customer accounts or open a second test record’s address. | The application does not expose the other customer’s details. |
+| Test before and after a package update. | The old record still opens and the new test is saved to the intended instance. |
 
-Core owns installation and administration. The application owns its public access rules. The module owns its business validation. The integration owns scoped provider actions. The operator owns backups and acceptance testing.
+If payments are added later, use the provider’s test environment. A redirect in the browser is not proof of payment. Mark an order paid only after a verified server-side provider confirmation, such as a signed payment event or a checked status request. Match the order reference, amount and currency, and ensure repeated events do not create another entry.
 
-Customer account and invoice management for Extaas belongs to OUX Self-service, not an assumed v1 tenant portal.
+## If the result does not match
+
+Start from the same test reference. Check whether the application received it, whether the intended module stored it, and only then whether the external action completed. The application’s **Logs** tab, **Work → Jobs** for background work, and the provider’s own logs answer different questions. Do not put credentials or the full customer form in logs. If only the notification failed, fix that step rather than resubmitting the whole enquiry.
+
+See also [Publish the website](/en/docs/landing-page) and [Configure an integration](/en/docs/integrations-guide).

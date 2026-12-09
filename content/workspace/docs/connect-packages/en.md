@@ -1,101 +1,59 @@
-# Connect modules, integrations and applications
+# Connect packages without sharing credentials
 
-There are two distinct connections: a module requests an authorised integration action, or it contributes public content to an application. Neither connection should hand credentials to a browser.
+Choose the connection by the job it does. Suppose a warehouse needs to answer three questions: how many items are in stock, whether a supplier connection is configured, and which stock message a customer may see. Those are three separate contracts. A connection is not a general grant to read another package or its settings.
 
-## Module → integration
+| What needs to happen? | Which contract? |
+| --- | --- |
+| A module reads a specifically exposed stock count from another module | **Module API connections** |
+| A private module UI invokes a declared integration action | **Service connections** + module provider bridge |
+| A Node application calls a declared integration action | **Service connections** + server-side application gateway |
+| A module contributes content to a compatible website implementation | **Application assignment** + declared content import supported by that website |
 
-The `com.example.service` example below is a legacy same-source teaching contract.
-For a new GitHub integration, prefer the address displayed under API endpoints,
-such as `github:osauhing-x/supabase`. The module declares
-`module_service_gateway: 1`, the same address in `integrations[].id` and
-`ui.provider_actions[].integration_id`, and permitted actions. Then select the
-installed instance under Service connections. The correct author and custom ID
-never select credentials automatically or copy keys. See the
-[address, domain-proof and API examples](/en/docs/create-integration).
+## Module reads another module
 
-Install Example Service and Example Counter from the same verified source group. Extend the counter's manifest:
+The stock provider accepts only the read operation that its manifest declares:
 
 ```json
-{
-  "schema_version": 2,
-  "id": "example-counter",
-  "kind": "module",
-  "version": "1.1.0",
-  "name": "Example Counter",
-  "description": "Private counter with a scoped provider status action.",
-  "environment": [],
-  "integrations": [
-    {
-      "id": "com.example.service",
-      "required": true,
-      "actions": [
-        "connection-status"
-      ]
-    }
-  ],
-  "ui": {
-    "document": "ui/index.html",
-    "data": {
-      "entry": "server/data.js",
-      "export": "manage"
-    },
-    "provider_actions": [
-      {
-        "id": "check-connection",
-        "integration_id": "com.example.service",
-        "action": "connection-status"
-      }
-    ]
-  },
-  "runtime": {
-    "type": "none"
-  },
-  "cron": []
-}
+{"api":[{"id":"stock-count","mode":"read","entry":"api/stock.mjs","export":"stock"}]}
 ```
-
-Add this branch to manage before the existing read/write branches:
 
 ```js
-if (payload.operation === "integration-result") {
-  if (payload.body?.action !== "check-connection") throw new Error("Unknown provider result");
-  return { result: { configured: payload.body.result?.configured === true } };
+// api/stock.mjs
+export function stock({ payload }) {
+  const count = payload.state?.stock;
+  return { available: Number.isSafeInteger(count) && count >= 0 ? count : null };
 }
 ```
 
-The UI can send the same workspace:request POST bridge with body:
+The consumer adds `"modules": [{"id":"inventory","actions":["stock-count"]}]` to its own manifest. The local administrator selects an eligible installed instance under **Module API connections** and confirms read access. The sandboxed UI uses the Core bridge, not an arbitrary URL:
+
+```js
+parent.postMessage({
+  type: 'workspace:request', id: 1, method: 'POST', resource: 'module-api',
+  body: { module: 'inventory', action: 'stock-count', payload: {} }
+}, '*');
+```
+
+Match the response ID and check the parent frame as in the [module example](/en/docs/create-module). Both modules must be ready, allowed and from the same source group; Core also records their Application contexts. Moving either module invalidates the grant. This handler gets the target module’s own state and an empty environment. It cannot write through this API and does not provide a public endpoint.
+
+## Module calls an integration
+
+Use the verified address displayed by the provider under **API endpoints**, e.g. `github:your-org/example-service`. Add `"module_service_gateway": 1` and a narrow `integrations[]` dependency listing only the needed action. In `ui.provider_actions[]` add a binding such as `{"id":"check-connection","integration_id":"github:your-org/example-service","action":"connection-status"}`. The module needs `ui.data`. Select the intended installed provider under **Service connections**. Then the module UI can send a normal bridge POST with `{"action":"provider","operation":"check-connection","payload":{}}`. Its data handler can handle `integration-result` and project just the public-safe boolean from the [integration example](/en/docs/create-integration). A denied or timed-out call is not a successful check.
+
+Only actions configured for the relevant module access mode may be used. For declared read inputs to a Module API handler, the provider must explicitly mark the action `requires_binding: true` and `module_read: true`; inputs are fixed by the manifest, not by the browser. Do not assume a general provider query will work.
+
+## A Node app calls an integration privately
+
+Declare the verified provider address and permitted actions in the application manifest, and select the intended integration instance under **Service connections**. For the publisher-qualified gateway, include `"integration_gateway": 1`. In application **server code**, send JSON to `CORE_URL/@_integrations/call` with `Authorization: Bearer <CORE_APPLICATION_TOKEN>` and `Content-Type: application/json`. Example body:
 
 ```json
-{"action":"provider","operation":"check-connection","payload":{}}
+{"provider":"github:your-org/example-service","action":"connection-status","payload":{}}
 ```
 
-Core checks the binding, dependency and action scope, invokes the integration, then delivers the result to the module's integration-result operation. A failed provider request must not save a success state.
+Read the `result` only on success. Use the actual injected Core URL and token, never an address or credential provided by a client. Static applications have no server-side gateway credential. A supported legacy namespaced `integration_id` does not bypass permission checks or choose an account automatically.
 
-## Application → integration
+## Keep public output separate
 
-For publisher-qualified addresses use `POST CORE_URL/@_integrations/call` with
-`{"provider":"github:osauhing-x/supabase","action":"public-config","payload":{}}`.
-The Application declares `integration_gateway: 1` and the same address/action in
-its manifest; its owner separately selects the service connection. Keep the token
-server-side. The URL form below remains supported for legacy
-`com.example.service` declarations.
+A compatible website implementation may support module contributions, such as a named `application_imports` entry for a widget. Link it to the intended Application instance only if it supports that contract; neither compatibility metadata nor a marker such as `[import:booking]` connects it by itself. A public export should return only explicitly intended fields and escape untrusted text when rendered. Do not show credentials, private records, internal notes or unfinished entries.
 
-Server-side application code can POST to:
-
-```text
-CORE_URL/@_integrations/com.example.service/connection-status
-Authorization: Bearer CORE_APPLICATION_TOKEN
-Content-Type: application/json
-```
-
-The application manifest must declare the same dependency and action scope. Use only the injected Core URL and instance credential; never put them into public HTML or frontend environment variables.
-
-## Module → Website
-
-Declare applications compatibility and an application_imports entry. A token such as [import:booking] is canonical for code booking. Its renderer is a package-relative JavaScript export. ui.data.public_export supplies only explicitly public fields; public_submit validates public input.
-
-Attach the installed module to Website, then place its import in a route through Routes. Public rendering must escape user-provided text and never expose the private state wholesale.
-
-## Verify boundaries
-
-Test the permitted action, an undeclared action, a different source group, missing settings and another installed instance. Verify logged-out public data separately from private CRUD. The module, integration and application are independently versioned packages.
+Test one allowed action, an undeclared action that must fail, a missing binding and logged-out public output. A change to a provider, its profile or an Application context can require a new confirmation. Keep each package separately versioned.

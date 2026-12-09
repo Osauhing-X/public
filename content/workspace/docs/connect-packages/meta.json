@@ -1,22 +1,24 @@
 {
-  "docs_order": 105,
+  "docs_order": 13,
   "tags": [
     "workspace",
     "connect-packages"
   ],
   "sitemap": {
-    "lastmod": "2026-10-25",
+    "lastmod": "2026-12-09",
     "priority": 0.5,
     "changefreq": "monthly"
   },
   "seo": {
     "en": {
-      "title": "Connect modules, integrations and applications",
-      "description": "There are two distinct connections: a module requests an authorised integration action, or it contributes public content to an application. Neither connection should hand credentials to a browser."
+      "title": "Connect packages without sharing credentials",
+      "description": "Connect packages through explicit actions and scopes without sharing secrets or granting broad access."
     },
     "et": {
-      "title": "Moodulite, integratsioonide ja rakenduste ühendamine",
-      "description": "On kaks eri seost: moodul küsib lubatud integratsioonitoimingut või annab rakendusele avalikku sisu. Kumbki seos ei anna brauserile võtmeid."
-    }
-  }
+      "title": "Ühenda paketid ilma paroole jagamata",
+      "description": "Seo paketid kindlate toimingute ja ulatustega, kasutamata jagatud paroole ega vaikimisi kõiki õigusi."
+    },
+    "name": "Osaühing X"
+  },
+  "docs_section": "developer"
 }

@@ -1,33 +1,35 @@
 # Core’i seadistused, hooldus ja uuendused
 
-**System → Settings** haldab kohalikku administraatorit, paigalduse identiteeti, Getting Started nähtavust ja Core’i väljalaskeinfot. Ametliku kataloogi haldus asub **Integrations → Extaas Connect** all.
+Hommikune aruanne jäi saatmata. Kas põhjus on aegunud ühendus, peatatud ajastus või ebaõnnestunud töö? Vali vaade, mis näitab, mis juhtus, enne kui midagi uuesti käivitad.
 
-## Keskkond
+## Kust alustada?
 
-Deklareeritud võtmed määratakse pakettide tarbijatele. Salvestatud saladused on vaikimisi peidetud. **System → Environments** lehel avab võtme **Reveal** ainult selle võtme pärast kohaliku omaniku parooli kinnitamist. See ei ava teisi võtmeid ega gruppe. Rakenduse kaudu delegeeritud kasutajatel ligipääsu ei ole.
+| Mida tahad teha? | Kust vaadata? |
+| --- | --- |
+| Vaadata paigalduse seadeid ja väljalaskeinfot | **System → Settings** ja **System → Processes** |
+| Haldada Workspace’i kasutajaid ja ligipääse | **System → Users** (LDAP lisandmooduliga **Users and groups**) |
+| Vaadata või määrata paketi seadistust | Paketi **Settings**, **Configuration** või **Environment**, olenevalt paketi liigist |
+| Uurida ajastust või konkreetse töö tulemust | **Work → Cron** või **Jobs** |
+| Uurida Core’i või ühe rakenduse tõrget | **System → Processes** või paketi enda **Logs** |
 
-Üksik väärtus peidetakse 60 sekundi pärast või akna fookuse kaotamisel; vastuseid ei puhverdata. Grupi **Developer view** avamiseks hoia hiirt selle `<summary>` päisel 5 sekundit või hoia päist sõrmega 5 sekundit all. Klaviatuuriga hoia fookuses päisel Shift+Enter 5 sekundit all. See avab parooliküsimise; eraldi avamisnuppu päises ei ole. Varem lahkumine, sõrme vabastamine või kerimiseks liigutamine katkestab taimeri. Hoidmine ise väärtusi ei ava.
+## Kas keskkonnaväärtus on individuaalne või jagatud?
 
-Paroolikinnituse järel asendub ainult selle grupi tabel kohapeal `.env` tekstialaga, kust saab sisu kopeerida ja kuhu saab mitu võtit kleepida. Luba on serveris seotud täpselt selle grupi, sisselogimissessiooni ja avamiskorraga; see ei asenda teiste gruppide ega üksikute võtmete paroolikinnitust. **Table view · lock**, grupi sulgemine, lehelt lahkumine või akna fookuse kaotus lõpetab loa. Brauseri püsisalvestust ei kasutata ning serveri kaitsev ülempiir on 30 minutit.
+**System → Environments** eristab **Individual** ja **Group** vaateid. **Individual** näitab paigaldatud pakettide deklareeritud võtmeid. **Group** seob valitud võtmed ühe grupile kuuluva väärtusega. See on mõistlik näiteks siis, kui kaks rakendust kasutavad sama testteenust. Katse- ja tootmiskonto võtmeid ära samasse gruppi pane. Grupi eemaldamine taastab võtmete individuaalsed väärtused.
 
-Vorming on `KEY=value`; jutumärkides väärtused toetavad JSON-i paojadasid, näiteks `\n`. Muutujaid ega shellikäske ei käivitata. Vigane või korduv võti katkestab kogu hulgsalvestuse. Väljajäetud võtmed säilivad; tühi väärtus tühjendab selle võtme. Rakenduspõhised override-väärtused ei kuulu grupi ekspordi hulka. Salvestamine ei taaskäivita töötavaid rakendusi automaatselt. Environmenti vaade loeb ja muudab ainult Core’i salvestatud keskkonnaväärtusi; see ei loe ega kirjuta GitHubi.
+Samas lehes olev **Saved source settings** on eraldi allikaseadete vaade. Ühise nimega allikad või võtmed ei saa automaatselt üksteise väärtusi. Vaata enne muutmist, millist paketti, allikat ja ühendust see mõjutab. Töötavad rakendused ei käivitu väärtuse salvestamisel automaatselt uuesti.
 
-Grupi tekst ja salvestamata muudatused peidetakse ning puhastatakse akna fookuse kaotamisel. Ava väärtusi ainult usaldatud seadmes ja peida need enne ekraani jagamist. Teise masinasse kopeeritud `.env` sisu sisaldab saladusi: kasuta turvalist edastusviisi, ära lisa seda Giti ega vestlustesse. Paigaldatud tarbijata grupid märgitakse kasutamata; eemaldamine on eraldi toiming. Ära asenda krüptovõtit kergekäeliselt: olemasolevad krüptitud andmed võivad muutuda loetamatuks.
+**Reveal** on eraldi toiming: salvestatud väärtuse vaatamiseks kinnitab kohalik administraator parooli. Tavaredaktor ei kuva olemasolevat saladust. Ära jaga kuvatõmmist avatud väärtustega ega lisa keskkonnamuutujate faili Giti või vestlusse.
 
-Ametlik kataloog ja selle kontrollitud avalik GitHubi tarneallikas võivad olla allikate loendis ühel real. See ei liida nende võtmegruppe ega anna pakettidele ligipääsu teise allika saladustele. Ühenduse taaskasutamine nõuab teenusepakkuja selgesõnalist määramist; eri Supabase’i projektid peavad jääma lahku.
+## Kui taustatöö ei toimunud
 
-Rakenduse seadistused asuvad selle **Configuration** ja **Environment** vaates. Domeenid ja käivituslogid kuuluvad samuti rakendusele.
+1. **Cron** näitab ajastust ja viimast tulemust. Kontrolli, kas ajastus on peatatud, ühendus kinnitatud ja pakett valmis.
+2. **Jobs** näitab ootel, aktiivseid ja ebaõnnestunud töid. Uusi edukaid töid ei jäeta sinna ajalooks. Kui töö võis juba midagi saata või muuta, kontrolli tulemust enne kordamist.
+3. **Automations** ilmub vastava laiendusega ega ole sama mis Cron. Salvestatud töövoo võib käivitada käsitsi; ettevalmistatud, pausil sündmusetellimus ei registreeri webhook'i ega käivita samme. Piiratud **request-only** režiimis ei käivitu pakettide Cron-tööd ega eraldi rakenduseprotsessid.
 
-## Taustatöö
+## Kolm eri uuendust
 
-**Cron** näitab ajastusi ja viimaseid tulemusi. Kinnitatud käsitsi käivitamine ei muuda ajastust. Core peab lubama taustatööd, pakett peab olema valmis ja sama töö ei käivitu korraga kaks korda.
+- **Allika värskendamine** kontrollib hoidlat või muud pakiallikat. See ei asenda paigaldatud koopiat.
+- **Paketi uuendamine** vahetab välja valitud paigaldatud paketi versiooni. Vaata sõltuvusi ja kontrolli pärast uuendust üht päris toimingut.
+- **Core’i uuendamine** käib sinu juurutuskeskkonnas. Varunda esmalt püsivad andmed ja juurutusseadistus. Jäta käituskeskkonnale vähemalt 45 sekundit plaaniliseks lõpetamiseks: Core ootab jälgitavaid töid kuni 30 sekundit ja annab HTTP-ühendustele kuni viis sekundit. See ei taga pika töö lõpetamist.
 
-Need vaated kuuluvad **Work** gruppi: `/work/cron`, `/work/automations` ja `/work/jobs`. **Jobs** eristab aktiivseid, ootel ja ebaõnnestunud töid. Edukas töö kaob lõpetamisel; vead säilivad uurimiseks. Lehe avamine ei korda töid ega kustuta vigu. **System → Logs** (`/system/logs`) kuvab käivitussündmusi. Säilita diagnostikainfo enne eraldi kinnitatud puhastamist.
-
-Automations käivitab praegu salvestatud töövooge kasutaja algatusel. Paketi päästikukirjeldus ei tõenda ühendatud teenusesündmuste tellimust. Enne automaatsele käivitusele toetumist kontrolli sündmuse tegelikku allikat, õigusi ja edastusteed.
-
-## Ressursid ja uuendused
-
-Overview ja Storage eristavad failisüsteemi mahtu Core’i loogilisest failimahust. Rakenduse RAM näitab mõõdetud hallatavat protsessi, mitte väljamõeldud kõigi alamprotsesside kogumahtu. CPU ulatus ja puuduolevad mõõdikud on tähistatud.
-
-Core kontrollib väljalaskeid perioodiliselt. Docker-kujutist uuenda juurutushalduri kaudu pärast varundamist; Core ei ühenda Docker socket’it enda asendamiseks. Anna plaaniliseks lõpetamiseks vähemalt 45 sekundit: Core ootab jälgitavaid töid kuni 30 ja HTTP-ühendusi viis sekundit. Ajapiiri ületamine või serveri järsk seiskumine võib töö katkestada; kontrolli tulemust enne kordamist. Allika värskendamine ja paketi paigaldamine on eri toimingud.
+Dockeriga vaata uuendamise ja taastamise samme [paigaldusjuhendist](/et/docs/getting-started). Kui probleem on hoopis teenuse võtmes või õigustes, jätka [integratsioonide seadistamisega](/et/docs/integrations-guide).

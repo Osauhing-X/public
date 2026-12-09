@@ -1,12 +1,10 @@
-# Õpetus: loo esimene moodul
+# Loo oma esimene Workspace’i moodul
 
-Vaata [mooduli kohustuslikke ja valikulisi faile ning kaustu](/et/docs/package-structure). `api/` on valikuline moodulitevaheline andmeliides: selle kaudu saavad teised moodulid pärida sinu mooduli lubatud andmeid.
+Ehita midagi, mida saad kahe minutiga proovida: ühe paigalduse privaatne loendur. Vajuta **Add one**, laadi leht uuesti ning number peab alles olema. Paigalda teine koopia ja see peab algama nullist. Sama lugemise, kontrolli ja kirjutamise loogikaga saad hiljem arvestada näiteks töövahendite ülevaatusi või tööjärjekorra seisu, ilma et kasutajaliides pääseks andmefailidele otse ligi.
 
-Privaatne loendur näitab täielikku lugemise ja kirjutamise ringi väliste teenusteta. Igal paigaldatud moodulikoopial on eraldi loendur.
+## Kolm faili ja README
 
-## Failid
-
-Loo `modules/example-counter/`, lisa package.json sisuga `{"type":"module","private":true}` ja järgmised failid.
+Loo `modules/example-counter/` kausta `README.md`, `manifest.json`, `server/data.mjs` ja `ui/index.html`. Sõltuvusi ega välist teenust pole vaja. `.mjs` tõttu käsitleb Node’i käituskeskkond töötlejat ES-moodulina ning siin pole eraldi `package.json`-i vaja. Vaata ka [paketi struktuuri](/et/docs/package-structure).
 
 ### manifest.json
 
@@ -25,7 +23,7 @@ Loo `modules/example-counter/`, lisa package.json sisuga `{"type":"module","priv
   "ui": {
     "document": "ui/index.html",
     "data": {
-      "entry": "server/data.js",
+      "entry": "server/data.mjs",
       "export": "manage"
     }
   },
@@ -33,7 +31,7 @@ Loo `modules/example-counter/`, lisa package.json sisuga `{"type":"module","priv
 }
 ```
 
-### server/data.js
+### server/data.mjs
 
 ```js
 export function manage({ payload }) {
@@ -91,26 +89,16 @@ request('GET').then(result => { display(result); button.disabled = false; })
 </script></html>
 ```
 
-## Kuidas see töötab?
+## Kuidas päring kohale jõuab?
 
-Eraldatud päritoluga UI-kaader saadab vanemale workspace:request sõnumi. Core kontrollib kaadrit, kasutab autentitud CRUD-adapterit ja tagastab workspace:response vastuse. Ära päringuga Core’i otse sandbox’ist kasuta ega küsi administraatori küpsiseid.
+1. Kasutajaliides töötab eraldatud päritoluga iframe’is. See saadab ülemisele raamile tunnusega `workspace:request` sõnumi ja kontrollib, et vastav `workspace:response` tuli samalt raamilt. `*` on siin eraldatud päritoluga raami tõttu; see ei tähenda, et tohib aktsepteerida suvalist saatjat või sõnumisse saladusi lisada.
+2. Core kontrollib ligipääsu ning kutsub deklareeritud andmetöötlejat. Töötleja saab toimingu, sisendi ja paigalduse olemasoleva oleku. Sisendi sobivuse kontroll on paketi ülesanne. Brauser ei saa ligipääsu failisüsteemile ega administraatori küpsistele.
+3. Lugemine tagastab ainult `{result}`. Kirjutus võib tagastada `{state, result}` ning Core salvestab oleku revisjoni kontrollides. Aegunud kirjutuspäringu järel laadi vaade uuesti ja kontrolli tulemust enne kordamist.
 
-Andmefunktsioon saab payload.operation, payload.body ja payload.state väljad. Lugemine tagastab `{result}`; kirjutamine võib tagastada `{state,result}`. Core salvestab seisu optimistliku revisjonikontrolliga. Lugemine ei tohi tagastada muudetud state’i. Paketiseis ei anna üldist failisüsteemi kirjutamise õigust.
+## Veendu, et näide töötab
 
-Näide jätab nupu ebakindla salvestamistulemuse korral keelatuks. Laadi vaade uuesti, et kontrollida salvestatud seisu enne kordamist.
+- Paigalda pakett **Library → Modules** kaudu. Ava moodul, vajuta nuppu ning laadi leht uuesti.
+- Paigalda teine koopia ja veendu, et selle loendur on eraldi. Keelatud toiming ei tohi kumbagi väärtust muuta.
+- Proovi klaviatuuri ja kitsast vaadet. Core joondab eeldatud sisuala keskele, kuid paindlik paigutus jääb mooduli tööks. Kalender või töölaud võib teadlikult valida `ui.content_width: "full"`.
 
-## Kontrollimine
-
-1. Lisa hoidla või ZIP Storage’isse ja paigalda Example Counter.
-2. Ava: loendur algab nullist.
-3. Lisa üks, laadi uuesti ja kontrolli säilimist.
-4. Paigalda teine koopia ning kontrolli selle sõltumatust.
-5. Saada ühekordses testis tundmatu toiming: see peab ebaõnnestuma seisu muutmata.
-
-UI skriptid ja stiilid hoia iseseisvad. Teenusega ühendamiseks jätka [pakettide ühendamisega](/et/docs/connect-packages).
-
-## Kohanduv paigutus ja ühilduvus
-
-Piira tavalise vormi- või detaililehe laiust mooduli iframe’i sees stiiliga `width: min(100%, 1440px); margin: 0 auto; box-sizing: border-box;` ning kasuta kohanduvaid sisevahesid. Väikesel ekraanil peavad veerud koonduma ja vormiväljadel olema selged sildid. Kalender ja Kanban võivad teadlikult kasutada kogu laiust. Kontrolli nii telefonilaiust kui laia ekraani; iframe üksi ei tee paigutust kohanduvaks.
-
-Ühilduvus kirjeldab, millised paketid saavad koos töötada. See ei ole alammoodulite puu ega loo ise seost rakendusega või lubatud integratsiooniühendust. Erista nõutud sõltuvused valikulisest ühilduvusest.
+Edasi: [ühenda teine moodul või kasuta integratsiooni piiratud toimingut](/et/docs/connect-packages).

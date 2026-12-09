@@ -1,23 +1,25 @@
 {
-  "docs_order": 102,
+  "docs_order": 10,
   "tags": [
     "workspace",
     "development",
     "create-module"
   ],
   "sitemap": {
-    "lastmod": "2026-10-22",
+    "lastmod": "2026-12-09",
     "priority": 0.5,
     "changefreq": "monthly"
   },
   "seo": {
     "en": {
-      "title": "Tutorial: create your first module",
-      "description": "This private counter demonstrates the complete read/write loop without external services. It stores a separate count for each installed module instance."
+      "title": "Build your first Workspace module",
+      "description": "Build a small stateful example module and try its interface without an external service."
     },
     "et": {
-      "title": "Õpetus: loo esimene moodul",
-      "description": "Privaatne loendur näitab täielikku lugemise ja kirjutamise ringi väliste teenusteta. Igal paigaldatud moodulikoopial on eraldi loendur."
-    }
-  }
+      "title": "Loo oma esimene Workspace’i moodul",
+      "description": "Ehita väike olekut salvestav näidismoodul ja proovi selle kasutajaliidest ilma välise teenuseta."
+    },
+    "name": "Osaühing X"
+  },
+  "docs_section": "developer"
 }

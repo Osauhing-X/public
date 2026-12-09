@@ -1,12 +1,10 @@
-# Tutorial: create your first module
+# Build your first Workspace module
 
-See the [required and optional module files and directories](/en/docs/package-structure). Optional `api/` is a module-to-module data interface through which other modules can query the data your module explicitly exposes.
+Build something you can test in two minutes: a counter that belongs to one installation. Click **Add one**, reload, and the number should still be there. Install a second copy, and it should start at zero. The same read/validate/write pattern can later record equipment checks or queue totals, without giving a UI direct access to data files.
 
-This private counter demonstrates the complete read/write loop without external services. It stores a separate count for each installed module instance.
+## Three files and a README
 
-## Files
-
-Create `modules/example-counter/` with `package.json` containing `{"type":"module","private":true}`, then these files.
+Create `modules/example-counter/` with `README.md`, `manifest.json`, `server/data.mjs` and `ui/index.html`. No dependencies or external service are needed. The `.mjs` extension means the handler is an ES module; a separate `package.json` is not needed for this example. See [the package structure](/en/docs/package-structure) for when additional files are useful.
 
 ### manifest.json
 
@@ -25,7 +23,7 @@ Create `modules/example-counter/` with `package.json` containing `{"type":"modul
   "ui": {
     "document": "ui/index.html",
     "data": {
-      "entry": "server/data.js",
+      "entry": "server/data.mjs",
       "export": "manage"
     }
   },
@@ -33,7 +31,7 @@ Create `modules/example-counter/` with `package.json` containing `{"type":"modul
 }
 ```
 
-### server/data.js
+### server/data.mjs
 
 ```js
 export function manage({ payload }) {
@@ -91,26 +89,16 @@ request('GET').then(result => { display(result); button.disabled = false; })
 </script></html>
 ```
 
-## How it works
+## What travels across the bridge?
 
-The opaque-origin UI frame sends a workspace:request to its parent. Core validates the frame, calls its authenticated CRUD adapter and returns workspace:response. Do not fetch Core directly from the sandbox or ask for administrator cookies.
+1. The module UI runs in an opaque-origin iframe. It sends a `workspace:request` with an ID to its parent, and checks that the matching `workspace:response` came from that parent. `*` is used here because the sandbox has an opaque origin; it is not permission to accept any sender or include secrets.
+2. Core checks authorization, then calls the declared data handler. The handler gets the operation, validated-by-package input and the instance’s existing state. The browser does not receive filesystem access or administrator cookies.
+3. Reads return `{result}` only. Writes may return `{state, result}`; Core persists the instance’s state with a revision check. The handler must still validate allowed actions and values. If a write times out, reload and check the saved value before retrying instead of blindly submitting again.
 
-The data export receives payload.operation, payload.body and payload.state. A read returns `{result}`; a write can return `{state,result}`. Core persists state with optimistic revision checks. Returning state from a read is refused. Package state is not a general filesystem-write permission.
+## Check the result
 
-This example disables the button after an uncertain write result. Reload to confirm existing state before retrying.
+- Install the package through **Library → Modules**, open the module, click the button and reload.
+- Add a second copy and check that its number is independent. A rejected action must not change either count.
+- Test keyboard controls and a narrow viewport. Core centres the expected content mount; you are still responsible for responsive layout. A calendar or board can deliberately declare `ui.content_width: "full"`.
 
-## Verify
-
-1. Add the repository or ZIP in Storage and install Example Counter.
-2. Open it: the count starts at zero.
-3. Add one, reload, and verify the count persists.
-4. Install another copy and verify its count is independent.
-5. Send an unsupported action in a disposable test; it must fail without modifying state.
-
-Keep UI scripts and styles self-contained. For provider-backed operations continue with [connecting packages](/en/docs/connect-packages).
-
-## Responsive layout and compatibility
-
-Constrain ordinary form/detail pages inside the module frame with `width: min(100%, 1440px); margin: 0 auto; box-sizing: border-box;` and responsive padding. Make grids collapse on narrow screens and label form fields clearly. Calendar and Kanban may intentionally use the full available width. Test phone-sized and wide views; an iframe alone does not make a layout responsive.
-
-Compatibility describes which packages can work together. It is not a submodule tree and does not create an assignment or an authorised integration connection by itself. Explain required dependencies separately from optional compatibility.
+Next: [connect another module or use a scoped integration action](/en/docs/connect-packages).

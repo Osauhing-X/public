@@ -4,23 +4,24 @@
     "landing-page"
   ],
   "sitemap": {
-    "lastmod": "2026-10-22",
+    "lastmod": "2026-12-09",
     "priority": 0.5,
     "changefreq": "monthly"
   },
   "seo": {
     "en": {
-      "title": "Publish a Website application",
-      "description": "Publish a Website application with compatible content modules, deliberate domain routing and separate public-access checks. Core administration remains private.",
+      "title": "Publish the website, not Core administration",
+      "description": "Test your application locally, then publish only its hostname while keeping Core administration private.",
       "keywords": "Extaas Workspace landing page, tenant, business portal, contact form, booking, customer journey"
     },
     "et": {
-      "title": "Website-rakenduse avaldamine",
-      "description": "Avalda Website-rakendus sobivate sisumoodulite, teadliku domeenisuunamise ja eraldi avaliku ligipääsu kontrolliga. Core’i haldus jääb privaatseks.",
+      "title": "Avalda veebirakendus, mitte Core’i haldus",
+      "description": "Käivita rakendus esmalt kohalikult. Seo avalik hostinimi ainult rakendusega ja hoia Core’i haldus privaatne.",
       "keywords": "Extaas Workspace avaleht, tenant, ettevõtte portaal, kontaktivorm, broneerimine, klienditeekond"
     },
     "type": "website",
-    "name": "Extaas"
+    "name": "Osaühing X"
   },
-  "docs_order": 5
+  "docs_order": 6,
+  "docs_section": "workflows"
 }

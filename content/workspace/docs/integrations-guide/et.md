@@ -1,36 +1,29 @@
 # Integratsioonide seadistamine Workspace’is
 
-Integratsioon omab ühendust ja deklareeritud serveritoiminguid. Moodul ja rakendus küsivad lubatud toimingut; nad ei peaks saama teise integratsiooni toorvõtmeid.
+Alusta ühest kontrollitavast toimingust. Kui kontor tahab näha e-poe tellimuse seisu, on esimene proov ühe testtellimuse lugemine. Kirjade saatmine, tellimuste muutmine ja avalik kliendivaade võivad tulla hiljem eraldi otsustena.
 
-## Seadistamise järjekord
+## Seadista ühendus ühele proovile
 
-1. Loe tarbiva paketi manifesti sõltuvusi.
-2. Paigalda vastav integratsioon usaldatud allikast.
-3. Täida nõutud väärtused selle paneelis või määratud Environment-grupis.
-4. Luba integratsioon ja kontrolli valmisolekut.
-5. Testi ohutut toimingut ning vaata tulemust ja logisid.
-6. Alles siis luba avalik töövoog.
+1. **Vaata tarbija nõudeid.** Ava mooduli või rakenduse **Requirements** või manifest. Tee kindlaks integratsiooni ID, vajalikud toimingud ning see, kas ühendus on nõutav või valikuline.
+2. **Leia õige pakett.** Vali usaldatud allikas ja kontrolli paigaldatud integratsiooni enda juhendit. Teenuse nimi üksi ei taga, et see koopia teeb sinu töö jaoks vajaliku päringu.
+3. **Määra vajalikud seaded.** Kasuta paketi **Environment** või **Configuration** vaadet. Vali võimalusel eraldi testkonto ja ainult proovi jaoks vajalikud õigused. Kui pakett toetab juba seadistatud ühendusprofiili, vali see kinnitusega võtmeid uuesti jagamata.
+4. **Luba ja seo.** Kontrolli integratsiooni valmisolekut. Kui tarbija nõuab eraldi valikut, vali selle seadetes sobiv paigaldatud teenuseühendus ja vajadusel konkreetne profiil.
+5. **Proovi tarbija enda vaatest.** Loe ohutu näidiskirje ja võrdle vastust algallikaga. Kui seal on õige tulemus, kontrolli, et mööduva vea või puuduva kirje puhul ei näidataks kliendile vana infot värskena. Alles siis katseta päris töövoogu.
 
-## Ühendused
+## Millist ühendust on vaja?
 
-| Integratsioon | Otstarve |
+| Vajadus | Mida kontrollida? |
 | --- | --- |
-| GitHub | Pakettide allikad ja piiratud hoidlatöö |
-| Cloudflare | Core’i külge ühendatud Tunnel-connector; avalikud hostinimed seadistatakse Cloudflare’is |
-| Reverse Proxy | Lubatud teekonnad seadistatud proksi kaudu |
-| Supabase | Paketi järgi valikuline või nõutud väline andme-, konto- või failikiht |
-| Resend | Selgelt kinnitatud kirjade saatmine ja kontaktitoimingud |
-| Stripe | Piiratud kataloog, makselingid ja maksete kooskõlastamine |
-| Discord / Trello | Paigaldatud paketi deklareeritud toimingud |
+| Tuua Workspace’i pakette GitHubist | Vali õige hoidla ja haru. Privaatse hoidla puhul kontrolli kirjutamisõigust andmata, kas lugemiseks vajalik ligipääs on olemas. |
+| Tuua oma domeenilt liiklus kindlasse rakendusse | Cloudflare’i tunneliühendus või seadistatud pöördproksi on liikluse tee, mitte luba Core’i haldus avalikuks teha. Vaata [veebilehe avaldamise juhendit](/et/docs/landing-page). |
+| Kasutada andmebaasi, kirjasaatjat või muud välist API-t | Loe paigaldatud paketi lepingut. Supabase, Resend, Stripe või mõni muu teenus vajab sobivat paketti ja sinu enda teenusekontot; see ei ole üldine Core’i paigaldusnõue. |
 
-OpenAI ei kuulu praegusesse avalikku integratsioonikomplekti. Varasema AI-koostaja juhend ei kehti praeguse Core’i paigalduse puhul.
+## Kui ühendus ei tööta
 
-## Keskkonnad ja allikagrupid
+- **Pakett on paigaldatud, aga pole valmis:** kontrolli nõutud võtmeid, paketi olekut ning täpset ühendust ja profiili. Salvestatud varjatud väärtus ei ole tühi.
+- **Test töötab, aga mooduli päring mitte:** kontrolli tarbija deklareeritud toimingut, pakettide allikapiiri ja seda, kas tarbijal on ühendus kinnitatud. Integratsiooni vaates töötav test ei anna teisele paketile ligipääsu.
+- **Päring ja tulemus erinevad:** vaata paketi logi ning võrdle testkirjet algteenusega. Lugemistest ei tõenda, et kiri saadeti või makse töödeldi. Muutva toimingu puhul selgita enne kordamist välja, kas esimene katse võis juba õnnestuda.
 
-Väärtused on grupeeritud kontrollitud allikaomaniku järgi. Võti antakse edasi ainult deklareerimise ja määramise järel. Tavapärane pakettidevaheline kutse vajab sama allikagruppi ning lubatud toiminguõigusi. Teise allika sama nimega integratsioon pole automaatselt samaväärne.
+Ära lisa võtmeid, tokeneid ega webhook'i saladusi avalikku lehte, aadressiribale, Giti ega kuvatõmmisele. Core töötab sinu keskkonnas; kasutatava teenuse kontot, õigusi ja kasutusmahtu haldad sina.
 
-Allika eemaldamine säilitab paigaldatud koopiad. Tarbijata keskkonnaväärtused märgitakse kasutamata ja säilivad kuni eraldi eemaldamiseni.
-
-Ära pane service-role võtmeid, tokeneid ega webhook-saladusi avalikku lehte, URL-i või kuvatõmmisesse. Ühenduse test ja päris saatmise/makse kontroll on eri asjad.
-
-[Järgmine: avalikud rakendused](/et/docs/landing-page)
+[Integratsioonide viide](/et/docs/integrations) selgitab ID-de ja profiilide erinevust. [Pakettide ühendamise juhend](/et/docs/connect-packages) sobib järgmise sammuna.

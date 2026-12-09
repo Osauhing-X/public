@@ -4,23 +4,24 @@
     "modules"
   ],
   "sitemap": {
-    "lastmod": "2026-10-12",
+    "lastmod": "2026-12-09",
     "priority": 0.5,
     "changefreq": "monthly"
   },
   "seo": {
     "et": {
-      "title": "Moodulite viide",
-      "description": "Workspace’i moodul on Core’i kaudu paigaldatav töövahend. Igal paigaldatud eksemplaril on oma seadistus ja andmed. Moodul võib pakkuda privaatset vaadet, avalikku sisu ühilduvale rakendusele või mõlemat.",
+      "title": "Moodulid: töövahend sinu Workspace’is",
+      "description": "Vali kindla töö jaoks sobiv moodul. Vaata, kuidas moodul paigaldada, avada ja prooviga kontrollida.",
       "keywords": "Extaas Workspace, moodulid, CRM, broneerimine, rent, vormid, ettevõtte portaal"
     },
     "en": {
-      "title": "Module reference",
-      "description": "A Workspace module is a tool you install through Core. Each installed instance has its own settings and data. A module can provide a private interface, public content for a compatible application, or both.",
+      "title": "Modules: a tool inside your Workspace",
+      "description": "Choose a module for a specific job, install it and verify it with a real test.",
       "keywords": "Extaas Workspace, modules, CRM, booking, rental, forms, business portal"
     },
     "type": "website",
-    "name": "Extaas"
+    "name": "Osaühing X"
   },
-  "docs_order": 16
+  "docs_order": 4,
+  "docs_section": "fundamentals"
 }
