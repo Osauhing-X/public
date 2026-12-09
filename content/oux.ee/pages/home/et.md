@@ -270,7 +270,7 @@ section.oux-home-7bd9kr {
     width:102%;
     height:var(--transition-height);
     pointer-events:none;
-    background:var(--previous);
+    background:var(--x_body_background);
     transform:translateZ(0);
   }
 }
@@ -292,15 +292,16 @@ section.oux-home-7bd9kr {
 
 .statement.oux-home-7bd9kr {
   --transition-height:clamp(82px,7vw,118px);
-  --previous:#050505;
-  background:#f6f6f3;
-  color:#111;
+  --home-about-copy:color-mix(in oklab,var(--oux-text) 83%,var(--x_body_background));
+  --home-about-muted:color-mix(in oklab,var(--oux-text) 73%,var(--x_body_background));
+  --home-about-line:color-mix(in oklab,var(--oux-text) 22%,var(--x_body_background));
+  color:var(--oux-text);
 
   &::before {
     clip-path:polygon(0 0,100% 0,100% 32%,87% 22%,72% 68%,48% 42%,29% 84%,11% 35%,0 58%);
   }
 
-  :is(.eyebrow:where(.oux-home-7bd9kr),h2:where(.oux-home-7bd9kr)) { color:#111 }
+  :is(.eyebrow:where(.oux-home-7bd9kr),h2:where(.oux-home-7bd9kr)) { color:var(--oux-text) }
 
   h2:where(.oux-home-7bd9kr) {
     margin:0;
@@ -328,15 +329,15 @@ section.oux-home-7bd9kr {
   p:where(.oux-home-7bd9kr) {
     max-width:780px;
     margin:0;
-    color:#444;
+    color:var(--home-about-copy);
     font-size:clamp(17px,1.45vw,20px);
     line-height:1.55;
   }
 
   .about-secondary:where(.oux-home-7bd9kr) {
     padding-top:20px;
-    border-top:1px solid #ccc;
-    color:#666;
+    border-top:1px solid var(--home-about-line);
+    color:var(--home-about-muted);
   }
 }
 
@@ -351,13 +352,13 @@ section.oux-home-7bd9kr {
     width:min(100%,340px);
     aspect-ratio:1;
     margin:0;
-    background:#ecebe7;
+    background:color-mix(in oklab,var(--x_body_background) 93%,var(--oux-text));
 
     &::after {
       content:'';
       position:absolute;
       inset:0;
-      border:1px solid #00000018;
+      border:1px solid color-mix(in oklab,var(--oux-text) 15%,transparent);
       pointer-events:none;
     }
   }
@@ -604,7 +605,7 @@ section.oux-home-1mj283u {
     width:102%;
     height:var(--transition-height);
     pointer-events:none;
-    background:var(--previous);
+    background:var(--x_body_background);
     transform:translateZ(0);
   }
 }
@@ -626,15 +627,15 @@ section.oux-home-1mj283u {
 
 .ecosystem.oux-home-1mj283u {
   --transition-height:clamp(72px,6vw,102px);
-  --previous:#070707;
-  background:#e9e9e5;
-  color:#111;
+  --home-extaas-copy:color-mix(in oklab,var(--oux-text) 78%,var(--x_body_background));
+  --home-extaas-line:color-mix(in oklab,var(--oux-text) 31%,var(--x_body_background));
+  color:var(--oux-text);
 
   &::before {
     clip-path:polygon(0 0,100% 0,100% 24%,91% 58%,73% 36%,57% 78%,34% 48%,19% 70%,0 30%);
   }
 
-  :is(.eyebrow:where(.oux-home-1mj283u),h2:where(.oux-home-1mj283u),h3:where(.oux-home-1mj283u)) { color:#111 }
+  :is(.eyebrow:where(.oux-home-1mj283u),h2:where(.oux-home-1mj283u),h3:where(.oux-home-1mj283u)) { color:var(--oux-text) }
 
   :is(h2:where(.oux-home-1mj283u),h3:where(.oux-home-1mj283u)) { font-family:modern_sans }
 
@@ -659,15 +660,15 @@ section.oux-home-1mj283u {
 .ecosystem-intro.oux-home-1mj283u {
   >p:where(.oux-home-1mj283u):not(.eyebrow) {
     max-width:590px;
-    color:#555;
+    color:var(--home-extaas-copy);
     font-size:20px;
     line-height:1.6;
   }
 
   >.ecosystem-button:where(.oux-home-1mj283u) {
     margin-top:24px;
-    --oux-color: var(--oux-black);
-    --oux-color-ink: var(--oux-white);
+    --oux-color: var(--oux-text);
+    --oux-color-ink: var(--oux-field-surface);
     --c_override: var(--oux-color-ink);
   }
 }
@@ -678,18 +679,18 @@ section.oux-home-1mj283u {
     justify-content:space-between;
     align-items:center;
     padding:25px 4px;
-    border-top:1px solid #aaa;
-    color:#111;
+    border-top:1px solid var(--home-extaas-line);
+    color:var(--oux-text);
     text-decoration:none;
 
-    &:last-child { border-bottom:1px solid #aaa }
+    &:last-child { border-bottom:1px solid var(--home-extaas-line) }
   }
 
   h3:where(.oux-home-1mj283u) { margin:0 0 6px }
 
   p:where(.oux-home-1mj283u) {
     margin:0;
-    color:#555;
+    color:var(--home-extaas-copy);
     line-height:1.5;
   }
 
