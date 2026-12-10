@@ -50,7 +50,7 @@
 
 /* 3. Vormid ja nupud. Natiivne button saab stiili ilma klassita.
    Lingile vali a._button ainult siis, kui see peab välja nägema nupuna.
-   _black, _white, _outline, _color ja _active on elemendi variandid, mitte wrapperid.
+   _black, _white, _outline ja _color on elemendi variandid, mitte wrapperid.
    data-cvi-component jätab komponendi kohalikud natiivsed väljad rahule. */
 :where(button,a[href]._button,select,textarea,input:not([type]),input:is(
   [type="text"],[type="search"],[type="email"],[type="password"],[type="tel"],
@@ -82,8 +82,9 @@
     background: var(--oux-button-hover-fill,var(--oux-button-fill));
     box-shadow: inset 0 0 0 1px currentColor;
   }
-  /* Püsiv valik, erinevalt vajutuse ajal kehtivast :active olekust. */
-  &:is(._active,[aria-pressed="true"],[aria-current="page"]) {
+  /* Vajutus ja semantiliselt märgitud valik ei vaja abiklassi. */
+  &:active:not(:disabled,[aria-disabled="true"]),
+  &:is([aria-pressed="true"],[aria-current="page"]) {
     border-color: currentColor;
     box-shadow: inset 0 0 0 1px currentColor;
     text-decoration: underline;
