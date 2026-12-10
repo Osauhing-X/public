@@ -122,8 +122,8 @@ article:has(> .oux-company) {
 <h2 id="identity-title">Värvipalett</h2>
 <ul class="palette" role="list">
 <li><span class="swatch swatch-brand" aria-hidden="true"></span><span class="swatch-caption"><strong>Bränd</strong><code>#da3</code></span></li>
-<li><span class="swatch oux-rainbow" aria-hidden="true"></span><span class="swatch-caption"><strong>Eripuhkudeks</strong><span>Vikerkaar</span></span></li>
 <li><span class="swatch swatch-foundation" aria-hidden="true"></span><span class="swatch-caption"><strong>Vundament</strong><code aria-hidden="true">#FFF ↔ #000</code><span class="sr">Halltoonid valgest mustani</span></span></li>
+<li><span class="swatch oux-rainbow" aria-hidden="true"></span><span class="swatch-caption"><strong>Eripuhkudeks</strong><span>Vikerkaar</span></span></li>
 </ul>
 <label class="palette-pause"><input type="checkbox">Peata animatsioonid</label>
 </section>

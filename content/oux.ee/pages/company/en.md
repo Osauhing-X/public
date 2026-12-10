@@ -122,8 +122,8 @@ article:has(> .oux-company) {
 <h2 id="identity-title">Colour palette</h2>
 <ul class="palette" role="list">
 <li><span class="swatch swatch-brand" aria-hidden="true"></span><span class="swatch-caption"><strong>Brand</strong><code>#da3</code></span></li>
-<li><span class="swatch oux-rainbow" aria-hidden="true"></span><span class="swatch-caption"><strong>Special occasions</strong><span>Rainbow</span></span></li>
 <li><span class="swatch swatch-foundation" aria-hidden="true"></span><span class="swatch-caption"><strong>Foundation</strong><code aria-hidden="true">#FFF ↔ #000</code><span class="sr">Grayscale from white to black</span></span></li>
+<li><span class="swatch oux-rainbow" aria-hidden="true"></span><span class="swatch-caption"><strong>Special occasions</strong><span>Rainbow</span></span></li>
 </ul>
 <label class="palette-pause"><input type="checkbox">Pause animations</label>
 </section>
