@@ -24,10 +24,6 @@
   --oux-ink: color-mix(in oklab,#fff 14.96%,#000);
   --oux-dark-gray: color-mix(in oklab,#fff 22.64%,#000);
 
-  /* Ühilduvus olemasolevate vaadetega; uusi rolle eelista nendele nimedele. */
-  --oux-warm-white: var(--oux-off-white);
-  --oux-gold: var(--oux-brand);
-
   --dark-light: light-dark(#000,#fff);
   --light-dark: light-dark(#fff,#000);
   /* 50/50 segu on sama ka siis, kui värvide järjekord vahetub. */
@@ -189,7 +185,7 @@ input[type="color"] {
 .oux-rainbow { background-color: var(--oux-rainbow-frame); }
 .oux-rainbow,.rainbow { animation: oux-rainbow 8s steps(24,end) infinite; }
 @keyframes oux-rainbow {
-  0%,100% { --oux-rainbow-frame: var(--oux-gold); }
+  0%,100% { --oux-rainbow-frame: var(--oux-brand); }
   20% { --oux-rainbow-frame: var(--oux-rainbow-green); }
   40% { --oux-rainbow-frame: var(--oux-rainbow-cyan); }
   60% { --oux-rainbow-frame: var(--oux-rainbow-blue); }
