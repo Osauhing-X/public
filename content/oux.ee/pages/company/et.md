@@ -69,8 +69,7 @@ article > .oux-company :is(h1, h2){--c_override: var(--reverse);}
 .oux-company .swatch.oux-rainbow{background:var(--oux-rainbow-frame,var(--oux-brand,#da3));animation-delay:-2s}
 @property --oux-company-black-share{syntax:"<integer>";inherits:false;initial-value:0}
 @keyframes oux-company-neutral-scale{from{--oux-company-black-share:0}to{--oux-company-black-share:100}}
-.oux-company .swatch-foundation{--oux-company-black-share:0;background:#fff;background:color-mix(in oklab,#000 calc(var(--oux-company-black-share) * 1%),#fff);counter-reset:oux-company-black var(--oux-company-black-share);animation:oux-company-neutral-scale 4s steps(100,end) infinite alternate}
-.oux-company .swatch-foundation::after{content:counter(oux-company-black) "%";min-inline-size:4ch;padding:1px 5px;border-radius:4px;text-align:center;background:#000;color:#fff;font-size:.8rem;font-variant-numeric:tabular-nums}
+.oux-company .swatch-foundation{--oux-company-black-share:0;background:#fff;background:color-mix(in oklab,#000 calc(var(--oux-company-black-share) * 1%),#fff);animation:oux-company-neutral-scale 4s steps(100,end) infinite alternate}
 .oux-company .palette code{font-size:.73rem;color:var(--oux-company-muted)}
 .oux-company .palette-pause{display:inline-flex;align-items:center;gap:7px;min-height:28px;margin-top:8px;color:var(--oux-company-muted);font-size:.77rem;cursor:pointer}
 .oux-company .palette-pause input{margin:0}
@@ -124,7 +123,7 @@ article:has(> .oux-company) {
 <ul class="palette" role="list">
 <li><span class="swatch swatch-brand" aria-hidden="true"></span><span class="swatch-caption"><strong>Bränd</strong><code>#da3</code></span></li>
 <li><span class="swatch oux-rainbow" aria-hidden="true"></span><span class="swatch-caption"><strong>Eripuhkudeks</strong><span>Vikerkaar</span></span></li>
-<li><span class="swatch swatch-foundation" aria-hidden="true"></span><span class="swatch-caption"><strong>Vundament</strong><code aria-hidden="true">#FFF ↔ #000</code><span class="sr">Must ja valge, 0% kuni 100% musta</span></span></li>
+<li><span class="swatch swatch-foundation" aria-hidden="true"></span><span class="swatch-caption"><strong>Vundament</strong><code aria-hidden="true">#FFF ↔ #000</code><span class="sr">Halltoonid valgest mustani</span></span></li>
 </ul>
 <label class="palette-pause"><input type="checkbox">Peata animatsioonid</label>
 </section>
