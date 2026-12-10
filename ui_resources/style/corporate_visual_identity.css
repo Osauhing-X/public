@@ -10,11 +10,6 @@
  * kuuluvad komponendi või konkreetse vaate faili.
  */
 
-/* 1. Põhipalett: valge #fff, must #000 ja brändikuld #da3.
-   Neutraalsed toonid tuletatakse valgest ja mustast OKLabis.
-   Heledam: color-mix(in oklab, var(--oux-brand) 50%, #fff)
-   Tumedam: color-mix(in oklab, var(--oux-brand) 50%, #000)
-   Värvi arengu muutujad määravad pinna või teksti mõlemas teemas. */
 :root {
   /* --- --- Värv --- --- */
   --oux-brand: #da3;
