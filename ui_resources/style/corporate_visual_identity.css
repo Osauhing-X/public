@@ -25,19 +25,22 @@
   /* Aktsenttausta tekst ja ikoonid */
   --oux-accent-ink: var(--oux-rainbow-ink,var(--oux-override-ink,#000));
 
+  --same: light-dark(#fff, #000);
+  --reverse: light-dark(#000, #fff);
+
   /* --- --- Värvi areng --- --- */
   /* Lehe taust: html */
-  --oux-page: color-mix(in oklab,light-dark(#fff,#000) 98.51%,light-dark(#000,#fff));
+  --oux-page: color-mix(in oklab, var(--same) 98.51%, var(--reverse));
   /* Hüpikpaneelide taust: dialog, [popover] */
-  --oux-panel-surface: color-mix(in oklab,light-dark(#fff,#000) 85.04%,light-dark(#000,#fff));
+  --oux-panel-surface: color-mix(in oklab, var(--same) 85.04%, var(--reverse));
   /* Vormiväljade taust: input, select, textarea */
-  --oux-field-surface: color-mix(in oklab,light-dark(#fff,#000) 77.36%,light-dark(#000,#fff));
+  --oux-field-surface: color-mix(in oklab, var(--same) 77.36%, var(--reverse));
   /* Abitekst: small, samp */
-  --oux-muted-text: color-mix(in oklab,light-dark(#000,#fff) 62%,light-dark(#fff,#000));
+  --oux-muted-text: color-mix(in oklab, var(--reverse) 62%, var(--same));
   /* Lõigud: p */
-  --oux-paragraph-text: color-mix(in oklab,light-dark(#000,#fff) 75%,light-dark(#fff,#000));
+  --oux-paragraph-text: color-mix(in oklab, var(--reverse) 75%, var(--same));
   /* Põhitekst, pealkirjad ja vormiväljade tekst */
-  --oux-text: light-dark(#000,#fff);
+  --oux-text: var(--reverse);
 
   /* --- --- Muu --- --- */
   color-scheme: light dark;
@@ -93,14 +96,14 @@
 }
 
 :where(button,a[href]._button,input:is([type="button"],[type="submit"],[type="reset"])):not(:where([data-cvi-component] *)) {
-  --oux-button-fill: var(--oux-color,light-dark(#000,#fff));
+  --oux-button-fill: var(--oux-color,var(--reverse));
   appearance: none;
   display: inline-flex; align-items: center; justify-content: center; gap: 6px;
   min-inline-size: var(--oux-control-height);
   padding: 0 10px;
   border: 1px solid var(--oux-button-border,transparent);
   background: var(--oux-button-fill);
-  color: var(--oux-color-ink,light-dark(#fff,#000));
+  color: var(--oux-color-ink,var(--same));
   text-decoration: none; cursor: pointer;
   white-space: nowrap;
   &:hover:not(:disabled,[aria-disabled="true"]) {
