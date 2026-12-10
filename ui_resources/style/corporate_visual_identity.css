@@ -29,15 +29,24 @@
   --oux-warm-white: var(--oux-off-white);
   --oux-gold: var(--oux-brand);
 
-  --oux-base: light-dark(var(--oux-white),var(--oux-black));
-  --oux-contrast: light-dark(var(--oux-black),var(--oux-white));
+  --dark-light: light-dark(var(--oux-black),var(--oux-white));
+  --light-dark: light-dark(var(--oux-white),var(--oux-black));
+  /* 50/50 segu on sama ka siis, kui värvide järjekord vahetub. */
+  --dark-light-50: color-mix(in oklab,var(--dark-light) 50%,var(--light-dark));
+  --light-dark-50: var(--dark-light-50);
+  --oux-base: var(--light-dark);
+  --oux-contrast: var(--dark-light);
   --oux-page: light-dark(var(--oux-light-gray),var(--oux-ink));
   --oux-field-surface: light-dark(var(--oux-base),var(--oux-ink));
   --oux-text: light-dark(var(--oux-ink),var(--oux-contrast));
 
   /* Rakendus määrab --oux-override-color ja soovi korral selle tekstivärvi
      --oux-override-ink juurelemendil. Vikerkaar ei kirjuta eelistust üle. */
-  --oux-accent: var(--oux-rainbow-color,var(--oux-override-color,var(--oux-brand)));
+  --accent: var(--oux-rainbow-color,var(--oux-override-color,var(--oux-brand)));
+  --accent_d50: color-mix(in oklab,var(--accent) 50%,var(--oux-black));
+  --accent_l50: color-mix(in oklab,var(--accent) 50%,var(--oux-white));
+  --accent_t50: color-mix(in oklab,var(--accent) 50%,transparent);
+  --oux-accent: var(--accent);
   --oux-accent-ink: var(--oux-rainbow-ink,var(--oux-override-ink,var(--oux-black)));
   --oux-control-height: 30px;
   --oux-control-font: 650 var(--oux-control-font-size,12px)/1 system-ui,sans-serif;
