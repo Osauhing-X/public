@@ -60,26 +60,29 @@ article > .oux-company :is(h1, h2){--c_override: var(--reverse);}
 .oux-company .network-groups > section > div.masonry > .card > div{min-inline-size:0}
 .oux-company .network-groups > section > div.masonry > .connection-body{display:flow-root}
 .oux-company .connection-body{background:linear-gradient(125deg,light-dark(color-mix(in srgb, var(--oux-white), var(--oux-gold) 10%), color-mix(in srgb, var(--oux-ink), var(--oux-gold) 10%)),var(--oux-company-panel) 85%);overflow-wrap:anywhere}
-.oux-company .brand-guide h2{margin-top:.22em}
-.oux-company .brand-row{margin-top:clamp(17px,2.4vw,27px)}
-.oux-company .brand-row h3{margin-bottom:10px}
-.oux-company .brand-guide{--brand-card-min:160px;--brand-gap:10px;}
-.oux-company .brand-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,var(--brand-card-min)),1fr));gap:var(--brand-gap)}
-.oux-company .brand-grid figure,.oux-company .palette li{margin:0;min-width:0;border:1px solid var(--oux-company-line);border-radius:11px;overflow:hidden;background:var(--oux-company-panel)}
-.oux-company .brand-grid figcaption,.oux-company .swatch-caption{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:2px 6px;padding:8px 11px;color:var(--oux-text);font-size:.77rem;line-height:1.4}
-.oux-company .palette{list-style:none;padding:0;margin:0}
-.oux-company .swatch{display:block;min-height:clamp(42px,6vw,75px);background:var(--oux-company-swatch);border-bottom:1px solid var(--oux-company-line)}
-.oux-company .base-palette,.oux-company .mix-palette{grid-template-columns:repeat(3,minmax(0,1fr))}
-.oux-company .mix-palette .swatch{display:grid;place-items:center;background:color-mix(in oklab,light-dark(#fff,#000) var(--oux-company-mix),light-dark(#000,#fff));color:light-dark(var(--oux-black),var(--oux-white));font-size:clamp(1rem,3vw,1.8rem)}
-@container oux-company (max-width:480px){.oux-company .base-palette{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.oux-company .swatch.oux-rainbow{background:var(--oux-rainbow-frame,var(--oux-gold))}
+.oux-company .brand-guide h2{margin:0 0 12px}
+.oux-company .palette{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:0}
+.oux-company .palette li{margin:0;min-width:0;border:1px solid var(--oux-company-line);border-radius:11px;overflow:hidden;background:var(--oux-company-panel)}
+.oux-company .swatch-caption{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:2px 6px;padding:8px 11px;color:var(--oux-text);font-size:.77rem;line-height:1.4}
+.oux-company .swatch{display:grid;place-items:center;min-height:clamp(54px,8vw,95px);border-bottom:1px solid var(--oux-company-line)}
+.oux-company .swatch-brand{background:var(--oux-brand,#da3)}
+.oux-company .swatch.oux-rainbow{background:var(--oux-rainbow-frame,var(--oux-brand,#da3));animation-delay:-2s}
+@property --oux-company-black-share{syntax:"<integer>";inherits:false;initial-value:0}
+@keyframes oux-company-neutral-scale{from{--oux-company-black-share:0}to{--oux-company-black-share:100}}
+.oux-company .swatch-foundation{--oux-company-black-share:0;background:#fff;background:color-mix(in oklab,#000 calc(var(--oux-company-black-share) * 1%),#fff);counter-reset:oux-company-black var(--oux-company-black-share);animation:oux-company-neutral-scale 4s steps(100,end) infinite alternate}
+.oux-company .swatch-foundation::after{content:counter(oux-company-black) "%";min-inline-size:4ch;padding:1px 5px;border-radius:4px;text-align:center;background:#000;color:#fff;font-size:.8rem;font-variant-numeric:tabular-nums}
 .oux-company .palette code{font-size:.73rem;color:var(--oux-company-muted)}
-@container oux-company (max-width:480px){.oux-company .brand-guide{--brand-gap:5px}.oux-company .brand-grid figcaption,.oux-company .swatch-caption{padding-inline:6px}.oux-company .palette code{font-size:.67rem}}
+.oux-company .palette-pause{display:inline-flex;align-items:center;gap:7px;min-height:28px;margin-top:8px;color:var(--oux-company-muted);font-size:.77rem;cursor:pointer}
+.oux-company .palette-pause input{margin:0}
+.oux-company .brand-guide:has(.palette-pause input:checked) .swatch{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce),(forced-colors:active){.oux-company .brand-guide .swatch{animation:none}.oux-company .brand-guide .swatch.oux-rainbow{background:linear-gradient(100deg,#da3,#45fe57,#00fffb,#6eadff,#ff6ecf)}.oux-company .palette-pause{display:none}}
+:root[data-a11y-motion] .oux-company .brand-guide .swatch{animation:none}
+:root[data-a11y-motion] .oux-company .brand-guide .swatch.oux-rainbow{background:linear-gradient(100deg,#da3,#45fe57,#00fffb,#6eadff,#ff6ecf)}
+:root[data-a11y-motion] .oux-company .palette-pause{display:none}
+@container oux-company (max-width:480px){.oux-company .palette{gap:5px}.oux-company .swatch-caption{padding-inline:6px;overflow-wrap:anywhere}.oux-company .palette code{font-size:.67rem}}
 .oux-company .direction-copy>h3{margin:0 0 6px}
 .oux-company .direction-copy>p+h3{margin-top:16px}
 .oux-company .network-groups > section > div.masonry h4{margin:0;font-size:clamp(1rem,2.4vw,1.34rem);letter-spacing:-.035em;line-height:1.18}
-.oux-company .special-palette{max-width:min(100%,max(calc(var(--brand-card-min) * 2 + var(--brand-gap)),calc((100% - var(--brand-gap)) * 2 / 3)))}
-.oux-company .brand-intro{margin-top:8px;max-width:67ch;color:var(--oux-company-muted);font-size:.95rem;text-wrap:pretty}
 article:has(> .oux-company) {
  color-scheme:dark;
  isolation:isolate;position:relative;overflow:hidden;
@@ -88,7 +91,6 @@ article:has(> .oux-company) {
 }
 .oux-company :is(h1,h2,h3,h4,p,figure,ul){max-width:100%}
 .oux-company .intro{max-width:49ch;margin-inline:auto}
-.oux-company .brand-intro{max-width:67ch}
 .oux-company .arrow-link{color:var(--oux-company-accent)}
 .oux-company .palette li{list-style:none;padding:0}
 </style>
@@ -118,31 +120,13 @@ article:has(> .oux-company) {
 </div>
 </section>
 <section class="block brand-guide" aria-labelledby="identity-title">
-<span class="eyebrow">Corporate Visual Identity</span>
-<h2 id="identity-title">Bränd</h2>
-<p class="brand-intro">Osaühing X-i visuaalne stiil ühes kohas. Tõsine, aga mitte liiga tõsine.</p>
-<div class="brand-row">
-<h3>Värv</h3>
-<ul class="brand-grid palette base-palette" aria-label="Põhivärvid">
-<li><span class="swatch" style="--oux-company-swatch:var(--oux-black)" aria-hidden="true"></span><span class="swatch-caption"><strong>Must</strong><code>#000</code></span></li>
-<li><span class="swatch" style="--oux-company-swatch:var(--oux-white)" aria-hidden="true"></span><span class="swatch-caption"><strong>Valge</strong><code>#FFF</code></span></li>
+<h2 id="identity-title">Värvipalett</h2>
+<ul class="palette" role="list">
+<li><span class="swatch swatch-brand" aria-hidden="true"></span><span class="swatch-caption"><strong>Bränd</strong><code>#da3</code></span></li>
+<li><span class="swatch oux-rainbow" aria-hidden="true"></span><span class="swatch-caption"><strong>Eripuhkudeks</strong><span>Vikerkaar</span></span></li>
+<li><span class="swatch swatch-foundation" aria-hidden="true"></span><span class="swatch-caption"><strong>Vundament</strong><code aria-hidden="true">#FFF ↔ #000</code><span class="sr">Must ja valge, 0% kuni 100% musta</span></span></li>
 </ul>
-</div>
-<div class="brand-row">
-<h3>Värvidemäng</h3>
-<ul class="brand-grid palette mix-palette" aria-label="Teemast sõltuvad toonisegud">
-<li><strong class="swatch" style="--oux-company-mix:98.51%">98,51%</strong><span class="swatch-caption">Lehetaust</span></li>
-<li><strong class="swatch" style="--oux-company-mix:85.04%">85,04%</strong><span class="swatch-caption">Kaardid ja külgriba</span></li>
-<li><strong class="swatch" style="--oux-company-mix:77.36%">77,36%</strong><span class="swatch-caption">Detailid</span></li>
-</ul>
-</div>
-<div class="brand-row">
-<h3>Eripuhkudeks</h3>
-<ul class="brand-grid palette special-palette" aria-label="Eripuhkude värvid">
-<li><span class="swatch" style="--oux-company-swatch:var(--oux-gold)" aria-hidden="true"></span><span class="swatch-caption"><strong>Kuld</strong><code>#da3</code></span></li>
-<li><span class="swatch oux-rainbow" aria-hidden="true"></span><span class="swatch-caption"><strong>Vikerkaar</strong></span></li>
-</ul>
-</div>
+<label class="palette-pause"><input type="checkbox">Peata animatsioonid</label>
 </section>
 <section class="block network" aria-labelledby="network-title">
 <span class="eyebrow">Võrgustik</span>
