@@ -48,14 +48,15 @@
 :where([hidden]) { display: none !important; }
 :where(dialog,[popover]) { max-inline-size: 100%; max-block-size: 100dvh; overflow: auto; }
 
-/* 3. Vormid: natiivsed elemendid ja nupuna kujundatud lingid jagavad mõõte.
+/* 3. Vormid ja nupud. Natiivne button saab stiili ilma klassita.
+   Lingile vali a._button ainult siis, kui see peab välja nägema nupuna.
+   _black, _white, _outline ja _color on elemendi variandid, mitte wrapperid.
    data-cvi-component jätab komponendi kohalikud natiivsed väljad rahule. */
-:where(button,select,textarea,input:not([type]),input:is(
+:where(button,a[href]._button,select,textarea,input:not([type]),input:is(
   [type="text"],[type="search"],[type="email"],[type="password"],[type="tel"],
   [type="url"],[type="number"],[type="date"],[type="datetime-local"],[type="month"],
   [type="week"],[type="time"],[type="button"],[type="submit"],[type="reset"]
-)):not(:where([data-cvi-component] *)),
-:where(.oux-button,.btn,button.css) {
+)):not(:where([data-cvi-component] *)) {
   box-sizing: border-box;
   font: var(--oux-control-font);
   border-radius: var(--oux-control-radius);
@@ -66,8 +67,7 @@
   }
 }
 
-:where(button,input:is([type="button"],[type="submit"],[type="reset"])):not(:where([data-cvi-component] *)),
-:where(.oux-button,.btn,button.css) {
+:where(button,a[href]._button,input:is([type="button"],[type="submit"],[type="reset"])):not(:where([data-cvi-component] *)) {
   --oux-button-fill: var(--oux-color,light-dark(var(--oux-ink),#fff));
   appearance: none;
   display: inline-flex; align-items: center; justify-content: center; gap: 6px;
@@ -77,19 +77,31 @@
   background: var(--oux-button-fill);
   color: var(--oux-color-ink,light-dark(#fff,var(--oux-ink)));
   text-decoration: none; cursor: pointer;
-  &:is(.oux-button,.btn,button.css) { white-space: nowrap; }
+  white-space: nowrap;
   &:hover:not(:disabled,[aria-disabled="true"]) {
     background: var(--oux-button-hover-fill,var(--oux-button-fill));
     box-shadow: inset 0 0 0 1px currentColor;
   }
   &:is(:disabled,[aria-disabled="true"]) { opacity: .55; cursor: not-allowed; }
-  &:is(.oux-button--icon,._1) { inline-size: var(--oux-control-height); padding-inline: 0; }
-  &._secondary {
-    --oux-color: var(--oux-page);
-    --oux-color-ink: var(--oux-text);
-    --oux-button-border: var(--oux-text);
+  &._1 { inline-size: var(--oux-control-height); padding-inline: 0; }
+  &._black {
+    --oux-color: #000;
+    --oux-color-ink: #fff;
   }
-  &._border { --oux-button-border: currentColor; }
+  &._white {
+    --oux-color: #fff;
+    --oux-color-ink: #000;
+  }
+  &._color {
+    --oux-color: var(--oux-tone,var(--oux-accent));
+    --oux-color-ink: var(--oux-tone-ink,var(--oux-accent-ink));
+  }
+  &._outline {
+    --oux-color: transparent;
+    --oux-color-ink: var(--oux-text);
+    --oux-button-border: currentColor;
+  }
+  & > svg { inline-size: var(--oux-icon-size); block-size: var(--oux-icon-size); flex: none; }
 }
 :where(select,textarea,input:not([type]),input:is(
   [type="text"],[type="search"],[type="email"],[type="password"],[type="tel"],
@@ -104,10 +116,7 @@
 :where(input[type="file"],input[type="color"],input[type="range"]) {
   max-inline-size: 100%; font: var(--oux-control-font);
 }
-:where(button,.oux-button,.btn) {
-  svg { inline-size: var(--oux-icon-size); block-size: var(--oux-icon-size); flex: none; }
-}
-:where(button,.oux-button,.btn,input,select,textarea,a[href],summary):focus-visible {
+:where(button,input,select,textarea,a[href],summary):focus-visible {
   outline: 2px solid currentColor; outline-offset: 3px;
 }
 
@@ -140,14 +149,13 @@ input[type="color"] {
    Nt <div class="oux-color"><span>Tekst</span><button>Nupp</button></div>.
    Tekst saab tooni, nupp ja <mark> saavad selle taustaks.
    Vali teksti toon ümbritseva pinna, nupu sisu toon nupu tausta järgi. */
-.oux-color,
-.oux-button--oux-accent {
+.oux-color {
   --oux-color: var(--oux-tone,var(--oux-accent));
   --oux-color-ink: var(--oux-tone-ink,var(--oux-accent-ink));
 }
 .oux-color {
-  &:is(span,p,a,strong,small,h1,h2,h3,h4,h5,h6):not(.oux-button,.btn),
-  :where(span,p,a,strong,small,h1,h2,h3,h4,h5,h6):not(:where(button *,.oux-button,.oux-button *,.btn,.btn *,mark *)) {
+  &:is(span,p,a,strong,small,h1,h2,h3,h4,h5,h6):not(a._button),
+  :where(span,p,a,strong,small,h1,h2,h3,h4,h5,h6):not(:where(button *,a._button,a._button *,mark *)) {
     color: var(--oux-color);
   }
 }
