@@ -17,7 +17,6 @@
    UIs kasuta teemakohaseid rolle; fikseeritud toonid on ka varasemate vaadete jaoks. */
 :root {
   color-scheme: light dark;
-  /* Brändikuld */
   --oux-brand: #da3;
 
   /* Murtud valge */
