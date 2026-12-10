@@ -24,11 +24,6 @@
   --oux-accent: var(--oux-rainbow-color,var(--oux-override-color,var(--oux-brand)));
   /* Aktsenttausta tekst ja ikoonid */
   --oux-accent-ink: var(--oux-rainbow-ink,var(--oux-override-ink,#000));
-  /* Vikerkaare kaadrid */
-  --oux-rainbow-green: #45fe57;
-  --oux-rainbow-cyan: #00fffb;
-  --oux-rainbow-blue: #6eadff;
-  --oux-rainbow-pink: #ff6ecf;
 
   /* --- --- Värvi areng --- --- */
   /* Lehe taust: html */
@@ -216,10 +211,10 @@ input[type="color"] {
 .oux-rainbow,.rainbow { animation: oux-rainbow 8s steps(24,end) infinite; }
 @keyframes oux-rainbow {
   0%,100% { --oux-rainbow-frame: var(--oux-brand); }
-  20% { --oux-rainbow-frame: var(--oux-rainbow-green); }
-  40% { --oux-rainbow-frame: var(--oux-rainbow-cyan); }
-  60% { --oux-rainbow-frame: var(--oux-rainbow-blue); }
-  80% { --oux-rainbow-frame: var(--oux-rainbow-pink); }
+  20% { --oux-rainbow-frame: #45fe57; }
+  40% { --oux-rainbow-frame: #00fffb; }
+  60% { --oux-rainbow-frame: #6eadff; }
+  80% { --oux-rainbow-frame: #ff6ecf; }
 }
 @media (prefers-reduced-motion: reduce), (forced-colors: active) {
   .oux-rainbow,.rainbow { animation: none; }
