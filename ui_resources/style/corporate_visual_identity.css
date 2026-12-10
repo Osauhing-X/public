@@ -16,7 +16,7 @@
    Tumedam: color-mix(in oklab, var(--oux-brand) 50%, #000)
    UIs kasuta teemakohaseid rolle; fikseeritud toonid on ka varasemate vaadete jaoks. */
 :root {
-  /* Värv */
+  /* --- --- Värv --- --- */
   --oux-brand: #da3;
   /* Rakendus määrab --oux-override-color ja soovi korral selle tekstivärvi
      --oux-override-ink juurelemendil. Vikerkaar ei kirjuta eelistust üle. */
@@ -30,19 +30,19 @@
   --oux-rainbow-blue: #6eadff;
   --oux-rainbow-pink: #ff6ecf;
 
-  /* Must */
+  /* --- --- Must --- --- */
   /* Süsimust */
   --oux-ink: color-mix(in oklab,#fff 14.96%,#000);
   /* Tumehall */
   --oux-dark-gray: color-mix(in oklab,#fff 22.64%,#000);
 
-  /* Valge */
+  /* --- --- Valge --- --- */
   /* Murtud valge */
   --oux-off-white: color-mix(in oklab,#fff 98.51%,#000);
   /* Helehall */
   --oux-light-gray: color-mix(in oklab,#fff 94.91%,#000);
 
-  /* Muu */
+  /* --- --- Muu --- --- */
   color-scheme: light dark;
   /* Lehetaust */
   --oux-page: light-dark(var(--oux-light-gray),var(--oux-ink));
