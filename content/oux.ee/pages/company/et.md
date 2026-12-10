@@ -122,6 +122,7 @@ article:has(> .oux-company) {
 <h3>Hele</h3>
 <ul class="brand-grid palette" aria-label="Heledad värvid">
 <li><span class="swatch" style="--oux-company-swatch:var(--oux-white)" aria-hidden="true"></span><span class="swatch-caption"><strong>Valge</strong><code>#FFF</code></span></li>
+<li><span class="swatch" style="--oux-company-swatch:#FAFAFA" aria-hidden="true"></span><span class="swatch-caption"><strong>Murtud valge</strong><code>#FAFAFA</code></span></li>
 <li><span class="swatch" style="--oux-company-swatch:var(--oux-light-gray)" aria-hidden="true"></span><span class="swatch-caption"><strong>Helehall</strong><code>#eee</code></span></li>
 <li><span class="swatch" style="--oux-company-swatch:var(--oux-warm-white)" aria-hidden="true"></span><span class="swatch-caption"><strong>Soe valge</strong><code>#EDE6D8</code></span></li>
 </ul>

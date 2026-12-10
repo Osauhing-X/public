@@ -122,6 +122,7 @@ article:has(> .oux-company) {
 <h3>Light</h3>
 <ul class="brand-grid palette" aria-label="Light colours">
 <li><span class="swatch" style="--oux-company-swatch:var(--oux-white)" aria-hidden="true"></span><span class="swatch-caption"><strong>White</strong><code>#FFF</code></span></li>
+<li><span class="swatch" style="--oux-company-swatch:#FAFAFA" aria-hidden="true"></span><span class="swatch-caption"><strong>Off-white</strong><code>#FAFAFA</code></span></li>
 <li><span class="swatch" style="--oux-company-swatch:var(--oux-light-gray)" aria-hidden="true"></span><span class="swatch-caption"><strong>Light grey</strong><code>#eee</code></span></li>
 <li><span class="swatch" style="--oux-company-swatch:var(--oux-warm-white)" aria-hidden="true"></span><span class="swatch-caption"><strong>Warm white</strong><code>#EDE6D8</code></span></li>
 </ul>
