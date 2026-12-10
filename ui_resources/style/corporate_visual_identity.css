@@ -27,6 +27,14 @@
   --oux-page: light-dark(var(--oux-light-gray),var(--oux-ink));
   --oux-field-surface: light-dark(#fff,var(--oux-ink));
   --oux-text: light-dark(var(--oux-ink),#fff);
+  --oux-paragraph-text: light-dark(
+    color-mix(in oklab,#000 75%,#fff),
+    color-mix(in oklab,#fff 88%,#000)
+  );
+  --oux-muted-text: light-dark(
+    color-mix(in oklab,#000 55%,#fff),
+    color-mix(in oklab,#fff 68%,#000)
+  );
 
   /* Rakendus määrab --oux-override-color ja soovi korral selle tekstivärvi
      --oux-override-ink juurelemendil. Vikerkaar ei kirjuta eelistust üle. */
@@ -42,7 +50,12 @@
 /* 2. HTML-i alus. Väike spetsiifilisus laseb vaadetel teha erandeid. */
 :where(html) { background: var(--oux-page); color: var(--oux-text); }
 :where(body) { margin: 0; min-block-size: 100dvh; font-family: system-ui, sans-serif; }
-:where(h1,h2,h3,h4,h5,h6) { font-family: var(--oux-heading-font, system-ui), sans-serif; }
+:where(h1,h2,h3,h4,h5,h6) {
+  font-family: var(--oux-heading-font, system-ui), sans-serif;
+  color: var(--oux-text);
+}
+:where(p) { color: var(--oux-paragraph-text); }
+:where(small,samp) { color: var(--oux-muted-text); }
 :where(a) { color: inherit; text-underline-offset: .15em; }
 :where(img,video) { max-inline-size: 100%; block-size: auto; }
 :where([hidden]) { display: none !important; }
