@@ -69,6 +69,9 @@ article > .oux-company :is(h1, h2){--c_override: var(--reverse);}
 .oux-company .brand-grid figcaption,.oux-company .swatch-caption{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:2px 6px;padding:8px 11px;color:var(--oux-text);font-size:.77rem;line-height:1.4}
 .oux-company .palette{list-style:none;padding:0;margin:0}
 .oux-company .swatch{display:block;min-height:clamp(42px,6vw,75px);background:var(--oux-company-swatch);border-bottom:1px solid var(--oux-company-line)}
+.oux-company .base-palette,.oux-company .mix-palette{grid-template-columns:repeat(3,minmax(0,1fr))}
+.oux-company .mix-palette .swatch{display:grid;place-items:center;background:color-mix(in oklab,light-dark(#fff,#000) var(--oux-company-mix),light-dark(#000,#fff));color:light-dark(var(--oux-black),var(--oux-white));font-size:clamp(1rem,3vw,1.8rem)}
+@container oux-company (max-width:480px){.oux-company .base-palette{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .oux-company .swatch.oux-rainbow{background:var(--oux-rainbow-frame,var(--oux-gold))}
 .oux-company .palette code{font-size:.73rem;color:var(--oux-company-muted)}
 @container oux-company (max-width:480px){.oux-company .brand-guide{--brand-gap:5px}.oux-company .brand-grid figcaption,.oux-company .swatch-caption{padding-inline:6px}.oux-company .palette code{font-size:.67rem}}
@@ -119,19 +122,18 @@ article:has(> .oux-company) {
 <h2 id="identity-title">Brand</h2>
 <p class="brand-intro">The visual style of Osaühing X in one place. Serious, but not too serious.</p>
 <div class="brand-row">
-<h3>Light</h3>
-<ul class="brand-grid palette" aria-label="Light colours">
+<h3>Colour</h3>
+<ul class="brand-grid palette base-palette" aria-label="Base colours">
+<li><span class="swatch" style="--oux-company-swatch:var(--oux-black)" aria-hidden="true"></span><span class="swatch-caption"><strong>Black</strong><code>#000</code></span></li>
 <li><span class="swatch" style="--oux-company-swatch:var(--oux-white)" aria-hidden="true"></span><span class="swatch-caption"><strong>White</strong><code>#FFF</code></span></li>
-<li><span class="swatch" style="--oux-company-swatch:#FAFAFA" aria-hidden="true"></span><span class="swatch-caption"><strong>Off-white</strong><code>#FAFAFA</code></span></li>
-<li><span class="swatch" style="--oux-company-swatch:var(--oux-light-gray)" aria-hidden="true"></span><span class="swatch-caption"><strong>Light grey</strong><code>#eee</code></span></li>
 </ul>
 </div>
 <div class="brand-row">
-<h3>Dark</h3>
-<ul class="brand-grid palette" aria-label="Dark colours">
-<li><span class="swatch" style="--oux-company-swatch:var(--oux-black)" aria-hidden="true"></span><span class="swatch-caption"><strong>Black</strong><code>#000</code></span></li>
-<li><span class="swatch" style="--oux-company-swatch:var(--oux-ink)" aria-hidden="true"></span><span class="swatch-caption"><strong>Near black</strong><code>#0b0b0b</code></span></li>
-<li><span class="swatch" style="--oux-company-swatch:var(--oux-dark-gray)" aria-hidden="true"></span><span class="swatch-caption"><strong>Dark grey</strong><code>#1C1C1C</code></span></li>
+<h3>Colour mixes</h3>
+<ul class="brand-grid palette mix-palette" aria-label="Theme-aware colour mixes">
+<li><strong class="swatch" style="--oux-company-mix:98.51%">98.51%</strong><span class="swatch-caption">Page background</span></li>
+<li><strong class="swatch" style="--oux-company-mix:85.04%">85.04%</strong><span class="swatch-caption">Cards and sidebar</span></li>
+<li><strong class="swatch" style="--oux-company-mix:77.36%">77.36%</strong><span class="swatch-caption">Details</span></li>
 </ul>
 </div>
 <div class="brand-row">
