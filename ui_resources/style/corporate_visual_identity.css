@@ -217,13 +217,13 @@ input[type="color"] {
 :is(.flex,.grid)._center_x { justify-content: center; }
 :is(.flex,.grid)._center_y { align-items: center; align-content: center; }
 .gap {
-  --oux-gap: var(--oux-space); /* Iga .gap alustab oma väärtusest. */
-  gap: var(--oux-gap);
+  gap: var(--oux-space);
+
+  &._2 { gap: calc(var(--oux-space) * 2); }
+  &._3 { gap: calc(var(--oux-space) * 3); }
+  &._5 { gap: calc(var(--oux-space) * 5); }
+  &._10 { gap: calc(var(--oux-space) * 10); }
 }
-.gap_2 { gap: calc(var(--oux-space) * 2); }
-.gap_3 { gap: calc(var(--oux-space) * 3); }
-.gap_5 { gap: calc(var(--oux-space) * 5); }
-.gap_10 { gap: calc(var(--oux-space) * 10); }
 .full_width { inline-size: 100%; }
 .nowrap { white-space: nowrap; }
 .hide { display: none !important; }
