@@ -17,11 +17,12 @@
      --oux-override-ink juurelemendil. Vikerkaar ei kirjuta eelistust üle. */
   /* Vikerkaar → kasutaja värv → brändikuld */
   --oux-accent: var(--oux-rainbow-color,var(--oux-override-color,var(--oux-brand)));
-  /* Aktsenttausta tekst ja ikoonid */
-  --oux-accent-ink: var(--oux-rainbow-ink,var(--oux-override-ink,#000));
 
   --same: light-dark(#fff, #000);
   --reverse: light-dark(#000, #fff);
+
+  /* Aktsenttausta tekst ja ikoonid */
+  --oux-accent-ink: var(--oux-rainbow-ink,var(--oux-override-ink,#000));
 
   /* --- --- Värvi areng --- --- */
   /* Lehe taust: html */
