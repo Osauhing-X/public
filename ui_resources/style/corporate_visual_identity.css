@@ -16,18 +16,34 @@
    Tumedam: color-mix(in oklab, var(--oux-brand) 50%, #000)
    UIs kasuta teemakohaseid rolle; fikseeritud toonid on ka varasemate vaadete jaoks. */
 :root {
-  color-scheme: light dark;
+  /* Color */
   --oux-brand: #da3;
+  /* Rakendus määrab --oux-override-color ja soovi korral selle tekstivärvi
+     --oux-override-ink juurelemendil. Vikerkaar ei kirjuta eelistust üle. */
+  /* Vikerkaar → kasutaja värv → brändikuld */
+  --oux-accent: var(--oux-rainbow-color,var(--oux-override-color,var(--oux-brand)));
+  /* Aktsenttausta tekst ja ikoonid */
+  --oux-accent-ink: var(--oux-rainbow-ink,var(--oux-override-ink,#000));
+  /* Vikerkaare kaadrid */
+  --oux-rainbow-green: #45fe57;
+  --oux-rainbow-cyan: #00fffb;
+  --oux-rainbow-blue: #6eadff;
+  --oux-rainbow-pink: #ff6ecf;
 
-  /* Murtud valge */
-  --oux-off-white: color-mix(in oklab,#fff 98.51%,#000);
-  /* Helehall */
-  --oux-light-gray: color-mix(in oklab,#fff 94.91%,#000);
+  /* Must */
   /* Süsimust */
   --oux-ink: color-mix(in oklab,#fff 14.96%,#000);
   /* Tumehall */
   --oux-dark-gray: color-mix(in oklab,#fff 22.64%,#000);
 
+  /* Valge */
+  /* Murtud valge */
+  --oux-off-white: color-mix(in oklab,#fff 98.51%,#000);
+  /* Helehall */
+  --oux-light-gray: color-mix(in oklab,#fff 94.91%,#000);
+
+  /* Muu */
+  color-scheme: light dark;
   /* Lehetaust */
   --oux-page: light-dark(var(--oux-light-gray),var(--oux-ink));
   /* Vormivälja taust */
@@ -45,12 +61,6 @@
     color-mix(in oklab,#fff 68%,#000)
   );
 
-  /* Rakendus määrab --oux-override-color ja soovi korral selle tekstivärvi
-     --oux-override-ink juurelemendil. Vikerkaar ei kirjuta eelistust üle. */
-  /* Vikerkaar → kasutaja värv → brändikuld */
-  --oux-accent: var(--oux-rainbow-color,var(--oux-override-color,var(--oux-brand)));
-  /* Aktsenttausta tekst ja ikoonid */
-  --oux-accent-ink: var(--oux-rainbow-ink,var(--oux-override-ink,#000));
   /* Nupu ja sisendvälja kõrgus */
   --oux-control-height: 30px;
   /* Vormi font */
@@ -210,14 +220,6 @@ input[type="color"] {
 .oux-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--oux-space); }
 .oux-center { display: grid; place-items: center; }
 
-/* Vikerkaare toonid kuuluvad efekti, mitte põhivärvide hulka.
-   Samad kaadrid on värvivalija valikulised näidised. */
-:root {
-  --oux-rainbow-green: #45fe57;
-  --oux-rainbow-cyan: #00fffb;
-  --oux-rainbow-blue: #6eadff;
-  --oux-rainbow-pink: #ff6ecf;
-}
 @property --oux-rainbow-frame { syntax: "<color>"; inherits: true; initial-value: #ddaa33; }
 .oux-rainbow { background-color: var(--oux-rainbow-frame); }
 .oux-rainbow,.rainbow { animation: oux-rainbow 8s steps(24,end) infinite; }
