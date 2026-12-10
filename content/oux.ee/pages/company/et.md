@@ -124,7 +124,6 @@ article:has(> .oux-company) {
 <li><span class="swatch" style="--oux-company-swatch:var(--oux-white)" aria-hidden="true"></span><span class="swatch-caption"><strong>Valge</strong><code>#FFF</code></span></li>
 <li><span class="swatch" style="--oux-company-swatch:#FAFAFA" aria-hidden="true"></span><span class="swatch-caption"><strong>Murtud valge</strong><code>#FAFAFA</code></span></li>
 <li><span class="swatch" style="--oux-company-swatch:var(--oux-light-gray)" aria-hidden="true"></span><span class="swatch-caption"><strong>Helehall</strong><code>#eee</code></span></li>
-<li><span class="swatch" style="--oux-company-swatch:var(--oux-warm-white)" aria-hidden="true"></span><span class="swatch-caption"><strong>Soe valge</strong><code>#EDE6D8</code></span></li>
 </ul>
 </div>
 <div class="brand-row">
