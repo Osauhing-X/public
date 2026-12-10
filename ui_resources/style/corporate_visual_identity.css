@@ -25,17 +25,17 @@
   --oux-accent-ink: var(--oux-rainbow-ink,var(--oux-override-ink,#000));
 
   /* --- --- Värvi areng --- --- */
-  /* Lehe taust: html · hele #FAFAFA */
+  /* Lehe taust: html (light: #FAFAFA) */
   --oux-page: color-mix(in oklab, var(--same) 98.51%, var(--reverse));
-  /* Hüpikpaneelide taust: dialog, [popover] · hele #CECECE */
+  /* Hüpikpaneelide taust: dialog, [popover] (light: #CECECE) */
   --oux-panel-surface: color-mix(in oklab, var(--same) 85.04%, var(--reverse));
-  /* Vormiväljade taust: input, select, textarea · hele #B5B5B5 */
+  /* Vormiväljade taust: input, select, textarea (light: #B5B5B5) */
   --oux-field-surface: color-mix(in oklab, var(--same) 77.36%, var(--reverse));
-  /* Abitekst: small, samp · hele #424242 */
+  /* Abitekst: small, samp (light: #424242) */
   --oux-muted-text: color-mix(in oklab, var(--reverse) 62%, var(--same));
-  /* Lõigud: p · hele #222222 */
+  /* Lõigud: p (light: #222222) */
   --oux-paragraph-text: color-mix(in oklab, var(--reverse) 75%, var(--same));
-  /* Põhitekst, pealkirjad ja vormiväljade tekst · hele #000000 */
+  /* Põhitekst, pealkirjad ja vormiväljade tekst (light: #000000) */
   --oux-text: var(--reverse);
 
   /* --- --- Muu --- --- */
