@@ -27,28 +27,28 @@
   /* --- --- Värvi areng --- --- */
   /* theme light #000000 / theme dark #FFFFFF */
   --100: var(--reverse);
-  /* theme light #FAFAFA / theme dark #000000 */
-  --98: color-mix(in oklab, var(--same) 98.51%, var(--reverse));
-  /* theme light #EEEEEE / theme dark #000000 */
-  --95: color-mix(in oklab, var(--same) 94.91%, var(--reverse));
-  /* theme light #CECECE / theme dark #0B0B0B */
-  --85: color-mix(in oklab, var(--same) 85.04%, var(--reverse));
-  /* theme light #B5B5B5 / theme dark #1C1C1C */
-  --77: color-mix(in oklab, var(--same) 77.36%, var(--reverse));
   /* theme light #222222 / theme dark #AEAEAE */
   --75: color-mix(in oklab, var(--reverse) 75%, var(--same));
   /* theme light #424242 / theme dark #868686 */
   --62: color-mix(in oklab, var(--reverse) 62%, var(--same));
+  /* theme light #B5B5B5 / theme dark #1C1C1C */
+  --23: color-mix(in oklab, var(--same) 77.36%, var(--reverse));
+  /* theme light #CECECE / theme dark #0B0B0B */
+  --15: color-mix(in oklab, var(--same) 85.04%, var(--reverse));
+  /* theme light #EEEEEE / theme dark #000000 */
+  --5: color-mix(in oklab, var(--same) 94.91%, var(--reverse));
+  /* theme light #FAFAFA / theme dark #000000 */
+  --2: color-mix(in oklab, var(--same) 98.51%, var(--reverse));
   /* theme light #FFFFFF / theme dark #000000 */
   --0: var(--same);
 
   /* --- --- Paigutus --- --- */
   /* Lehe taust: html */
-  --oux-html: light-dark(var(--95), var(--85));
+  --oux-html: light-dark(var(--5), var(--15));
   /* Paneelid: dialog, [popover]; vajadusel section */
   --oux-panel: var(--0);
   /* Kastid: ainult selleks valitud elemendid */
-  --oux-box: light-dark(var(--95), var(--77));
+  --oux-box: light-dark(var(--5), var(--23));
   /* Vormiväljade taust: input, select, textarea */
   --oux-field: var(--100);
 
