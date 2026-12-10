@@ -16,7 +16,7 @@
    Tumedam: color-mix(in oklab, var(--oux-brand) 50%, #000)
    UIs kasuta teemakohaseid rolle; fikseeritud toonid on ka varasemate vaadete jaoks. */
 :root {
-  /* Color */
+  /* Värv */
   --oux-brand: #da3;
   /* Rakendus määrab --oux-override-color ja soovi korral selle tekstivärvi
      --oux-override-ink juurelemendil. Vikerkaar ei kirjuta eelistust üle. */
