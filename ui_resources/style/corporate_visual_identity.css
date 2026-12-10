@@ -14,7 +14,7 @@
    Neutraalsed toonid tuletatakse valgest ja mustast OKLabis.
    Heledam: color-mix(in oklab, var(--oux-brand) 50%, #fff)
    Tumedam: color-mix(in oklab, var(--oux-brand) 50%, #000)
-   UIs kasuta teemakohaseid rolle; fikseeritud toonid on ka varasemate vaadete jaoks. */
+   Värvi arengu muutujad määravad pinna või teksti mõlemas teemas. */
 :root {
   /* --- --- Värv --- --- */
   --oux-brand: #da3;
@@ -30,31 +30,22 @@
   --oux-rainbow-blue: #6eadff;
   --oux-rainbow-pink: #ff6ecf;
 
-  /* --- --- Must --- --- */
-  /* Süsimust */
-  --oux-ink: color-mix(in oklab,#fff 14.96%,#000);
-  /* Tumehall */
-  --oux-dark-gray: color-mix(in oklab,#fff 22.64%,#000);
-
-  /* --- --- Valge --- --- */
-  /* Murtud valge */
-  --oux-off-white: color-mix(in oklab,#fff 98.51%,#000);
-  /* Helehall */
-  --oux-light-gray: color-mix(in oklab,#fff 94.91%,#000);
+  /* --- --- Värvi areng --- --- */
+  /* Lehe taust: html */
+  --oux-page: color-mix(in oklab,light-dark(#fff,#000) 98.51%,light-dark(#000,#fff));
+  /* Hüpikpaneelide taust: dialog, [popover] */
+  --oux-panel-surface: color-mix(in oklab,light-dark(#fff,#000) 85.04%,light-dark(#000,#fff));
+  /* Vormiväljade taust: input, select, textarea */
+  --oux-field-surface: color-mix(in oklab,light-dark(#fff,#000) 77.36%,light-dark(#000,#fff));
+  /* Abitekst: small, samp */
+  --oux-muted-text: color-mix(in oklab,light-dark(#000,#fff) 62%,light-dark(#fff,#000));
+  /* Lõigud: p */
+  --oux-paragraph-text: color-mix(in oklab,light-dark(#000,#fff) 75%,light-dark(#fff,#000));
+  /* Põhitekst, pealkirjad ja vormiväljade tekst */
+  --oux-text: light-dark(#000,#fff);
 
   /* --- --- Muu --- --- */
   color-scheme: light dark;
-  /* Lehetaust */
-  --oux-page: light-dark(var(--oux-light-gray),var(--oux-ink));
-  /* Vormivälja taust */
-  --oux-field-surface: light-dark(#fff,var(--oux-ink));
-  /* Pealkirjad, põhitoon */
-  --oux-text: light-dark(#000,#fff);
-  /* Lõigud */
-  --oux-paragraph-text: color-mix(in oklab,light-dark(#000,#fff) 75%,light-dark(#fff,#000));
-  /* Abitekst: small, samp */
-  --oux-muted-text: color-mix(in oklab,light-dark(#000,#fff) 62%,light-dark(#fff,#000));
-
   /* Nupu ja sisendvälja kõrgus */
   --oux-control-height: 30px;
   /* Vormi font */
@@ -79,7 +70,13 @@
 :where(a) { color: inherit; text-underline-offset: .15em; }
 :where(img,video) { max-inline-size: 100%; block-size: auto; }
 :where([hidden]) { display: none !important; }
-:where(dialog,[popover]) { max-inline-size: 100%; max-block-size: 100dvh; overflow: auto; }
+:where(dialog,[popover]) {
+  max-inline-size: 100%;
+  max-block-size: 100dvh;
+  overflow: auto;
+  background: var(--oux-panel-surface);
+  color: var(--oux-text);
+}
 
 /* 3. Vormid ja nupud. Natiivne button saab stiili ilma klassita.
    Lingile vali a._button ainult siis, kui see peab välja nägema nupuna.
@@ -101,14 +98,14 @@
 }
 
 :where(button,a[href]._button,input:is([type="button"],[type="submit"],[type="reset"])):not(:where([data-cvi-component] *)) {
-  --oux-button-fill: var(--oux-color,light-dark(var(--oux-ink),#fff));
+  --oux-button-fill: var(--oux-color,light-dark(#000,#fff));
   appearance: none;
   display: inline-flex; align-items: center; justify-content: center; gap: 6px;
   min-inline-size: var(--oux-control-height);
   padding: 0 10px;
   border: 1px solid var(--oux-button-border,transparent);
   background: var(--oux-button-fill);
-  color: var(--oux-color-ink,light-dark(#fff,var(--oux-ink)));
+  color: var(--oux-color-ink,light-dark(#fff,#000));
   text-decoration: none; cursor: pointer;
   white-space: nowrap;
   &:hover:not(:disabled,[aria-disabled="true"]) {
