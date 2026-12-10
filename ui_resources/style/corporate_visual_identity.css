@@ -17,20 +17,30 @@
    UIs kasuta teemakohaseid rolle; fikseeritud toonid on ka varasemate vaadete jaoks. */
 :root {
   color-scheme: light dark;
+  /* Püsiv OÜ X-i brändivärv. Kasutaja valik ega vikerkaar seda ei muuda. */
   --oux-brand: #da3;
 
+  /* Valgele lähedane pind, kui puhas valge on liiga terav. */
   --oux-off-white: color-mix(in oklab,#fff 98.51%,#000);
+  /* Helehall, mida kasutatakse vaikimisi heleda teema lehetaustal. */
   --oux-light-gray: color-mix(in oklab,#fff 94.91%,#000);
+  /* Süsimust: tumeda teema taust ning heledal pinnal tume tekst. */
   --oux-ink: color-mix(in oklab,#fff 14.96%,#000);
+  /* Tumehall vahepind näiteks kaartidele ja paneelidele. */
   --oux-dark-gray: color-mix(in oklab,#fff 22.64%,#000);
 
+  /* Lehe põhitaust. Väärtus sõltub aktiivsest värviskeemist. */
   --oux-page: light-dark(var(--oux-light-gray),var(--oux-ink));
+  /* Sisendväljade, valikute ja tekstialade taust. */
   --oux-field-surface: light-dark(#fff,var(--oux-ink));
+  /* Pealkirjade ja vaikimisi teksti põhivärv. */
   --oux-text: light-dark(var(--oux-ink),#fff);
+  /* Lõikude tekst: pehmem kui pealkirjade põhivärv. */
   --oux-paragraph-text: light-dark(
     color-mix(in oklab,#000 75%,#fff),
     color-mix(in oklab,#fff 88%,#000)
   );
+  /* Teisene tekst, näiteks small ja samp; mitte keelatud oleku värv. */
   --oux-muted-text: light-dark(
     color-mix(in oklab,#000 55%,#fff),
     color-mix(in oklab,#fff 68%,#000)
@@ -38,12 +48,19 @@
 
   /* Rakendus määrab --oux-override-color ja soovi korral selle tekstivärvi
      --oux-override-ink juurelemendil. Vikerkaar ei kirjuta eelistust üle. */
+  /* UI tegelik aktsent: vikerkaar → kasutaja valik → brändivärv. */
   --oux-accent: var(--oux-rainbow-color,var(--oux-override-color,var(--oux-brand)));
+  /* Teksti ja ikoonide värv aktsenttaustal. Vaikimisi must; tumedal kasutaja aktsendil määra hele tekst. */
   --oux-accent-ink: var(--oux-rainbow-ink,var(--oux-override-ink,#000));
+  /* Nuppude ja ühe rea vormiväljade ühine kõrgus. */
   --oux-control-height: 30px;
+  /* Vormi juhtelementide ühine font, kaalukus ja teksti suurus. */
   --oux-control-font: 650 var(--oux-control-font-size,12px)/1 system-ui,sans-serif;
+  /* Nuppude ja vormiväljade nurkade ümardus. */
   --oux-control-radius: 6px;
+  /* SVG-ikooni laius ja kõrgus nupu sees. */
   --oux-icon-size: 18px;
+  /* Üks vaheühik. .gap variandid korrutavad seda väärtust. */
   --oux-space: 7px;
 }
 
