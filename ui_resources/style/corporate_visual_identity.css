@@ -43,15 +43,20 @@
   --0: var(--same);
 
   /* --- --- Paigutus --- --- */
-  /* #FAFAFA / #1C1C1C - html */
+  /* Lehetaust: html, rakenduse põhivaade
+     theme light #FAFAFA / theme dark #1C1C1C */
   --oux-html: light-dark(var(--2), var(--23));
-  /* #FFFFFF / #0B0B0B - section, dialog, [popover] */
+  /* Põhikaart, sisusektsioon, dialoog, hüpikpaneel
+     theme light #FFFFFF / theme dark #0B0B0B */
   --oux-panel: light-dark(var(--0), var(--15));
-  /* #EEEEEE / #000000 - inforiba */
+  /* Kaardi inforiba: olek, versioon, statistika, metaandmed
+     theme light #EEEEEE / theme dark #000000 */
   --oux-box: light-dark(var(--5), var(--0));
-  /* #000000 / #FFFFFF - input, select, textarea */
+  /* Vormiväli: sisestus, otsing, valik, tekstiala
+     theme light #000000 / theme dark #FFFFFF */
   --oux-field: var(--100);
-  /* #222222 / #000000 - thead */
+  /* Tabeli päiserida: thead, fikseeritud päiserida
+     theme light #222222 / theme dark #000000 */
   --header: light-dark(var(--75), var(--0));
 
 
