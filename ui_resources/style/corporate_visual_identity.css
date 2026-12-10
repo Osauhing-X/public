@@ -49,17 +49,11 @@
   /* Vormivälja taust */
   --oux-field-surface: light-dark(#fff,var(--oux-ink));
   /* Pealkirjad, põhitoon */
-  --oux-text: light-dark(var(--oux-ink),#fff);
+  --oux-text: light-dark(#000,#fff);
   /* Lõigud */
-  --oux-paragraph-text: light-dark(
-    color-mix(in oklab,#000 75%,#fff),
-    color-mix(in oklab,#fff 88%,#000)
-  );
+  --oux-paragraph-text: color-mix(in oklab,light-dark(#000,#fff) 75%,light-dark(#fff,#000));
   /* Abitekst: small, samp */
-  --oux-muted-text: light-dark(
-    color-mix(in oklab,#000 55%,#fff),
-    color-mix(in oklab,#fff 68%,#000)
-  );
+  --oux-muted-text: color-mix(in oklab,light-dark(#000,#fff) 62%,light-dark(#fff,#000));
 
   /* Nupu ja sisendvälja kõrgus */
   --oux-control-height: 30px;
