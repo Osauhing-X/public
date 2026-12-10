@@ -10,27 +10,26 @@
  * kuuluvad komponendi või konkreetse vaate faili.
  */
 
-/* 1. Neutraalid tuletatakse mustast ja valgest OKLabis.
+/* 1. Põhipalett: valge #fff, must #000 ja brändikuld #da3.
+   Neutraalsed toonid tuletatakse valgest ja mustast OKLabis.
    Heledam: color-mix(in oklab, var(--oux-brand) 50%, #fff)
    Tumedam: color-mix(in oklab, var(--oux-brand) 50%, #000)
    UIs kasuta teemakohaseid rolle; fikseeritud toonid on ka varasemate vaadete jaoks. */
 :root {
   color-scheme: light dark;
-  --oux-white: #fff;
-  --oux-black: #000;
   --oux-brand: #da3;
 
-  --oux-off-white: color-mix(in oklab,var(--oux-white) 98.51%,var(--oux-black));
-  --oux-light-gray: color-mix(in oklab,var(--oux-white) 94.91%,var(--oux-black));
-  --oux-ink: color-mix(in oklab,var(--oux-white) 14.96%,var(--oux-black));
-  --oux-dark-gray: color-mix(in oklab,var(--oux-white) 22.64%,var(--oux-black));
+  --oux-off-white: color-mix(in oklab,#fff 98.51%,#000);
+  --oux-light-gray: color-mix(in oklab,#fff 94.91%,#000);
+  --oux-ink: color-mix(in oklab,#fff 14.96%,#000);
+  --oux-dark-gray: color-mix(in oklab,#fff 22.64%,#000);
 
   /* Ühilduvus olemasolevate vaadetega; uusi rolle eelista nendele nimedele. */
   --oux-warm-white: var(--oux-off-white);
   --oux-gold: var(--oux-brand);
 
-  --dark-light: light-dark(var(--oux-black),var(--oux-white));
-  --light-dark: light-dark(var(--oux-white),var(--oux-black));
+  --dark-light: light-dark(#000,#fff);
+  --light-dark: light-dark(#fff,#000);
   /* 50/50 segu on sama ka siis, kui värvide järjekord vahetub. */
   --dark-light-50: color-mix(in oklab,var(--dark-light) 50%,var(--light-dark));
   --light-dark-50: var(--dark-light-50);
@@ -43,11 +42,11 @@
   /* Rakendus määrab --oux-override-color ja soovi korral selle tekstivärvi
      --oux-override-ink juurelemendil. Vikerkaar ei kirjuta eelistust üle. */
   --accent: var(--oux-rainbow-color,var(--oux-override-color,var(--oux-brand)));
-  --accent_d50: color-mix(in oklab,var(--accent) 50%,var(--oux-black));
-  --accent_l50: color-mix(in oklab,var(--accent) 50%,var(--oux-white));
+  --accent_d50: color-mix(in oklab,var(--accent) 50%,#000);
+  --accent_l50: color-mix(in oklab,var(--accent) 50%,#fff);
   --accent_t50: color-mix(in oklab,var(--accent) 50%,transparent);
   --oux-accent: var(--accent);
-  --oux-accent-ink: var(--oux-rainbow-ink,var(--oux-override-ink,var(--oux-black)));
+  --oux-accent-ink: var(--oux-rainbow-ink,var(--oux-override-ink,#000));
   --oux-control-height: 30px;
   --oux-control-font: 650 var(--oux-control-font-size,12px)/1 system-ui,sans-serif;
   --oux-control-radius: 6px;
@@ -84,14 +83,14 @@
 
 :where(button,input:is([type="button"],[type="submit"],[type="reset"])):not(:where([data-cvi-component] *)),
 :where(.oux-button,.btn,button.css) {
-  --oux-button-fill: var(--oux-color,light-dark(var(--oux-ink),var(--oux-white)));
+  --oux-button-fill: var(--oux-color,light-dark(var(--oux-ink),#fff));
   appearance: none;
   display: inline-flex; align-items: center; justify-content: center; gap: 6px;
   min-inline-size: var(--oux-control-height);
   padding: 0 10px;
   border: 1px solid var(--oux-button-border,transparent);
   background: var(--oux-button-fill);
-  color: var(--oux-color-ink,light-dark(var(--oux-white),var(--oux-ink)));
+  color: var(--oux-color-ink,light-dark(#fff,var(--oux-ink)));
   text-decoration: none; cursor: pointer;
   &:is(.oux-button,.btn,button.css) { white-space: nowrap; }
   &:hover:not(:disabled,[aria-disabled="true"]) {
@@ -137,8 +136,8 @@ input[type="color"] {
   aspect-ratio: 1;
   flex: none;
   padding: 0;
-  background: var(--oux-black);
-  border: 3px solid var(--oux-black);
+  background: #000;
+  border: 3px solid #000;
   border-radius: 2px;
   outline: 1px solid var(--oux-text);
 
@@ -305,12 +304,12 @@ html {
 
   &[data-preference-color="on"] {
     --oux-override-color: var(--oux-user-color,var(--oux-brand));
-    --oux-override-ink: var(--oux-user-color-ink,var(--oux-black));
+    --oux-override-ink: var(--oux-user-color-ink,#000);
   }
   &[data-preference-rainbow="on"],
   &.rainbow {
     --oux-rainbow-color: var(--oux-rainbow-frame);
-    --oux-rainbow-ink: var(--oux-black);
+    --oux-rainbow-ink: #000;
     animation: oux-rainbow 8s steps(24,end) infinite;
     &[data-a11y-motion] {
       animation: none;
