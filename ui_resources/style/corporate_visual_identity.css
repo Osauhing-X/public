@@ -43,14 +43,17 @@
   --0: var(--same);
 
   /* --- --- Paigutus --- --- */
-  /* Lehe taust: html */
-  --oux-html: light-dark(var(--5), var(--15));
-  /* Paneelid: dialog, [popover]; vajadusel section */
-  --oux-panel: var(--0);
-  /* Kastid: ainult selleks valitud elemendid */
-  --oux-box: light-dark(var(--5), var(--23));
-  /* Vormiväljade taust: input, select, textarea */
+  /* #FAFAFA / #1C1C1C - html */
+  --oux-html: light-dark(var(--2), var(--23));
+  /* #FFFFFF / #0B0B0B - section, dialog, [popover] */
+  --oux-panel: light-dark(var(--0), var(--15));
+  /* #EEEEEE / #000000 - inforiba */
+  --oux-box: light-dark(var(--5), var(--0));
+  /* #000000 / #FFFFFF - input, select, textarea */
   --oux-field: var(--100);
+  /* #222222 / #000000 - thead */
+  --header: light-dark(var(--75), var(--0));
+
 
   /* --- --- Tekst ja ikoonid --- --- */
   --oux-text: var(--100);
