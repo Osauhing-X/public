@@ -55,7 +55,7 @@
   /* Vormiväli: sisestus, otsing, valik, tekstiala
      theme light #000000 / theme dark #FFFFFF */
   --oux-field: var(--100);
-  /* Tabeli päiserida: thead, fikseeritud päiserida
+  /* Päiseriba: thead, fikseeritud tabelipäis, tumeda taustaga summary (hele tekst)
      theme light #222222 / theme dark #000000 */
   --oux-header: light-dark(var(--75), var(--0));
 
