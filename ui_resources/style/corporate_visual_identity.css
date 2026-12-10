@@ -82,7 +82,10 @@
     background: var(--oux-button-hover-fill,var(--oux-button-fill));
     box-shadow: inset 0 0 0 1px currentColor;
   }
-  /* Vajutus ja semantiliselt märgitud valik ei vaja abiklassi. */
+  /* :active annab tagasisidet ainult vajutuse ajal.
+     Lülitusnupu püsiv olek: <button aria-pressed="true">…</button>.
+     Valitud vahekaart: <button role="tab" aria-selected="true">…</button>.
+     Olekut muudab rakendus. Vahekaardi näide on viide, mitte siin lisatud CSS-reegel. */
   &:active:not(:disabled,[aria-disabled="true"]),
   &:is([aria-pressed="true"],[aria-current="page"]) {
     border-color: currentColor;
