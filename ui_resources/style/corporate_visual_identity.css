@@ -57,7 +57,7 @@
   --oux-field: var(--100);
   /* Tabeli päiserida: thead, fikseeritud päiserida
      theme light #222222 / theme dark #000000 */
-  --header: light-dark(var(--75), var(--0));
+  --oux-header: light-dark(var(--75), var(--0));
 
 
   /* --- --- Tekst ja ikoonid --- --- */
