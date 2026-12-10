@@ -22,7 +22,7 @@
   --reverse: light-dark(#000, #fff);
 
   /* Aktsenttausta tekst ja ikoonid */
-  --oux-accent-ink: var(--oux-rainbow-ink,var(--oux-override-ink, var(--same)));
+  --oux-accent-ink: var(--oux-rainbow-ink,var(--oux-override-ink,#000));
 
   /* --- --- Värvi areng --- --- */
   /* Lehe taust: html */
