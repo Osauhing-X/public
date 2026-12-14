@@ -102,3 +102,5 @@ request('GET').then(result => { display(result); button.disabled = false; })
 - Test keyboard controls and a narrow viewport. Core centres the expected content mount; you are still responsible for responsive layout. A calendar or board can deliberately declare `ui.content_width: "full"`.
 
 Next: [connect another module or use a scoped integration action](/en/docs/connect-packages).
+
+**Next in the development preview:** [Extend this counter with a private read API, guide and sidebar tab](/en/docs/package-extensions). The example reads the same saved count without giving the consumer permission to change it.

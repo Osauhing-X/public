@@ -73,3 +73,5 @@ Kasuta rakendusele antud `HOST`-i ja `PORT`-i. Manifesti port on esialgne soov: 
 3. Kui vajad avalikku lehte, jätka [veebilehe avaldamise juhendiga](/et/docs/landing-page) ja testi täpsel domeenil väljalogitud kasutajana. Töötav tervisekontroll ei tõenda veel õiguste korrektsust. Rakendust käitab Core; ära eelda igale rakendusele eraldi Dockeri konteinerit.
 
 Vaata ka [pakettide struktuuri](/et/docs/package-structure).
+
+**Arenduseelvaade:** Core’i `api/`, `sidebar/` ja `read/` pane manifesti kõrvale, staatilise veebijuure alt välja. [Paketi laienduste juhend](/et/docs/package-extensions) selgitab, mis vahe on Core’i paketi liidesel ja avaliku veebilehe failidel.

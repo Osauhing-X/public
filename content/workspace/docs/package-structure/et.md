@@ -42,3 +42,5 @@ Failide täpne koosseis sõltub manifestist. Staatiline rakendus vajab näiteks 
 3. Hoia paketi ID muutumatuna, tõsta versiooni ja vaata uuendus üle. Uus võimekus või teenuseühendus võib vajada eraldi kinnitust. Ära kirjuta salajasi väärtusi manifesti, README-sse, repositooriumisse ega logidesse.
 
 Edasi: [loo moodul](/et/docs/create-module), [loo integratsioon](/et/docs/create-integration), [loo rakendus](/et/docs/create-application) või [ühenda olemasolevad paketid](/et/docs/connect-packages).
+
+**Arenduseelvaade:** [Paketi laienduste juhend](/et/docs/package-extensions) näitab, kuhu panna `read/`, `sidebar/` ja kaustapõhine lugemis-API. Avaldatud Core’i jaoks kasuta ülaltoodud õpetusi; arendusversioonil on täiendavad failide tuvastamise reeglid.

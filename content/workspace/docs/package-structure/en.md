@@ -42,3 +42,5 @@ The files you need then follow the actual manifest. For example, a static applic
 3. Keep the package ID stable, raise its version and review the update. A new capability or provider connection may need separate confirmation. Do not copy secret values into the manifest, README, repository or logs.
 
 Next: [build a module](/en/docs/create-module), [build an integration](/en/docs/create-integration), [build an application](/en/docs/create-application), or [connect existing packages](/en/docs/connect-packages).
+
+**Development preview:** The new [package extensions guide](/en/docs/package-extensions) shows where to place `read/`, `sidebar/` and a folder-based read-only API. Use the tutorials above for the current public image; the preview has additional discovery rules.

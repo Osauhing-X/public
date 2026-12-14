@@ -11,6 +11,8 @@ Vali ühendus selle järgi, mida lahendus teeb. Näiteks tahab ladu teada vaba k
 
 ## Moodul loeb teisest moodulist
 
+Avaldatud Core’is kasuta allolevat manifestis deklareeritud toimingut. [Arenduseelvaate juhend](/et/docs/package-extensions) lisab kaustapõhise lugemis-API ja selgitab, millal on vaja eraldi faililuba.
+
 Laomoodul lubab kasutada ainult manifestis kirjeldatud lugemistoimingut:
 
 ```json

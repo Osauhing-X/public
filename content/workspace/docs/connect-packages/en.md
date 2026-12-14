@@ -57,3 +57,5 @@ Read the `result` only on success. Use the actual injected Core URL and token, n
 A compatible website implementation may support module contributions, such as a named `application_imports` entry for a widget. Link it to the intended Application instance only if it supports that contract; neither compatibility metadata nor a marker such as `[import:booking]` connects it by itself. A public export should return only explicitly intended fields and escape untrusted text when rendered. Do not show credentials, private records, internal notes or unfinished entries.
 
 Test one allowed action, an undeclared action that must fail, a missing binding and logged-out public output. A change to a provider, its profile or an Application context can require a new confirmation. Keep each package separately versioned.
+
+On the public image, use the manifest-declared action below. The [development preview tutorial](/en/docs/package-extensions) adds a folder-based read API and explains when separate file access is needed.

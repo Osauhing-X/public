@@ -73,3 +73,5 @@ Use the assigned `HOST` and `PORT`. The manifest port is an initial request; ano
 3. If you need a public website, follow [publishing a website](/en/docs/landing-page) and verify access on the exact hostname while signed out. A live health endpoint is not proof of correct account permissions or isolation. Applications use Core-managed runtimes; do not assume each gets its own Docker container.
 
 See [package structure](/en/docs/package-structure) for where each file belongs.
+
+**Development preview:** Put Core-owned `api/`, `sidebar/` and `read/` beside the manifest, outside the static web root. See [package extensions](/en/docs/package-extensions) for the distinction between Core's package interface and files served by your public site.

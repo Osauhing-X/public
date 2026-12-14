@@ -1,0 +1,26 @@
+{
+  "docs_order": 14,
+  "tags": [
+    "workspace",
+    "development",
+    "package-structure",
+    "api"
+  ],
+  "sitemap": {
+    "lastmod": "2026-12-14",
+    "priority": 0.5,
+    "changefreq": "monthly"
+  },
+  "seo": {
+    "en": {
+      "title": "Extend a Workspace package with a guide, sidebar and API",
+      "description": "Development preview: add installed package guides, a package-owned sidebar and a read-only module API."
+    },
+    "et": {
+      "title": "Lisa Workspace’i paketile juhend, külgriba ja API",
+      "description": "Arenduseelvaade: lisa paketile juhend, külgriba vahekaart ja lugemiseks mõeldud mooduli API."
+    },
+    "name": "Osaühing X"
+  },
+  "docs_section": "developer"
+}

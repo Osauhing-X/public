@@ -60,3 +60,5 @@ Tarbija deklareerib aadressi ja toimingu `connection-status` ning administraator
 ## Lisa päris teenusepäring
 
 Kasuta dokumenteeritud kindlat teenuse aadressi, kontrolli sisendit, sea ajalimiit, kontrolli vastuse olekut ja tagasta ainult vajalikud väljad. Ära tagasta kogu keskkonda ega jaga seda brauseriga. Enne kirjutava, kulu tekitava või sõnumeid saatva toimingu lisamist otsusta, kus kasutaja kinnitab toimingu ja kuidas korduspäringuid käsitletakse. Proovi sidumata teenust, keelatud toimingut, puuduvat seadet ja edukat kõnet testkontoga.
+
+**Arenduseelvaade:** [Paketi laienduste juhend](/et/docs/package-extensions) näitab, kuidas lisada `read/` kasutusjuhendeid ja paketile oma külgriba vahekaart. Teenuse võtmeid vajava töö jaoks jäta alles ülal kirjeldatud deklareeritud toiming. Kaustapõhine lugemis-API ei asenda piiratud õigustega integratsioonilüüsi.
