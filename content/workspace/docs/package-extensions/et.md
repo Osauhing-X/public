@@ -143,3 +143,5 @@ Kutsu näiteks asünkroonses funktsioonis `await readCount(++sequence)`, kus `se
 Vaata ka: [paketi struktuur](/et/docs/package-structure), [loo integratsioon](/et/docs/create-integration), [loo rakendus](/et/docs/create-application), [ühenda paketid](/et/docs/connect-packages).
 
 [Paketitüüpide käsiraamat](/et/docs/package-types) võrdleb kõiki viit tüüpi. [Add-on’i laienduskohtade juhend](/et/docs/addon-extension-points) selgitab, mis kuulub Core’i põhivaadetesse ja mis jääb paketi enda lehele.
+
+Enne paketi jagamist vaata [testimise ja tõrkeotsingu juhendit](/et/docs/test-package).

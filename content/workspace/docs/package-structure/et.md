@@ -46,3 +46,5 @@ Edasi: [loo moodul](/et/docs/create-module), [loo integratsioon](/et/docs/create
 **Arenduseelvaade:** [Paketi laienduste juhend](/et/docs/package-extensions) näitab, kuhu panna `read/`, `sidebar/` ja kaustapõhine lugemis-API. Avaldatud Core’i jaoks kasuta ülaltoodud õpetusi; arendusversioonil on täiendavad failide tuvastamise reeglid.
 
 [Paketitüüpide käsiraamat](/et/docs/package-types) võrdleb kõiki viit tüüpi. [Add-on’i laienduskohtade juhend](/et/docs/addon-extension-points) selgitab, mis kuulub Core’i põhivaadetesse ja mis jääb paketi enda lehele.
+
+Enne paketi jagamist vaata [testimise ja tõrkeotsingu juhendit](/et/docs/test-package).

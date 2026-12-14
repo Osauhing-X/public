@@ -43,3 +43,5 @@ Näiteks tahad lisada **System → Settings** alla hoolduse vahekaardi. Täna ei
 4. **Katseta sisse- ja väljalülitamist.** Kontrolli tühja vaadet ilma Add-on’ita, paigaldatud kuid keelatud olekut, lubatud olekut, sobimatu kasutaja päringut ning keelamist ja eemaldamist. Liigu klaviatuuriga ja proovi kitsast vaadet. Kontrolli ka aadressi otse avades: peidetud menüüpunkt üksi ei ole õiguste kontroll.
 
 Kui eesmärk on oma töövaade, vali kõigepealt [moodul](/et/docs/package-types). Kui vajad kindla paketi lehel väikest abivaadet, alusta [paketi külgribast](/et/docs/package-extensions). Natiivne Add-on sobib siis, kui funktsioon kuulub päriselt Core’i ühisesse kasutajaliidesesse või käitusse.
+
+Enne paketi jagamist vaata [testimise ja tõrkeotsingu juhendit](/et/docs/test-package).

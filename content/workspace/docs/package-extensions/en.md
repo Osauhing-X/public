@@ -143,3 +143,5 @@ For example, call `await readCount(++sequence)` inside an async function, with a
 See also: [package structure](/en/docs/package-structure), [create an integration](/en/docs/create-integration), [create an application](/en/docs/create-application), [connect packages](/en/docs/connect-packages).
 
 The [package type handbook](/en/docs/package-types) compares all five types. The [add-on extension point guide](/en/docs/addon-extension-points) explains which features belong to Core and which stay on a package's own page.
+
+Before sharing the package, use the [testing and troubleshooting guide](/en/docs/test-package).

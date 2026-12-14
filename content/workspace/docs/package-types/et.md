@@ -64,3 +64,5 @@ Vali tüüp selle järgi, **kes paketti kasutab ja kus töö toimub**. Näiteks 
 **Piir:** Add-on ei saa manifestist määrata suvalist kohta Core’i päises, teise paketi lehel või süsteemiseadetes. Ta ei asenda Core’i komponente ega saa õigust käivitada seal oma skripti. Kui vajalikku laienduskohta pole, tuleb see esmalt Core’is lisada või lahendada vajadus eraldi mooduli või rakendusena.
 
 **Edasi:** [Add-on’i laienduskohad ja praktiline näide](/et/docs/addon-extension-points).
+
+Enne paketi jagamist vaata [testimise ja tõrkeotsingu juhendit](/et/docs/test-package).

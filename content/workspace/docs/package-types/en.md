@@ -64,3 +64,5 @@ Choose the type by asking **who uses it and where the work runs**. In an equipme
 **Boundary:** the manifest cannot pick an arbitrary spot in Core's header, another package's page or system settings. An add-on does not replace Core components or gain permission to run arbitrary scripts in them. If a placement is missing, add explicit Core support first or use a separate module or application.
 
 **Next:** [add-on extension points and a practical example](/en/docs/addon-extension-points).
+
+Before sharing the package, use the [testing and troubleshooting guide](/en/docs/test-package).

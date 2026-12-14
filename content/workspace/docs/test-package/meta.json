@@ -1,0 +1,25 @@
+{
+  "docs_order": 17,
+  "tags": [
+    "workspace",
+    "development",
+    "testing"
+  ],
+  "sitemap": {
+    "lastmod": "2026-12-14",
+    "priority": 0.5,
+    "changefreq": "monthly"
+  },
+  "seo": {
+    "en": {
+      "title": "Test and troubleshoot a Workspace package",
+      "description": "Verify installation, updates, access, sidebar behaviour and common failures before sharing a package."
+    },
+    "et": {
+      "title": "Workspace’i paketi testimine ja tõrkeotsing",
+      "description": "Kontrolli enne jagamist paketi paigaldust, uuendust, ligipääsu ja külgriba ning lahenda levinud tõrked."
+    },
+    "name": "Osaühing X"
+  },
+  "docs_section": "developer"
+}

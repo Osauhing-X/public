@@ -43,3 +43,5 @@ Suppose you want a maintenance tab under **System → Settings**. You cannot mak
 4. **Test activation and removal.** Check the page without the add-on, after installation but before enabling, with the feature enabled, as a user without permission, and after disabling and removing the add-on. Try keyboard navigation and a narrow view. Test direct access to the page too: hiding a navigation item is not an access check.
 
 Start with a [module](/en/docs/package-types) for a private task view or a [package sidebar tab](/en/docs/package-extensions) for controls that belong to one package page. Use a native add-on when the feature belongs in Core's shared interface or runtime.
+
+Before sharing the package, use the [testing and troubleshooting guide](/en/docs/test-package).
