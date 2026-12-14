@@ -51,7 +51,7 @@ Save the JSON as `sidebar/counter-help/tab.json`, and the HTML as `sidebar/count
 
 Open the installed counter as the local administrator. The **Counter help** tab uses `#aside:counter-help`, independently of the link to the main counter. Core draws the sidebar; your tab renders inside its own sandboxed frame. Don't add a second sidebar or put the only way to complete a task inside the tab. If a tab needs live state, request it from the main view when the tab opens; closing the tab can destroy its frame. Don't persist state solely in the sidebar.
 
-In `read/start.md`, describe how to increment the counter and add `[Count response](../api/count/output.md)`. A relative link to a discovered document opens in the package's Information view. To link directly to the guide from the package page, use `#document:read%2Fstart.md`. A path to an undiscovered document does not become an active link. Keep guides within eight levels below `read/` and keep assets small.
+In `read/start.md`, describe how to increment the counter and add a Markdown link with the text **Count response** and the relative target `../api/count/output.md`. A relative link to a discovered document opens in the package's Information view. To link directly to the guide from the package page, use `#document:read%2Fstart.md`. A path to an undiscovered document does not become an active link. Keep guides within eight levels below `read/` and keep assets small.
 
 ## Add the read-only count API
 

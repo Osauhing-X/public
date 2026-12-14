@@ -51,7 +51,7 @@ Salvesta JSON faili `sidebar/counter-help/tab.json` ja HTML faili `sidebar/count
 
 Ava paigaldatud loendur kohaliku administraatorina. **Counter help** avaneb viitega `#aside:counter-help`. See ei ole loenduri põhivaate link. Külgriba enda loob Core, sinu sisu kuvatakse eraldatud raamis. Ära lisa oma raami teist külgriba ega jäta põhitööks vajalikku ainsat nuppu vahekaardi sisse. Kui vahekaart vajab põhivaate hetkeseisu, küsi see avamisel: Core võib sulgemisel vahekaardi raami eemaldada.
 
-Failis `read/start.md` kirjelda loenduri kasutamist ja lisa `[Loenduri vastus](../api/count/output.md)`. Suhteline link teisele leitud dokumendile avaneb paketi infolehel. Juhendi otseviide paketilehelt on `#document:read%2Fstart.md`. Kui Core sihtdokumenti ei leidnud, jääb link tekstiks. Hoia juhendid kuni kaheksa kaustataset kausta `read/` all ja väldi suuri manuseid.
+Failis `read/start.md` kirjelda loenduri kasutamist ja lisa Markdowni link tekstiga **Loenduri vastus** ja suhtelise sihiga `../api/count/output.md`. Suhteline link teisele leitud dokumendile avaneb paketi infolehel. Juhendi otseviide paketilehelt on `#document:read%2Fstart.md`. Kui Core sihtdokumenti ei leidnud, jääb link tekstiks. Hoia juhendid kuni kaheksa kaustataset kausta `read/` all ja väldi suuri manuseid.
 
 ## Lisa loendurile lugemis-API
 
