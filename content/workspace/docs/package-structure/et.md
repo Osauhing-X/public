@@ -7,7 +7,7 @@ Alusta väikseimast komponendist, mis päris probleemi lahendab. Töövahendite 
 | Privaatne töövaade Workspace’i sees | **Moodul:** töövoo kasutajaliides ja äriloogika. |
 | Korduvkasutatav ühendus välise API-ga | **Integratsioon:** määratud toimingud ning nende sisend ja väljund. |
 | Eraldi veebileht, vorm või veebiserver | **Rakendus:** staatiline sait või hallatud Node’i veebiprotsess. |
-| Pidevalt infot koguv või töötlev protsess | **Teenus:** Core’is praegu integratsioon, millel on `runtime.type: "node"` ja `runtime.background: true`; eraldi `kind: "service"` ei ole. |
+| Ajastatud või pidev taustatöö | **Teenus:** integratsiooni leping `service: true` või pideva Node’i töö korral `runtime.background: true`. Eraldi `kind: "service"` ei ole. |
 | Core’i enda funktsiooni laiendus | **Lisandmoodul ehk Add-on:** `kind: "addon"`. Core lubab ainult nimeliselt toetatud funktsioone. See ei laadi suvalist Core’i koodi ega paigalda Home Assistanti Pythoni integratsioone. |
 
 ## Kaustast paigaldatava paketini
@@ -44,3 +44,5 @@ Failide täpne koosseis sõltub manifestist. Staatiline rakendus vajab näiteks 
 Edasi: [loo moodul](/et/docs/create-module), [loo integratsioon](/et/docs/create-integration), [loo rakendus](/et/docs/create-application) või [ühenda olemasolevad paketid](/et/docs/connect-packages).
 
 **Arenduseelvaade:** [Paketi laienduste juhend](/et/docs/package-extensions) näitab, kuhu panna `read/`, `sidebar/` ja kaustapõhine lugemis-API. Avaldatud Core’i jaoks kasuta ülaltoodud õpetusi; arendusversioonil on täiendavad failide tuvastamise reeglid.
+
+[Paketitüüpide käsiraamat](/et/docs/package-types) võrdleb kõiki viit tüüpi. [Add-on’i laienduskohtade juhend](/et/docs/addon-extension-points) selgitab, mis kuulub Core’i põhivaadetesse ja mis jääb paketi enda lehele.

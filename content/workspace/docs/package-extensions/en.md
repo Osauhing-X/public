@@ -21,7 +21,7 @@ modules/example-counter/
 
 | What you want to add | Where it goes |
 | --- | --- |
-| The main workspace for the task | The manifest's `ui.document`, if the package has a Core main view. Set `ui.tab_label` to name the link to `#custom-view`. Core omits that link when there is no main view. |
+| The main workspace for the task | The manifest's `ui.document`, if the package has a Core main view. For a module, set `ui.tab_label` to name the link to `#custom-view`. Core omits that link when there is no main view. |
 | Help, filters or a supporting list | `sidebar/<tab>/index.html`. Core adds a separate tab for the installed package on its own detail page. |
 | Installation or operating instructions | Markdown, PDF or DOCX in `read/`. Core shows discovered guides in **Information**. Existing root, `docs/` and API guides still work within discovery limits. |
 | A small read-only result from package code | `api/<endpoint>/index.mjs`, or `index.js` when appropriate, with an optional `output.md` contract next to it. |
@@ -141,3 +141,5 @@ For example, call `await readCount(++sequence)` inside an async function, with a
 4. For a static application, confirm that installed `api/`, `read/` and `sidebar/` stay outside its public document root. Check the actual installed copy after updating, especially for previously imported sites.
 
 See also: [package structure](/en/docs/package-structure), [create an integration](/en/docs/create-integration), [create an application](/en/docs/create-application), [connect packages](/en/docs/connect-packages).
+
+The [package type handbook](/en/docs/package-types) compares all five types. The [add-on extension point guide](/en/docs/addon-extension-points) explains which features belong to Core and which stay on a package's own page.

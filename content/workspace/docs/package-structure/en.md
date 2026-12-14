@@ -7,7 +7,7 @@ Start with the smallest component that solves a real problem. For an equipment r
 | A private job view inside Workspace | **Module**: the UI and business rules for a workflow. |
 | A reusable connection to an outside API | **Integration**: a declared contract for narrow operations and their results. |
 | A separate website, form or server | **Application**: a static site or managed Node web process. |
-| A process that continuously collects or processes work | **Service**: currently modelled by Core as an integration with `runtime.type: "node"` and `runtime.background: true`, not `kind: "service"`. |
+| Scheduled or continuous background work | **Service:** an integration with `service: true`, or a persistent Node process with `runtime.background: true`. There is no separate `kind: "service"`. |
 | A feature hooked into Core itself | **Add-on**: `kind: "addon"`. Core accepts only the feature names it explicitly supports. This does not load arbitrary Core code or install Home Assistant Python integrations. |
 
 ## From a folder to an installable package
@@ -44,3 +44,5 @@ The files you need then follow the actual manifest. For example, a static applic
 Next: [build a module](/en/docs/create-module), [build an integration](/en/docs/create-integration), [build an application](/en/docs/create-application), or [connect existing packages](/en/docs/connect-packages).
 
 **Development preview:** The new [package extensions guide](/en/docs/package-extensions) shows where to place `read/`, `sidebar/` and a folder-based read-only API. Use the tutorials above for the current public image; the preview has additional discovery rules.
+
+The [package type handbook](/en/docs/package-types) compares all five types. The [add-on extension point guide](/en/docs/addon-extension-points) explains which features belong to Core and which stay on a package's own page.

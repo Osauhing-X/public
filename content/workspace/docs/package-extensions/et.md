@@ -21,7 +21,7 @@ modules/example-counter/
 
 | Mida lisad? | Kuhu see läheb? |
 | --- | --- |
-| Vaade, milles põhitöö käib | Manifesti `ui.document`, kui paketil on Core’is põhivaade. `ui.tab_label` määrab `#custom-view` lingi sildi. Kui põhivaadet pole, jätab Core lingi kuvamata. |
+| Vaade, milles põhitöö käib | Manifesti `ui.document`, kui paketil on Core’is põhivaade. Moodulil määrab `ui.tab_label` `#custom-view` lingi sildi. Kui põhivaadet pole, jätab Core lingi kuvamata. |
 | Abi, filtrid või abistav loend | `sidebar/<tab>/index.html`. Core lisab eraldi vahekaardi selle paketi infolehe külgribale. |
 | Paigaldus- või kasutusjuhend | Markdown, PDF või DOCX kaustas `read/`. Leitud juhendid ilmuvad **Information** jaotises. Toetatud on ka juurkausta, `docs/` ja API juhendid. |
 | Paketi koodist arvutatud lugemistulemus | `api/<endpoint>/index.mjs` või sobiv `index.js`; samasse kausta võib lisada vastuse kirjelduse `output.md`. |
@@ -141,3 +141,5 @@ Kutsu näiteks asünkroonses funktsioonis `await readCount(++sequence)`, kus `se
 4. Staatilise rakenduse puhul kontrolli, et paigaldatud `api/`, `read/` ja `sidebar/` jäävad avalikust veebijuurest välja. Vaata paigaldatud koopiat ka pärast uuendust, eriti varem imporditud veebilehtede puhul.
 
 Vaata ka: [paketi struktuur](/et/docs/package-structure), [loo integratsioon](/et/docs/create-integration), [loo rakendus](/et/docs/create-application), [ühenda paketid](/et/docs/connect-packages).
+
+[Paketitüüpide käsiraamat](/et/docs/package-types) võrdleb kõiki viit tüüpi. [Add-on’i laienduskohtade juhend](/et/docs/addon-extension-points) selgitab, mis kuulub Core’i põhivaadetesse ja mis jääb paketi enda lehele.
