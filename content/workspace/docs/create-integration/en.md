@@ -60,3 +60,5 @@ Have the consumer declare the address and `connection-status`, then select the i
 ## Turn the check into a provider call
 
 Use a documented, fixed provider origin; validate input, set a timeout, check the response status and return only the fields needed by the caller. Never return the whole environment or send it to the browser. Before adding write, billing or messaging actions, define confirmation and duplicate handling. Test an unselected provider, the wrong action, a missing setting and a successful call with a non-production account.
+
+**Development preview:** You can add `read/` operating guides and a package-owned sidebar under [package extensions](/en/docs/package-extensions). Keep the declared service action above for credential-backed work. Folder-based read endpoints do not replace the scoped provider gateway.

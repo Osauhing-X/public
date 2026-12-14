@@ -1,0 +1,25 @@
+{
+  "docs_order": 15,
+  "tags": [
+    "workspace",
+    "development",
+    "package-structure"
+  ],
+  "sitemap": {
+    "lastmod": "2026-12-14",
+    "priority": 0.5,
+    "changefreq": "monthly"
+  },
+  "seo": {
+    "en": {
+      "title": "Workspace package types and manifests",
+      "description": "Compare five package types, their capabilities, manifest fields and practical uses."
+    },
+    "et": {
+      "title": "Workspace’i paketitüübid ja manifest",
+      "description": "Viie paketitüübi erinevused, võimekus, manifest ja praktiline kasutus."
+    },
+    "name": "Osaühing X"
+  },
+  "docs_section": "developer"
+}

@@ -1,0 +1,25 @@
+{
+  "docs_order": 16,
+  "tags": [
+    "workspace",
+    "development",
+    "package-structure"
+  ],
+  "sitemap": {
+    "lastmod": "2026-12-14",
+    "priority": 0.5,
+    "changefreq": "monthly"
+  },
+  "seo": {
+    "en": {
+      "title": "Add-ons: where and how to extend Core",
+      "description": "When to use a package page or sidebar, and how Core's native extension points work."
+    },
+    "et": {
+      "title": "Add-on: Core’i laienduskohad",
+      "description": "Millal kasutada paketi vaadet või külgriba ning kuidas Core’i natiivsed laienduskohad töötavad."
+    },
+    "name": "Osaühing X"
+  },
+  "docs_section": "developer"
+}

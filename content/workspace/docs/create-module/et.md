@@ -102,3 +102,5 @@ request('GET').then(result => { display(result); button.disabled = false; })
 - Proovi klaviatuuri ja kitsast vaadet. Core joondab eeldatud sisuala keskele, kuid paindlik paigutus jääb mooduli tööks. Kalender või töölaud võib teadlikult valida `ui.content_width: "full"`.
 
 Edasi: [ühenda teine moodul või kasuta integratsiooni piiratud toimingut](/et/docs/connect-packages).
+
+**Järgmine samm arenduseelvaates:** [Lisa sellele loendurile privaatne lugemis-API, juhend ja külgriba vahekaart](/et/docs/package-extensions). Näide loeb sama salvestatud väärtust, andmata tarbijale selle muutmise õigust.
