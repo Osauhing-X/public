@@ -165,6 +165,26 @@
     "network": "workspace"
   },
   {
+    "source": "content/workspace/docs/package-extensions",
+    "path": "/docs/package-extensions",
+    "network": "workspace"
+  },
+  {
+    "source": "content/workspace/docs/package-types",
+    "path": "/docs/package-types",
+    "network": "workspace"
+  },
+  {
+    "source": "content/workspace/docs/addon-extension-points",
+    "path": "/docs/addon-extension-points",
+    "network": "workspace"
+  },
+  {
+    "source": "content/workspace/docs/test-package",
+    "path": "/docs/test-package",
+    "network": "workspace"
+  },
+  {
     "source": "content/oux.ee/blog/2026/extaas-ecosystem",
     "path": "/blog/2026/extaas-ecosystem",
     "network": "oux.ee"
