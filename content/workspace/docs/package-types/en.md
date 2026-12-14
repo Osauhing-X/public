@@ -43,7 +43,7 @@ Choose the type by asking **who uses it and where the work runs**. In an equipme
 
 **What it can do:** serve HTML (`runtime.type: "static"`), run a managed Node server (`"node"`), or run a Docker project where supported (`"container"`). An application declares `runtime.port`; a container also declares `runtime.container_port`. A Node application can declare and use a supported server-side integration gateway. Choose Core's internal mode or a dedicated port deliberately.
 
-**Boundary:** static and current Docker application contracts do not have the same Core integration capabilities as Node applications. The public web root is not a place for package guides, API handlers or secrets. A manifest does not open a domain, firewall or host port.
+**Boundary:** the standard Core Compose installation does not enable Docker-backed applications. They require a separate Linux runtime setup and a Docker engine for applications. Static and current Docker application contracts do not have the same Core integration capabilities as Node applications. The public web root is not a place for package guides, API handlers or secrets. A manifest does not open a domain, firewall or host port.
 
 **Start with:** [build a website or web app](/en/docs/create-application).
 

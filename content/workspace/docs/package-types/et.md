@@ -43,7 +43,7 @@ Vali tüüp selle järgi, **kes paketti kasutab ja kus töö toimub**. Näiteks 
 
 **Oskab:** serveerida valmis HTML-i (`runtime.type: "static"`), käitada hallatud Node’i serverit (`"node"`) või kasutada toetatud seadistuses Dockerit (`"container"`). Rakendus deklareerib `runtime.port`; konteineril on ka `runtime.container_port`. Node’i rakendus võib deklareerida ja kasutada toetatud serveripoolset integratsioonilüüsi. Vali teadlikult Core’i sisemine või eraldi pordiga avamine.
 
-**Piir:** staatiline sait ja praegune Dockeri rakenduse leping ei saa Node’i rakenduse Core’i integratsioonivõimekust. Avalik veebijuur ei ole dokumentide, API töötlejate ega saladuste hoidla. Manifest ei ava automaatselt domeeni, tulemüüri ega hosti porti.
+**Piir:** Core’i tavaline Compose’i paigaldus ei luba Dockeri rakendusi vaikimisi. Selleks on vaja eraldi seadistatud Linuxi käituskeskkonda ja rakenduste Dockeri mootorit. Staatiline sait ja praegune Dockeri rakenduse leping ei saa Node’i rakenduse Core’i integratsioonivõimekust. Avalik veebijuur ei ole dokumentide, API töötlejate ega saladuste hoidla. Manifest ei ava automaatselt domeeni, tulemüüri ega hosti porti.
 
 **Alusta:** [loo veebileht või -rakendus](/et/docs/create-application).
 

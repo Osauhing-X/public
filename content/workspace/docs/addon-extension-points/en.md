@@ -26,7 +26,7 @@ The [official Automations add-on manifest](https://github.com/Osauhing-X/workspa
 }
 ```
 
-This is an excerpt, not an installable template for a new add-on.
+This excerpt is from the development branch. It is not an installable template for a new add-on or proof that this build has been released.
 
 1. Core already knows the `automations` feature, its own view and the **Work → Automations** placement. The manifest does not choose the menu location. Core serves the view; the add-on does not run a separate web server.
 2. An administrator installs and enables the appropriate official add-on. Core considers readiness and any licence restriction. Installing a disabled or unready package does not activate the feature.

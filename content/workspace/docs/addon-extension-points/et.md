@@ -26,7 +26,7 @@ Add-on on eraldi paigaldatav pakett. Sellel võib olla oma haldusleht **Library 
 }
 ```
 
-See on manifesti väljavõte, mitte uue Add-on’i paigaldusnäidis.
+See on arendusharu manifesti väljavõte, mitte uue Add-on’i paigaldusnäidis ega kinnitus, et see versioon on avaldatud.
 
 1. Core teab juba tunnust `automations`, selle vaadet ja kohta **Work → Automations**. Manifestis ei valita menüü asukohta. Vaadet teenindab Core, mitte eraldi veebiserver Add-on’i sees.
 2. Administraator paigaldab sobiva ametliku Add-on’i ja lubab selle. Core arvestab paigalduse valmisolekut ning võimalikke litsentsipiiranguid. Paigaldatud, kuid keelatud või mittetöökorras pakett ei lülita funktsiooni sisse.
