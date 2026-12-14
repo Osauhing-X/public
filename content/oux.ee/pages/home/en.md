@@ -79,7 +79,7 @@
 <h2 class="oux-home-1mj283u">Extaas</h2>
 <p class="oux-home-1mj283u">Extaas is OUX’s active technology and product platform — where tools, user experience and new inventions become one coherent ecosystem.</p><a class="oux-button ecosystem-button oux-home-1mj283u" href="https://extaas.com">Explore Extaas →</a>
 </div>
-<div class="product-list oux-home-1mj283u"><a href="https://extaas.com/@/workspace" class="oux-home-1mj283u">
+<div class="product-list oux-home-1mj283u"><a href="https://workspace.oux.ee/" class="oux-home-1mj283u">
 <div>
 <h3 class="oux-home-1mj283u">Extaas Workspace</h3>
 <p class="oux-home-1mj283u">B2B tools for everyday company operations.</p>
