@@ -28,6 +28,17 @@ modules/example-counter/
 
 **Mooduli** põhitoimingud jäta põhivaatesse, külgribale pane abitoimingud. **Integratsiooni** ja **teenuse** juhendid sobivad seadistuse ja piirangute kirjeldamiseks; võtmeid kasutavad toimingud deklareeri eraldi, kindlate õigustega. **Rakenduse** avalikud veebifailid hoia veebijuures. Need Core’i kaustad pane manifesti kõrvale, avalikust veebijuurest välja. `api/` lisamine ei anna staatilise lehe brauserikoodile serveri võtmeid ega ava avalikku API-t. **Lisandmooduli** puhul kasuta neid kaustu ainult seal, kus Core’i funktsioon neid toetab: kausta lisamine ei registreeri uut Core’i võimekust.
 
+## Kavandatud: töölauavidinad ja ajastatud tööd
+
+`widgets/` ja `cron/` on kavandatud valikuliste kaustadena kõigi viie paketitüübi (moodul, integratsioon, teenus, rakendus ja lisandmoodul) jaoks. Kumbki asub **konkreetse paketi juurkaustas**, faili `manifest.json` kõrval, mitte paketiallika ühises juurkaustas. Staatilise rakenduse puhul jäävad mõlemad kaustad avalikust veebijuurest välja.
+
+| Kaust | Milleks see on mõeldud? |
+| --- | --- |
+| `widgets/` | Vidinad, mida kasutaja saab lisada oma `/portal`-i töölauale. Näiteks tellimuste mooduli vidin kuvab kasutajale nähtavate avatud tellimuste arvu. Paketi paigaldamine ei lisa vidinat automaatselt kõigile kasutajatele. |
+| `cron/` | Paketi ajastatud tööd. Näiteks integratsioon võiks värskendada laoseisu kord tunnis. Ajastatud töö käib taustal, mitte töölaual, ega vaja avatud brauserit. |
+
+**Veel kasutusele võtmata.** Kausta lisamine üksi ei registreeri vidinat, ei käivita tööd ega anna ligipääsu andmetele. Failivorming, ajastuse seadistamine ja õiguste täpne leping täpsustuvad enne toe avaldamist. Praeguses Core’is kasuta ajastatud tööks [teenuse toetatud võimalusi](/et/docs/package-types).
+
 ## Lisa külgribale vahekaart ja paketile juhend
 
 Salvesta JSON faili `sidebar/counter-help/tab.json` ja HTML faili `sidebar/counter-help/index.html`.
