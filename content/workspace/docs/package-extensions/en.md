@@ -28,6 +28,17 @@ modules/example-counter/
 
 For a **module**, keep the primary task in its main view and use the sidebar for supporting controls. For an **integration** or **service**, use guides for setup and operating limits, and keep credential-backed operations in declared, scoped actions. For an **application**, keep its public web assets in its document root and put these Core folders beside the manifest, outside the public web root. A static site's browser code does not gain access to server credentials or a public API by adding `api/`. For a supported **add-on**, use these folders only where that Core feature supports them; creating a folder does not register a new Core capability.
 
+## Planned: dashboard widgets and scheduled jobs
+
+`widgets/` and `cron/` are planned as optional folders for all five package types (Module, Integration, Service, Application and Add-on). Each goes in the **individual package root** alongside `manifest.json`, not at the root of the package source. For static applications, keep both folders outside the public document root.
+
+| Folder | Intended use |
+| --- | --- |
+| `widgets/` | Widgets users can add to their own `/portal` dashboard. For example, an orders module could show how many open orders the user can see. Installing a package does not add its widget to everyone's dashboard automatically. |
+| `cron/` | Scheduled jobs contributed by the package. For example, an integration could refresh stock levels hourly. Scheduled jobs run in the background, not on the dashboard, and do not require a browser to be open. |
+
+**Not available yet.** Creating a folder does not register a widget, start a job or grant data access. The file format, scheduling configuration and permission model are not final. For scheduling in the current Core release, see the [supported service options](/en/docs/package-types).
+
 ## Add a package tab and a guide
 
 Save the JSON as `sidebar/counter-help/tab.json`, and the HTML as `sidebar/counter-help/index.html`.
