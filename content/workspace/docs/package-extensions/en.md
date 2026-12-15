@@ -37,7 +37,7 @@ For a **module**, keep the primary task in its main view and use the sidebar for
 | `widgets/` | Widgets users can add to their own `/portal` dashboard. For example, an orders module could show how many open orders the user can see. Installing a package does not add its widget to everyone's dashboard automatically. |
 | `cron/` | Scheduled jobs contributed by the package. For example, an integration could refresh stock levels hourly. Scheduled jobs run in the background, not on the dashboard, and do not require a browser to be open. |
 
-**Not available yet.** Creating a folder does not register a widget, start a job or grant data access. The file format, scheduling configuration and permission model are not final. For scheduling in the current Core release, see the [supported service options](/en/docs/package-types).
+**Not available yet.** Creating a folder does not register a widget, start a job or grant data access. The file format, scheduling configuration and permission model are not final. Core already supports eligible jobs declared in the manifest’s `cron` field. Those jobs are unaffected: the planned change is a shared folder convention, not a new scheduler. See the [package structure guide](/en/docs/package-structure).
 
 ## Add a package tab and a guide
 
