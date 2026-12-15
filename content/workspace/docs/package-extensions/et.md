@@ -37,7 +37,7 @@ modules/example-counter/
 | `widgets/` | Vidinad, mida kasutaja saab lisada oma `/portal`-i töölauale. Näiteks tellimuste mooduli vidin kuvab kasutajale nähtavate avatud tellimuste arvu. Paketi paigaldamine ei lisa vidinat automaatselt kõigile kasutajatele. |
 | `cron/` | Paketi ajastatud tööd. Näiteks integratsioon võiks värskendada laoseisu kord tunnis. Ajastatud töö käib taustal, mitte töölaual, ega vaja avatud brauserit. |
 
-**Veel kasutusele võtmata.** Kausta lisamine üksi ei registreeri vidinat, ei käivita tööd ega anna ligipääsu andmetele. Failivorming, ajastuse seadistamine ja õiguste täpne leping täpsustuvad enne toe avaldamist. Praeguses Core’is kasuta ajastatud tööks [teenuse toetatud võimalusi](/et/docs/package-types).
+**Veel kasutusele võtmata.** Kausta lisamine üksi ei registreeri vidinat, ei käivita tööd ega anna ligipääsu andmetele. Failivorming, ajastuse seadistamine ja õiguste täpne leping täpsustuvad enne toe avaldamist. Praegune Core toetab juba kindlatel tingimustel manifesti `cron` väljal deklareeritud töid. Need töötavad edasi samamoodi: kavandatud muudatus puudutab ühist paketikausta, mitte ajastamist ennast. Vt ka [paketi struktuuri juhendit](/et/docs/package-structure).
 
 ## Lisa külgribale vahekaart ja paketile juhend
 
