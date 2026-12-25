@@ -48,3 +48,5 @@ Next: [build a module](/en/docs/create-module), [build an integration](/en/docs/
 The [package type handbook](/en/docs/package-types) compares all five types. The [add-on extension point guide](/en/docs/addon-extension-points) explains which features belong to Core and which stay on a package's own page.
 
 Before sharing the package, use the [testing and troubleshooting guide](/en/docs/test-package).
+
+[Package API documentation](/en/docs/package-api) introduces the proposed compact `api.yaml` HTTP reference format.
