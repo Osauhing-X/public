@@ -68,6 +68,6 @@ Kavandatud `secret: true` märgend tähistab tundlikku välja ega päri salvesta
 
 ## API jaotis Core’is
 
-API jaotis kuvab lugemiseks meetodid, aadressid, kirjeldused, deklareeritud päised ja sisendi ning oodatavad väljundid. Fail ei loo otspunkte, ei käivita päringuid, ei aktiveeri pakette ega anna ligipääsuõigusi. Tegeliku toimimise määravad serveri töötlejad ja kinnitatud ühendused. Sisemist moodulitevahelist liidest ei tohi kirjeldada avaliku HTTP API-na.
+API jaotis kuvab lugemiseks meetodid, aadressid, kirjeldused, deklareeritud päised ja sisendi ning oodatavad väljundid. Pakettide API-d on mõeldud Workspace’i sisesteks ühendusteks. Väliseks ligipääsuks tuleb luua vastav Applicationi liides või seadistada konkreetsele otspunktile tunnel koos vajaliku autentimise ja ligipääsukontrolliga. Fail ei loo otspunkte, ei käivita päringuid, ei aktiveeri pakette ega anna ligipääsuõigusi. Tegeliku toimimise määravad serveri töötlejad ja kinnitatud ühendused. Sisemist moodulitevahelist liidest ei tohi kirjeldada avaliku HTTP API-na.
 
 Vaata lisaks [paketi struktuuri](/et/docs/package-structure) ja [YAML-i spetsifikatsiooni](https://yaml.org/spec/1.2.2/).
