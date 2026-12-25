@@ -1,0 +1,25 @@
+{
+  "docs_order": 18,
+  "tags": [
+    "workspace",
+    "development",
+    "api"
+  ],
+  "sitemap": {
+    "lastmod": "2026-12-25",
+    "priority": 0.5,
+    "changefreq": "monthly"
+  },
+  "seo": {
+    "en": {
+      "title": "Workspace package API documentation",
+      "description": "Describe package HTTP endpoints in a compact api.yaml file."
+    },
+    "et": {
+      "title": "Workspace’i paketi API dokumentatsioon",
+      "description": "Kirjelda paketi API otspunkte kompaktses api.yaml failis."
+    },
+    "name": "Osaühing X"
+  },
+  "docs_section": "developer"
+}
