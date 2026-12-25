@@ -2,7 +2,7 @@
 
 **Arenduseelvaade.** `api.yaml` failiformaat on kasutuselevõtul. API automaatseks kuvamiseks on vajalik seda toetav Core’i versioon.
 
-Rakenduse (Application), mooduli (Module), integratsiooni (Integration), teenuse (Service) või lisandmooduli (Addon) kausta saab lisada valikulise `api.yaml` faili `manifest.json` kõrvale. Fail kirjeldab olemasolevaid HTTP API otspunkte. Core kuvab faili olemasolul paketi detailvaates eraldi **API** jaotise. Kui faili pole, ei kuvata ka jaotist.
+Rakenduse (Application), mooduli (Module), integratsiooni (Integration), teenuse (Service) või lisandmooduli (Addon) kausta saab lisada valikulise `api.yaml` faili `manifest.json` kõrvale. Valikuline fail kirjeldab olemasolevaid HTTP API otspunkte, et teistel arendajatel oleks lihtsam oma pakette sellega siduda. Fail ei ole paketi paigaldamiseks ega toimimiseks kohustuslik. Core kuvab faili olemasolul paketi detailvaates eraldi **API** jaotise. Kui faili pole, ei kuvata ka jaotist.
 
 ## Näide
 
