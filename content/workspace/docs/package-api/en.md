@@ -2,7 +2,7 @@
 
 **Development preview.** The `api.yaml` format is being introduced; automatic API display requires a Core version that supports it.
 
-An Application, Module, Integration, Service or Add-on can include an optional `api.yaml` beside its `manifest.json`. This file describes existing HTTP endpoints. Core will show an **API** section on the package details page when the file is present. If there is no file, there is no section.
+An Application, Module, Integration, Service or Add-on can include an optional `api.yaml` beside its `manifest.json`. This optional file describes existing HTTP endpoints so other developers can connect their own package content more easily. It is not required for package installation or operation. Core will show an **API** section on the package details page when the file is present. If there is no file, there is no section.
 
 ## Example
 
