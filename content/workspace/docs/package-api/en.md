@@ -68,6 +68,6 @@ The proposed `secret: true` marker describes a sensitive field. It does not retr
 
 ## API section in Core
 
-The API section is a read-only reference of methods, paths, descriptions, declared headers and body, and expected responses. The file does not create endpoints, execute requests, enable packages or grant access. Runtime handlers and approved connections remain authoritative. Do not describe a private module adapter as a public HTTP route.
+The API section is a read-only reference of methods, paths, descriptions, declared headers and body, and expected responses. Package APIs are intended for internal use within Workspace. External access requires a deliberately implemented Application interface or an explicitly configured tunnel with appropriate authentication and access controls. The file does not create endpoints, execute requests, enable packages or grant access. Runtime handlers and approved connections remain authoritative. Do not describe a private module adapter as a public HTTP route.
 
 See [Package structure](/en/docs/package-structure) and the [YAML specification](https://yaml.org/spec/1.2.2/) for general file syntax.
