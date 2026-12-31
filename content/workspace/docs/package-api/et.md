@@ -1,8 +1,8 @@
 # Paketi API dokumentatsioon
 
-**Arenduseelvaade.** `api.yaml` failiformaat on kasutuselevõtul. API automaatseks kuvamiseks on vajalik seda toetav Core’i versioon.
+**Arenduseelvaade.** Valikulise `api.yaml` viitefaili automaatne tuvastamine on arendusversiooni Core’is olemas; varasemad paigaldused ei kuva seda automaatselt. Enne API jaotise otsimist kontrolli oma Core’i versiooni.
 
-Rakenduse (Application), mooduli (Module), integratsiooni (Integration), teenuse (Service) või lisandmooduli (Addon) kausta saab lisada valikulise `api.yaml` faili `manifest.json` kõrvale. Valikuline fail kirjeldab olemasolevaid HTTP API otspunkte, et teistel arendajatel oleks lihtsam oma pakette sellega siduda. Fail ei ole paketi paigaldamiseks ega toimimiseks kohustuslik. Core kuvab faili olemasolul paketi detailvaates eraldi **API** jaotise. Kui faili pole, ei kuvata ka jaotist.
+Rakenduse (Application), mooduli (Module), integratsiooni (Integration), teenuse (Service) või lisandmooduli (Addon) kausta saab lisada valikulise `api.yaml` faili `manifest.json` kõrvale. Valikuline fail kirjeldab olemasolevaid HTTP API otspunkte, et teistel arendajatel oleks lihtsam oma pakette sellega siduda. Fail ei ole paketi paigaldamiseks ega toimimiseks kohustuslik. Seda toetav Core kuvab kehtiva faili paketi **Information** vaate lugemiseks mõeldud **API** jaotises (lihtsustatud Library puhul **Scope**-vaates). Kui faili pole, ei kuvata ka jaotist. Vigane fail kuvab vea, kuid ei muuda paketi toimimist.
 
 ## Näide
 

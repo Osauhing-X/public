@@ -19,11 +19,13 @@ These are possible setups, not a list of features installed in Core out of the b
 ## Where to find things
 
 - **Portal:** installation status and items that need attention.
-- **Library → Packages:** sources, discovery and installation. Find installed packages under **Applications, Modules, Integrations, Services** or **Addons**.
-- **Work → Cron** and **Work → Jobs:** schedules and job status. **Automations** appears when its addon is enabled.
+- **Library → Packages:** find and install packages; the Sources view manages package sources. In the released interface, installed packages are also listed under **Applications, Modules, Integrations, Services** or **Addons**.
+- In the released interface, **Work → Cron** and **Work → Jobs** show schedules and job status. **Automations** appears when its addon is enabled.
 - **System → Settings**, **Environments** and **Processes:** Core settings, environment values and runtime information.
 
-Available views depend on permissions and installed addons. Removing a source is not the same as uninstalling a package or deleting its data. A suitable source must be reachable for updates.
+**Development preview:** The simplified Library sidebar uses **Packages**, **Scope**, **Map** and **Groups**. Open an installed package from Packages or Map to see its existing type-specific settings in **Scope**. Groups organize shared package data and membership; a virtual cluster or hub in Map is a visual grouping, not a data store or permission grant. **System → Logs** replaces the old Cron and Jobs screens for activity, queue and diagnostics. Configure schedules in the owning Service's **Settings → Scheduled tasks** when that capability is available. See [settings and maintenance](/en/docs/settings).
+
+Available views depend on your Core version, permissions and installed addons. Removing a source is not the same as uninstalling a package or deleting its data. A suitable source must be reachable for updates.
 
 ## Local Core, public applications and external services are separate
 

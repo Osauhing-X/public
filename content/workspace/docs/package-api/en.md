@@ -1,8 +1,8 @@
 # API documentation for packages
 
-**Development preview.** The `api.yaml` format is being introduced; automatic API display requires a Core version that supports it.
+**Development preview.** Automatic discovery of the optional `api.yaml` reference is implemented in the development Core; older installations do not display it automatically. Check the Core version before expecting the API section.
 
-An Application, Module, Integration, Service or Add-on can include an optional `api.yaml` beside its `manifest.json`. This optional file describes existing HTTP endpoints so other developers can connect their own package content more easily. It is not required for package installation or operation. Core will show an **API** section on the package details page when the file is present. If there is no file, there is no section.
+An Application, Module, Integration, Service or Add-on can include an optional `api.yaml` beside its `manifest.json`. This optional file describes existing HTTP endpoints so other developers can connect their own package content more easily. It is not required for package installation or operation. On a supporting Core, a valid file appears as a read-only **API** section in package **Information** (under **Scope** in the simplified Library). If there is no file, there is no section. An invalid document displays an error without changing package functionality.
 
 ## Example
 
