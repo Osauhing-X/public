@@ -30,7 +30,7 @@ modules/example-counter/
 
 ## Kavandatud: töölauavidinad ja ajastatud tööd
 
-`widgets/` ja `cron/` on kavandatud valikuliste kaustadena kõigi viie paketitüübi (moodul, integratsioon, teenus, rakendus ja lisandmoodul) jaoks. Kumbki asub **konkreetse paketi juurkaustas**, faili `manifest.json` kõrval, mitte paketiallika ühises juurkaustas. Staatilise rakenduse puhul jäävad mõlemad kaustad avalikust veebijuurest välja.
+`widgets/` ja `cron/` on kavandatud valikuliste kaustadena kõigi viie paketitüübi (moodul, integratsioon, teenus, rakendus ja lisandmoodul) jaoks. Kumbki asub **konkreetse paketi juurkaustas**, mitte paketiallika ühises juurkaustas. Staatilise rakenduse puhul jäävad mõlemad kaustad avalikust veebijuurest välja.
 
 | Kaust | Milleks see on mõeldud? |
 | --- | --- |
