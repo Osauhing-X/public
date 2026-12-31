@@ -56,6 +56,8 @@ modules/example-counter/
 
 The proposed reader supports either the existing root `manifest.json` or `meta/manifest.json`, never both. Keep the package root, ID and code-root-relative entry paths unchanged. Documents and artwork are optional; the legacy icon keeps its existing path. Leave `api.yaml`, executable files and build metadata in their original code-root locations. Optional media is not automatically public or a gallery feature.
 
+**Compatibility exception:** Code-free Types containing only metadata must retain their single legacy root `manifest.json` for now; a descriptor under `meta/` without independent package content is ambiguous. Do not duplicate it, add placeholder files or change the package root to make discovery pass. The explicit source-root choice is a separate proposal, not implemented yet.
+
 Separate Blueprint drafts [#226](https://github.com/Osauhing-X/workspace_core/pull/226) and [#227](https://github.com/Osauhing-X/workspace_core/pull/227) describe `blueprints/<collection>/meta/manifest.json`, a direct JSON array of plans, not a package Type:
 
 ```json

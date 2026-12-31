@@ -56,6 +56,8 @@ modules/example-counter/
 
 Kavandatud faililugeja toetab kas olemasolevat juurkausta `manifest.json` või faili `meta/manifest.json`, kuid mitte mõlemat korraga. Paketi juurkaust, ID ja koodi juurkausta suhtes määratud käivitusfailid jäävad muutumatuks. Dokumendid ja kujundusfailid on valikulised; senine ikoon jääb oma asukohta. Jäta `api.yaml`, käivitatavad failid ja ehituse failid algsesse koodi juurkausta. Valikulist meediat ei avaldata automaatselt ega kuvata galeriina.
 
+**Ühilduvuse erand:** Üksnes metaandmetest koosneva koodita paketitüübi ainus `manifest.json` peab praegu jääma senisesse paketi juurkausta; iseseisva paketisisuta kirje `meta/` kaustas on mitmeti tõlgendatav. Ära dubleeri manifesti, lisa näivfaile ega muuda tuvastamise nimel paketi juurkausta. Lähtekausta selge valimine on eraldi ettepanek, mida pole veel rakendatud.
+
 Blueprinti mustandid [#226](https://github.com/Osauhing-X/workspace_core/pull/226) ja [#227](https://github.com/Osauhing-X/workspace_core/pull/227) kirjeldavad faili `blueprints/<collection>/meta/manifest.json`, mis sisaldab otse JSON-i massiivi, mitte uut paketitüüpi:
 
 ```json
