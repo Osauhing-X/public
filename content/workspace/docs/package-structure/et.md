@@ -35,6 +35,46 @@ my-workspace-packages/
 
 Failide täpne koosseis sõltub manifestist. Staatiline rakendus vajab näiteks lubatud sisukaustas `index.html`-i, mitte npm-i ehitust. Mooduli API on määratud ulatusega liides, mitte mooduli andmete avaldamise viis. Üksnes `api/`, `cron/` või `automation/` kausta lisamine ei loo API otspunkti, tööajastust ega sündmuse tellimust. Kui dokumenteerid teenuse piiranguid, lisa paketi nimi, ühik, arvestusperiood, kontrollimise kuupäev ja ametlik allikas. Mõõtmiseta väärtus pole null.
 
+## Kavandatud metaandmed ja Blueprintid (veel avaldamata)
+
+Core’i mustand [#229](https://github.com/Osauhing-X/workspace_core/pull/229) pakub välja metaandmete eraldamise koodi juurkaustast. See pole juhend olemasolevale arendus- või live-paigaldusele; kasuta ülaltoodud struktuuri, kuni ühilduv versioon ja üleviimine on üle vaadatud.
+
+```text
+modules/example-counter/
+  meta/
+    manifest.json
+    README.md
+    DOCS.md
+    CHANGELOG.md
+    logo.svg
+    banner.webp
+    media/
+  ui/index.html
+  server/data.mjs
+  api.yaml
+```
+
+Kavandatud faililugeja toetab kas olemasolevat juurkausta `manifest.json` või faili `meta/manifest.json`, kuid mitte mõlemat korraga. Paketi juurkaust, ID ja koodi juurkausta suhtes määratud käivitusfailid jäävad muutumatuks. Dokumendid ja kujundusfailid on valikulised; senine ikoon jääb oma asukohta. Jäta `api.yaml`, käivitatavad failid ja ehituse failid algsesse koodi juurkausta. Valikulist meediat ei avaldata automaatselt ega kuvata galeriina.
+
+**Ühilduvuse erand:** Üksnes metaandmetest koosneva koodita paketitüübi ainus `manifest.json` peab praegu jääma senisesse paketi juurkausta; iseseisva paketisisuta kirje `meta/` kaustas on mitmeti tõlgendatav. Ära dubleeri manifesti, lisa näivfaile ega muuda tuvastamise nimel paketi juurkausta. Lähtekausta selge valimine on eraldi ettepanek, mida pole veel rakendatud.
+
+Blueprinti mustandid [#226](https://github.com/Osauhing-X/workspace_core/pull/226) ja [#227](https://github.com/Osauhing-X/workspace_core/pull/227) kirjeldavad faili `blueprints/<collection>/meta/manifest.json`, mis sisaldab otse JSON-i massiivi, mitte uut paketitüüpi:
+
+```json
+[
+  {
+    "id": "team-tools",
+    "name": "Tiimi töövahendid",
+    "description": "Pakettide kogumik.",
+    "packages": [
+      {"id": "calendar", "source": "https://github.com/example/workspace-packages", "branch": "main"}
+    ]
+  }
+]
+```
+
+Iga kirje määrab oma ID ja näitliku allika; haru on valikuline. Kogumikul võib olla README ja `meta/media/<blueprint-id>/`. Kavandatud parser ja eelvaade üksnes kirjeldavad metaandmeid: need ei paigalda ega aktiveeri pakette, ei taga taaskasutust, ei lahenda päris allikaid, ei avalda meediat ega anna ligipääsuõigusi. Need ettepanekud ei ole praegu paigaldatud dev/live-versioonides kasutusel.
+
 ## Paigalda, katseta ja uuenda Core’i muutmata
 
 1. Lisa Core’i GitHubi repositoorium, ZIP või toetatud võrguallikas ning paigalda pakett Library kaudu. Core kopeerib paketi püsivasse andmehoidlasse; lähtefailide muutmine ei uuenda juba paigaldatud koopiat.
