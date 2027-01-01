@@ -26,11 +26,11 @@ modules/example-counter/
 | Installation or operating instructions | Markdown, PDF or DOCX in `read/`. Core shows discovered guides in **Information**. Existing root, `docs/` and API guides still work within discovery limits. |
 | A small read-only result from package code | `api/<endpoint>/index.mjs`, or `index.js` when appropriate, with an optional `output.md` contract next to it. |
 
-For a **module**, keep the primary task in its main view and use the sidebar for supporting controls. For an **integration** or **service**, use guides for setup and operating limits, and keep credential-backed operations in declared, scoped actions. For an **application**, keep its public web assets in its document root and put these Core folders beside the manifest, outside the public web root. A static site's browser code does not gain access to server credentials or a public API by adding `api/`. For a supported **add-on**, use these folders only where that Core feature supports them; creating a folder does not register a new Core capability.
+For a **module**, keep the primary task in its main view and use the sidebar for supporting controls. For an **integration** or **service**, use guides for setup and operating limits, and keep credential-backed operations in declared, scoped actions. For an **application**, keep its public web assets in its document root and put these Core folders in the package code root, outside the public web root. A static site's browser code does not gain access to server credentials or a public API by adding `api/`. For a supported **add-on**, use these folders only where that Core feature supports them; creating a folder does not register a new Core capability.
 
 ## Planned: dashboard widgets and scheduled jobs
 
-`widgets/` and `cron/` are planned as optional folders for all five package types (Module, Integration, Service, Application and Add-on). Each goes in the **individual package root** alongside `manifest.json`, not at the root of the package source. For static applications, keep both folders outside the public document root.
+`widgets/` and `cron/` are planned as optional folders for all five package types (Module, Integration, Service, Application and Add-on). Each goes in the **individual package root** not at the root of the package source. For static applications, keep both folders outside the public document root.
 
 | Folder | Intended use |
 | --- | --- |

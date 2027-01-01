@@ -19,11 +19,13 @@ Need on võimalikud lahendused, mitte Core’is valmiskujul olemas olevate funkt
 ## Kust mida leida?
 
 - **Portal**: paigalduse üldseis ja tähelepanu vajavad teemad.
-- **Library → Packages**: allikad, pakettide leidmine ja paigaldamine. Paigaldatud paketid leiad tüübi alt: **Applications, Modules, Integrations, Services** või **Addons**.
-- **Work → Cron** ja **Work → Jobs**: ajastused ning tööde seis. **Automations** kuvatakse siis, kui vastav addon on kasutusel.
+- **Library → Packages**: pakettide leidmine ja paigaldamine; allikaid haldad Sources-vaates. Välja antud kasutajaliideses on paigaldatud paketid leitavad ka tüübi alt: **Applications, Modules, Integrations, Services** või **Addons**.
+- Välja antud kasutajaliideses näed ajastusi ning tööde seisu lehtedel **Work → Cron** ja **Work → Jobs**. **Automations** kuvatakse siis, kui vastav addon on kasutusel.
 - **System → Settings**, **Environments** ja **Processes**: Core’i seaded, keskkonnaväärtused ja käituse ülevaade.
 
-Vaated sõltuvad kasutaja õigustest ja paigaldatud addonidest. Allika eemaldamine ei ole sama mis paigaldatud paketi või selle andmete kustutamine. Uuenduste saamiseks peab sobiv allikas olema kättesaadav.
+**Arenduseelvaade:** Lihtsustatud Library külgribal on **Packages**, **Scope**, **Map** ja **Groups**. Ava paigaldatud pakett Packages- või Map-vaatest, et leida selle olemasolevad tüübipõhised seaded **Scope**-vaates. Grupid koondavad pakettide jagatud andmeid ja liikmelisust; Map-vaate virtuaalne cluster või hub on visuaalne rühm, mitte andmehoidla ega ligipääsuluba. **System → Logs** asendab varasemad Cron- ja Jobs-vaated ning koondab tegevused, järjekorra ja diagnostika. Teenuse ajastusi saad seadistada selle **Settings → Scheduled tasks** jaotises, kui teenusel on vastav võimekus. Vaata [seadistuste ja hoolduse juhendit](/et/docs/settings).
+
+Vaated sõltuvad Core’i versioonist, kasutaja õigustest ja paigaldatud addonidest. Allika eemaldamine ei ole sama mis paigaldatud paketi või selle andmete kustutamine. Uuenduste saamiseks peab sobiv allikas olema kättesaadav.
 
 ## Kohalik Core, avalik rakendus ja väline teenus on eri asjad
 

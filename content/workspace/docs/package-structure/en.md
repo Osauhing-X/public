@@ -35,6 +35,46 @@ my-workspace-packages/
 
 The files you need then follow the actual manifest. For example, a static application needs `index.html` in its declared document root, not an npm build. A module API is an explicitly scoped interface, not a way to publish the module’s data. Folders such as `api/`, `cron/` and `automation/` do not create an endpoint, job or event subscription on their own. If you document provider limits, give the plan, unit, reset window, date checked and official source; an unavailable measurement is not zero.
 
+## Pending metadata and Blueprint layout (not released)
+
+Core draft [#229](https://github.com/Osauhing-X/workspace_core/pull/229) proposes separating metadata from the code root. This is not guidance for an existing dev or live installation; continue using the layout above until the compatible release and migration are reviewed.
+
+```text
+modules/example-counter/
+  meta/
+    manifest.json
+    README.md
+    DOCS.md
+    CHANGELOG.md
+    logo.svg
+    banner.webp
+    media/
+  ui/index.html
+  server/data.mjs
+  api.yaml
+```
+
+The proposed reader supports either the existing root `manifest.json` or `meta/manifest.json`, never both. Keep the package root, ID and code-root-relative entry paths unchanged. Documents and artwork are optional; the legacy icon keeps its existing path. Leave `api.yaml`, executable files and build metadata in their original code-root locations. Optional media is not automatically public or a gallery feature.
+
+**Compatibility exception:** Code-free Types containing only metadata must retain their single legacy root `manifest.json` for now; a descriptor under `meta/` without independent package content is ambiguous. Do not duplicate it, add placeholder files or change the package root to make discovery pass. The explicit source-root choice is a separate proposal, not implemented yet.
+
+Separate Blueprint drafts [#226](https://github.com/Osauhing-X/workspace_core/pull/226) and [#227](https://github.com/Osauhing-X/workspace_core/pull/227) describe `blueprints/<collection>/meta/manifest.json`, a direct JSON array of plans, not a package Type:
+
+```json
+[
+  {
+    "id": "team-tools",
+    "name": "Team tools",
+    "description": "A package collection.",
+    "packages": [
+      {"id": "calendar", "source": "https://github.com/example/workspace-packages", "branch": "main"}
+    ]
+  }
+]
+```
+
+Each entry declares its own ID and illustrative source; branch is optional. A collection can have an optional README and `meta/media/<blueprint-id>/`. The draft parser/preview only describes metadata; it does not install or activate packages, guarantee reuse, resolve real sources, publish media or grant access. These proposals are not available in the current installed dev/live releases.
+
 ## Install, test and update without editing Core
 
 1. Add your repository, ZIP or supported network source to Core, then install the package from the Library. Core copies the installation into its persistent data; editing the source is not an update to an already installed instance.
