@@ -37,7 +37,7 @@ Kui leht ei avane, vaata esmalt, kas `docker compose ps` näitab teenust käivit
 1. Ava **Library → Packages**. Lisa sobiv allikas, näiteks GitHubi hoidla või ZIP, ja vaata üle paketi kirjeldus ning nõuded. Core’i käivitamiseks ei pea tasulist kataloogi kasutama.
 2. Vali pakett ning paigalda see. Kui see vajab ühendust või keskkonnamuutujat, järgi konkreetse paketi juhiseid. Ära lisa päris kliendiandmeid ega tootmise võtmeid enne, kui test töötab.
 3. Ava paigaldatud pakett Library vastava tüübi alt. Tee üks terviklik proov: näiteks sisesta näidistellimus ja vaata, kas see jõuab õigesse töövaatesse.
-4. Kui midagi jäi pooleli, vaata **Work → Jobs**, **System → Processes** või paketi enda logisid. Roheline käivitusolek üksi ei näita, et andmed jõudsid õigesse kohta.
+4. Kui midagi jäi pooleli, ava esmalt **System → Logs** ja vaata seejärel paketi enda logisid. Vanemas versioonis võivad need vaated olla **Work → Jobs** või **System → Processes**. Roheline käivitusolek üksi ei näita, et andmed jõudsid õigesse kohta.
 
 ## Enne kui võtad selle igapäevasesse kasutusse
 
