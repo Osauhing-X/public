@@ -37,7 +37,7 @@ If the page does not open, first check whether `docker compose ps` shows the ser
 1. Open **Library → Packages**. Add a suitable source, such as a GitHub repository or ZIP, and read the package description and requirements. A paid catalogue is not required to run Core.
 2. Install the package. If it needs a connection or environment value, follow its own instructions. Keep real customer information and production secrets out of the first test.
 3. Open the installed package under its type in Library. Run one end-to-end test: for example, enter a sample order and check that it appears in the right work view.
-4. If something stalls, look in **Work → Jobs**, **System → Processes** or the package’s own logs. A green process status alone does not establish that the data arrived correctly.
+4. If something stalls, check **System → Logs** first, then the package’s own logs. Older versions may show **Work → Jobs** or **System → Processes** instead. A green process status alone does not establish that the data arrived correctly.
 
 ## Before using it for daily work
 
